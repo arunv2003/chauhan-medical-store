@@ -1,0 +1,234 @@
+{
+  "store": {
+    "name": "Chauhan Medical Store",
+    "tagline": "Your Trusted Neighborhood Pharmacy & Healthcare Partner",
+    "address": "Paremnagar, Kasia, District Kushinagar, Uttar Pradesh - 274402",
+    "shortLocation": "Paremnagar, Kasia, Kushinagar, UP",
+    "phone": "+91 98390 12345",
+    "email": "care@chauhanmedicalstore.in",
+    "hours": "Monday – Sunday: 8:00 AM – 10:00 PM",
+    "license": "DL No: UP-KSH-2024-88412 (Sample Display)"
+  },
+  "locations": [
+    "Paremnagar, Kasia, Kushinagar",
+    "Kasia Main Market, Kushinagar",
+    "Padrauna, Kushinagar",
+    "Hata, Kushinagar",
+    "Tamkuhi Raj, Kushinagar",
+    "Gorakhpur Road, Kasia"
+  ],
+  "brands": [
+    { "id": "b1", "name": "Cipla", "tagline": "Caring for Life", "specialty": "Respiratory & Chronic Care", "productCount": 42 },
+    { "id": "b2", "name": "Sun Pharma", "tagline": "Reaching People, Touching Lives", "specialty": "Prescription & Pain Relief", "productCount": 38 },
+    { "id": "b3", "name": "Dabur", "tagline": "Science-Based Ayurveda", "specialty": "Ayurvedic & Immunity", "productCount": 30 },
+    { "id": "b4", "name": "Himalaya", "tagline": "Wellness in Every Home", "specialty": "Herbal & Baby Care", "productCount": 28 },
+    { "id": "b5", "name": "Omron", "tagline": "Zero Events in Healthcare", "specialty": "BP Monitors & Nebulizers", "productCount": 14 },
+    { "id": "b6", "name": "Accu-Chek", "tagline": "Trusted Diabetes Care", "specialty": "Glucometers & Test Strips", "productCount": 12 },
+    { "id": "b7", "name": "Dettol", "tagline": "100% Better Protection", "specialty": "First Aid & Hygiene", "productCount": 19 },
+    { "id": "b8", "name": "Ensure", "tagline": "Complete Balanced Nutrition", "specialty": "Adult & Diabetic Nutrition", "productCount": 15 }
+  ],
+  "offers": [
+    {
+      "id": "off-1",
+      "title": "Flat 18% Off on Prescription Medicines",
+      "code": "CHAUHAN18",
+      "discountText": "18% OFF",
+      "description": "Valid on all chronic care & doctor-prescribed medicine orders above ₹499 at our Paremnagar counter.",
+      "validTill": "31 Dec 2026",
+      "category": "Prescription Medicines"
+    },
+    {
+      "id": "off-2",
+      "title": "Up to 25% Off on Health Devices",
+      "code": "DEVICE25",
+      "discountText": "25% OFF",
+      "description": "Special savings on Omron BP Monitors, Accu-Chek Glucometers, Pulse Oximeters, and Nebulizers.",
+      "validTill": "31 Dec 2026",
+      "category": "Health Devices"
+    },
+    {
+      "id": "off-3",
+      "title": "Winter Immunity & Ayurvedic Combo",
+      "code": "IMMUNE15",
+      "discountText": "15% OFF",
+      "description": "Save on Dabur Chyawanprash, Honitus, Himalaya Ashwagandha, and Vitamin C supplements.",
+      "validTill": "31 Dec 2026",
+      "category": "Immunity Boosters"
+    },
+    {
+      "id": "off-4",
+      "title": "Free Local Delivery in Paremnagar & Kasia",
+      "code": "FREEDEL",
+      "discountText": "FREE DELIVERY",
+      "description": "Zero delivery charges on essential medicine orders above ₹300 within Paremnagar and Kasia.",
+      "validTill": "Ongoing",
+      "category": "Local Service"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "author": "Rajeshwar Singh",
+      "location": "Paremnagar, Kasia",
+      "rating": 5,
+      "comment": "Always get 100% genuine medicines with proper expiry dates. The pharmacist explains dosage very politely.",
+      "date": "2 weeks ago"
+    },
+    {
+      "id": "rev-2",
+      "author": "Pooja Tiwari",
+      "location": "Kasia Bazar, Kushinagar",
+      "rating": 5,
+      "comment": "Bought an Omron BP monitor and baby care products for my family. Fair pricing and very clean store.",
+      "date": "1 month ago"
+    },
+    {
+      "id": "rev-3",
+      "author": "Dr. Arvind Kumar",
+      "location": "Kushinagar",
+      "rating": 5,
+      "comment": "Reliable cold-chain storage and wide availability of diabetic and cardiac medicines in the Kasia area.",
+      "date": "1 month ago"
+    },
+    {
+      "id": "rev-4",
+      "author": "Anjali Verma",
+      "location": "Paremnagar, Kushinagar",
+      "rating": 5,
+      "comment": "Very helpful staff. Even rare prescription tablets were arranged quickly for my father.",
+      "date": "3 weeks ago"
+    }
+  ],
+  "blogs": [
+    {
+      "id": "blog-1",
+      "slug": "how-to-monitor-blood-pressure-at-home",
+      "title": "How to Accurately Monitor Blood Pressure at Home",
+      "category": "Heart Care",
+      "readTime": "4 min read",
+      "date": "Dec 02, 2026",
+      "author": "Chauhan Pharmacy Desk",
+      "image": "/images/cat-devices.jpg",
+      "excerpt": "Simple steps to ensure accurate digital BP readings every morning without common measurement mistakes.",
+      "content": [
+        "Monitoring blood pressure at home helps you and your doctor track treatment progress accurately.",
+        "Always rest quietly for 5 minutes before taking a reading, keep your feet flat on the floor, and support your arm at heart level.",
+        "Avoid caffeine, smoking, or heavy exercise for at least 30 minutes prior to measuring. Take two readings 1–2 minutes apart and record the average."
+      ]
+    },
+    {
+      "id": "blog-2",
+      "slug": "winter-immunity-tips-for-families",
+      "title": "5 Essential Winter Immunity & Cold-Care Tips for Families",
+      "category": "Immunity & Wellness",
+      "readTime": "3 min read",
+      "date": "Nov 25, 2026",
+      "author": "Chauhan Pharmacy Desk",
+      "image": "/images/cat-ayurvedic.jpg",
+      "excerpt": "Protect children and seniors from seasonal cough, cold, and viral infections with simple daily habits.",
+      "content": [
+        "Seasonal weather changes in Uttar Pradesh often trigger throat irritation, seasonal flu, and respiratory congestion.",
+        "Stay hydrated with warm water, include Vitamin C and Zinc-rich foods, and consider trusted Ayurvedic immunity boosters like Chyawanprash or Tulsi drops.",
+        "Keep a digital thermometer and pulse oximeter handy at home so fever or congestion can be tracked early."
+      ]
+    },
+    {
+      "id": "blog-3",
+      "slug": "diabetes-care-daily-checklist",
+      "title": "Daily Diabetes Care Checklist: Diet, Testing & Foot Care",
+      "category": "Diabetes Care",
+      "readTime": "5 min read",
+      "date": "Nov 14, 2026",
+      "author": "Chauhan Pharmacy Desk",
+      "image": "/images/cat-wellness.jpg",
+      "excerpt": "Practical daily habits for managing blood sugar smoothly alongside prescribed medication.",
+      "content": [
+        "Consistent blood sugar management relies on timely medication, balanced meals, and regular glucometer checks.",
+        "Never skip prescribed doses, and keep glucose tablets or a small snack nearby in case of sudden low blood sugar.",
+        "Inspect feet daily for any minor cuts or dryness, and use gentle moisturizing care."
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "srv-1",
+      "title": "Medicine Information & Guidance",
+      "subtitle": "Clear dosage & interaction support",
+      "description": "Our trained pharmacy team helps you understand prescription schedules, before/after meal timing, and safe storage instructions.",
+      "highlights": ["Batch & expiry verification", "Clear dosage labeling", "Generic & branded options"],
+      "icon": "Pill"
+    },
+    {
+      "id": "srv-2",
+      "title": "Health Checkup Information",
+      "subtitle": "Preventive screening awareness",
+      "description": "Guidance on regular preventive checkups including blood sugar, lipid profile, thyroid, and vitamin deficiency monitoring.",
+      "highlights": ["Preventive test checklists", "Diagnostic device guidance", "Seasonal health advisories"],
+      "icon": "ClipboardCheck"
+    },
+    {
+      "id": "srv-3",
+      "title": "Diabetes Care Support",
+      "subtitle": "Complete diabetic management",
+      "description": "Full range of insulin cold-chain storage, glucometers, lancets, test strips, and sugar-free nutritional supplements.",
+      "highlights": ["Cold-chain insulin storage", "Glucometer strip availability", "Diabetic nutrition advice"],
+      "icon": "Droplets"
+    },
+    {
+      "id": "srv-4",
+      "title": "Blood Pressure Monitoring",
+      "subtitle": "Home & counter BP care",
+      "description": "Learn how to choose and use automatic digital BP monitors correctly for accurate daily readings at home.",
+      "highlights": ["Omron & Dr. Morepen devices", "Cuff sizing assistance", "Hypertension care refills"],
+      "icon": "HeartPulse"
+    },
+    {
+      "id": "srv-5",
+      "title": "First Aid Guidance",
+      "subtitle": "Emergency & wound care kits",
+      "description": "Ready-to-use home, travel, and school first-aid kits along with sterile dressings, antiseptics, and burn-care ointments.",
+      "highlights": ["Sterile gauze & bandages", "Antiseptic solutions", "Custom home first-aid kits"],
+      "icon": "Cross"
+    },
+    {
+      "id": "srv-6",
+      "title": "Medical Equipment & Home Healthcare",
+      "subtitle": "Recovery & elderly care devices",
+      "description": "Nebulizers, pulse oximeters, orthopedic braces, adult diapers, and thermometers for comfortable home recovery.",
+      "highlights": ["Compressor nebulizers", "Elderly mobility & care", "Device setup demonstration"],
+      "icon": "Stethoscope"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "category": "Store & Location",
+      "question": "Where is Chauhan Medical Store located?",
+      "answer": "We are located in Paremnagar, Kasia, District Kushinagar, Uttar Pradesh. We serve customers across Paremnagar, Kasia, and nearby areas."
+    },
+    {
+      "id": "faq-2",
+      "category": "Medicines",
+      "question": "Are all medicines at Chauhan Medical Store genuine?",
+      "answer": "Yes. Every medicine is procured directly from authorized pharmaceutical distributors with verified batch numbers, proper expiry dates, and temperature-controlled storage."
+    },
+    {
+      "id": "faq-3",
+      "category": "Prescriptions",
+      "question": "Do I need a doctor's prescription for prescription medicines?",
+      "answer": "Yes, medicines marked as Rx (Prescription Required) require a valid doctor's prescription at our counter as per Indian pharmacy regulations."
+    },
+    {
+      "id": "faq-4",
+      "category": "Saved List",
+      "question": "How does the Saved / Wishlist feature work on this website?",
+      "answer": "This is a static showcase website for Chauhan Medical Store. You can save medicines and health products to your browser's Saved list so you can easily check them when visiting our Paremnagar counter."
+    },
+    {
+      "id": "faq-5",
+      "category": "Hours",
+      "question": "What are your store opening hours?",
+      "answer": "Chauhan Medical Store is open 7 days a week, from 8:00 AM to 10:00 PM."
+    }
+  ]
+}

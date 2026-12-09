@@ -1,0 +1,178 @@
+[
+  {
+    "id": "prescription-medicines",
+    "name": "Prescription Medicines",
+    "slug": "prescription-medicines",
+    "description": "Authentic doctor-prescribed allopathic tablets, capsules, and syrups.",
+    "image": "/images/cat-prescription.jpg",
+    "group": "Medicines"
+  },
+  {
+    "id": "otc-medicines",
+    "name": "OTC Medicines",
+    "slug": "otc-medicines",
+    "description": "Safe over-the-counter remedies for everyday fever, acidity, and allergies.",
+    "image": "/images/cat-prescription.jpg",
+    "group": "Medicines"
+  },
+  {
+    "id": "pain-relief",
+    "name": "Pain Relief",
+    "slug": "pain-relief",
+    "description": "Fast-acting sprays, gels, balms, and tablets for joint and muscle pain.",
+    "image": "/images/cat-firstaid.jpg",
+    "group": "Medicines"
+  },
+  {
+    "id": "cold-cough",
+    "name": "Cold & Cough",
+    "slug": "cold-cough",
+    "description": "Soothing syrups, lozenges, nasal sprays, and decongestants.",
+    "image": "/images/cat-prescription.jpg",
+    "group": "Medicines"
+  },
+  {
+    "id": "diabetes-care",
+    "name": "Diabetes Care",
+    "slug": "diabetes-care",
+    "description": "Glucometers, test strips, sugar-free nutrition, and daily diabetic care.",
+    "image": "/images/cat-devices.jpg",
+    "group": "Medicines"
+  },
+  {
+    "id": "heart-care",
+    "name": "Heart Care",
+    "slug": "heart-care",
+    "description": "Cardiovascular support, BP monitors, and doctor-recommended heart care.",
+    "image": "/images/cat-devices.jpg",
+    "group": "Medicines"
+  },
+  {
+    "id": "ayurvedic-medicines",
+    "name": "Ayurvedic Medicines",
+    "slug": "ayurvedic-medicines",
+    "description": "Classical herbal formulations, tonics, chyawanprash, and natural remedies.",
+    "image": "/images/cat-ayurvedic.jpg",
+    "group": "Wellness & Care"
+  },
+  {
+    "id": "vitamins-supplements",
+    "name": "Vitamins & Supplements",
+    "slug": "vitamins-supplements",
+    "description": "Multivitamins, Vitamin D3, calcium, zinc, and daily nutritional support.",
+    "image": "/images/cat-wellness.jpg",
+    "group": "Wellness & Care"
+  },
+  {
+    "id": "personal-care",
+    "name": "Personal Care",
+    "slug": "personal-care",
+    "description": "Everyday hygiene, body washes, soaps, deodorants, and grooming essentials.",
+    "image": "/images/cat-firstaid.jpg",
+    "group": "Personal & Baby"
+  },
+  {
+    "id": "baby-care",
+    "name": "Baby Care",
+    "slug": "baby-care",
+    "description": "Gentle baby lotions, powders, diapers, wipes, and infant care.",
+    "image": "/images/cat-baby-care.jpg",
+    "group": "Personal & Baby"
+  },
+  {
+    "id": "mother-baby-care",
+    "name": "Mother & Baby Care",
+    "slug": "mother-baby-care",
+    "description": "Prenatal & postnatal nutrition, maternity essentials, and baby wellness.",
+    "image": "/images/cat-baby-care.jpg",
+    "group": "Personal & Baby"
+  },
+  {
+    "id": "skin-care",
+    "name": "Skin Care",
+    "slug": "skin-care",
+    "description": "Dermatologist-tested moisturizers, sunscreens, anti-fungal, and acne care.",
+    "image": "/images/cat-wellness.jpg",
+    "group": "Personal & Baby"
+  },
+  {
+    "id": "hair-care",
+    "name": "Hair Care",
+    "slug": "hair-care",
+    "description": "Anti-dandruff shampoos, herbal hair oils, and scalp nourishment serums.",
+    "image": "/images/cat-ayurvedic.jpg",
+    "group": "Personal & Baby"
+  },
+  {
+    "id": "dental-care",
+    "name": "Dental Care",
+    "slug": "dental-care",
+    "description": "Sensitivity toothpastes, mouthwashes, and oral hygiene solutions.",
+    "image": "/images/cat-firstaid.jpg",
+    "group": "Personal & Baby"
+  },
+  {
+    "id": "first-aid",
+    "name": "First Aid",
+    "slug": "first-aid",
+    "description": "Antiseptic liquids, sterile bandages, gauze, and emergency first-aid kits.",
+    "image": "/images/cat-firstaid.jpg",
+    "group": "Devices & First Aid"
+  },
+  {
+    "id": "medical-equipment",
+    "name": "Medical Equipment",
+    "slug": "medical-equipment",
+    "description": "Nebulizers, wheelchairs, walkers, and clinical-grade home equipment.",
+    "image": "/images/cat-devices.jpg",
+    "group": "Devices & First Aid"
+  },
+  {
+    "id": "surgical-products",
+    "name": "Surgical Products",
+    "slug": "surgical-products",
+    "description": "Surgical gloves, masks, syringes, dressings, and hospital supplies.",
+    "image": "/images/cat-firstaid.jpg",
+    "group": "Devices & First Aid"
+  },
+  {
+    "id": "health-devices",
+    "name": "Health Devices",
+    "slug": "health-devices",
+    "description": "Digital BP monitors, pulse oximeters, thermometers, and weighing scales.",
+    "image": "/images/cat-devices.jpg",
+    "group": "Devices & First Aid"
+  },
+  {
+    "id": "protein-nutrition",
+    "name": "Protein & Nutrition",
+    "slug": "protein-nutrition",
+    "description": "Balanced protein powders, adult nutrition drinks, and fitness supplements.",
+    "image": "/images/cat-wellness.jpg",
+    "group": "Wellness & Care"
+  },
+  {
+    "id": "elderly-care",
+    "name": "Elderly Care",
+    "slug": "elderly-care",
+    "description": "Adult diapers, orthopedic supports, joint care, and senior nutrition.",
+    "image": "/images/cat-devices.jpg",
+    "group": "Wellness & Care"
+  },
+  {
+    "id": "sanitary-products",
+    "name": "Sanitary Products",
+    "slug": "sanitary-products",
+    "description": "Ultra-thin sanitary pads, intimate hygiene washes, and menstrual care.",
+    "image": "/images/cat-firstaid.jpg",
+    "group": "Personal & Baby"
+  },
+  {
+    "id": "immunity-boosters",
+    "name": "Immunity Boosters",
+    "slug": "immunity-boosters",
+    "description": "Vitamin C, Giloy, Ashwagandha, and daily immunity strengthening formulas.",
+    "image": "/images/cat-ayurvedic.jpg",
+    "group": "Wellness & Care"
+  }
+]
