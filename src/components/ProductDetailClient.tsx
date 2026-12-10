@@ -3,6 +3,8 @@
 import { useState } from "react";
 import Link from "next/link";
 import {
+  Star,
+  ShoppingCart,
   Heart,
   ShieldCheck,
   Building2,
@@ -11,17 +13,16 @@ import {
   FileText,
   ArrowLeft,
   CheckCircle2,
-  MapPin,
-  Phone,
 } from "lucide-react";
 import type { Product } from "@/types";
-import { PRODUCTS, SITE_DATA } from "@/data";
+import { PRODUCTS } from "@/data";
 import { useStore } from "@/context/StoreContext";
 import ProductCard from "@/components/ProductCard";
 
 export default function ProductDetailClient({ product }: { product: Product }) {
-  const { toggleWishlist, isInWishlist } = useStore();
+  const { addToCart, toggleWishlist, isInWishlist } = useStore();
   const [activeImage, setActiveImage] = useState(0);
+  const [qty, setQty] = useState(1);
 
   const wishlisted = isInWishlist(product.id);
   const related = PRODUCTS.filter(
@@ -34,18 +35,17 @@ export default function ProductDetailClient({ product }: { product: Product }) {
       : PRODUCTS.filter((p) => p.id !== product.id).slice(0, 4);
 
   return (
-    <div className="bg-slate-50 py-5 sm:py-8">
-      <div className="mx-auto max-w-7xl px-3 sm:px-5 lg:px-6">
+    <div className="bg-slate-50 py-6 sm:py-10">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Link
-          href="/products"
+          href="/pharma/products"
           className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 hover:underline"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          Back to All Products
+          Back to All Pharma Products
         </Link>
 
-        <div className="mt-3 grid gap-6 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6 lg:grid-cols-12">
-          {/* Images Gallery */}
+        <div className="mt-4 grid gap-8 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <div className="aspect-square overflow-hidden rounded-2xl border border-slate-100 bg-sky-50/40">
               <img
@@ -77,11 +77,10 @@ export default function ProductDetailClient({ product }: { product: Product }) {
             </div>
           </div>
 
-          {/* Product Details */}
           <div className="lg:col-span-7">
             <div className="flex flex-wrap items-center gap-2">
               <Link
-                href={`/products?category=${product.categoryId}`}
+                href={`/pharma/products?category=${product.categoryId}`}
                 className="rounded-full bg-sky-100 px-3 py-1 text-xs font-bold text-sky-800"
               >
                 {product.categoryName}
@@ -89,12 +88,12 @@ export default function ProductDetailClient({ product }: { product: Product }) {
               {product.isPrescriptionRequired && (
                 <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-800">
                   <FileText className="h-3.5 w-3.5" />
-                  Prescription Required at Counter
+                  Prescription Required
                 </span>
               )}
               <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-emerald-800">
                 <CheckCircle2 className="h-3.5 w-3.5" />
-                Available In-Store ({product.stock} units)
+                In Stock ({product.stock} available)
               </span>
             </div>
 
@@ -105,7 +104,17 @@ export default function ProductDetailClient({ product }: { product: Product }) {
               Brand: {product.brand} • {product.packSize}
             </p>
 
-            <div className="mt-4 flex items-baseline gap-3 rounded-2xl bg-emerald-50/70 p-3.5">
+            <div className="mt-3 flex items-center gap-2">
+              <span className="inline-flex items-center gap-1 rounded-lg bg-amber-50 px-2.5 py-1 text-xs font-bold text-amber-700">
+                <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                {product.rating.toFixed(1)}
+              </span>
+              <span className="text-xs text-slate-500">
+                ({product.reviewCount} ratings)
+              </span>
+            </div>
+
+            <div className="mt-4 flex items-baseline gap-3 rounded-2xl bg-emerald-50/70 p-4">
               <span className="text-3xl font-extrabold text-slate-900">
                 ₹{product.price}
               </span>
@@ -117,27 +126,39 @@ export default function ProductDetailClient({ product }: { product: Product }) {
               </span>
             </div>
 
-            <p className="mt-5 text-sm leading-relaxed text-slate-600">
+            <p className="mt-4 text-sm leading-relaxed text-slate-600">
               {product.description}
             </p>
 
-            {/* In-Store Actions */}
             <div className="mt-6 flex flex-wrap items-center gap-3">
-              <Link
-                href="/contact"
-                className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-emerald-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-700 sm:flex-none"
-              >
-                <MapPin className="h-4 w-4" />
-                Visit Store to Buy
-              </Link>
+              <div className="flex items-center rounded-xl border border-slate-200 bg-slate-50">
+                <button
+                  type="button"
+                  onClick={() => setQty((q) => Math.max(1, q - 1))}
+                  className="px-3.5 py-2.5 text-sm font-bold text-slate-700"
+                >
+                  -
+                </button>
+                <span className="px-3 text-sm font-extrabold text-slate-900">
+                  {qty}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setQty((q) => Math.min(product.stock, q + 1))}
+                  className="px-3.5 py-2.5 text-sm font-bold text-slate-700"
+                >
+                  +
+                </button>
+              </div>
 
-              <a
-                href={`tel:${SITE_DATA.store.phone.replace(/\s+/g, "")}`}
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-sky-600 px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-sky-700"
+              <button
+                type="button"
+                onClick={() => addToCart(product.id, qty)}
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-sky-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-sky-700 sm:flex-none"
               >
-                <Phone className="h-4 w-4" />
-                Call Store
-              </a>
+                <ShoppingCart className="h-4 w-4" />
+                Add to Cart
+              </button>
 
               <button
                 type="button"
@@ -149,12 +170,11 @@ export default function ProductDetailClient({ product }: { product: Product }) {
                 }`}
               >
                 <Heart className={`h-4 w-4 ${wishlisted ? "fill-current" : ""}`} />
-                {wishlisted ? "Saved" : "Save"}
+                {wishlisted ? "Saved" : "Wishlist"}
               </button>
             </div>
 
-            {/* Medical Specs Grid */}
-            <div className="mt-8 grid gap-4 border-t border-slate-100 pt-6 sm:grid-cols-2">
+            <div className="mt-7 grid gap-4 border-t border-slate-100 pt-6 sm:grid-cols-2">
               <div className="rounded-xl border border-slate-100 bg-slate-50 p-4">
                 <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-500">
                   <Pill className="h-3.5 w-3.5 text-sky-600" /> Composition
@@ -167,7 +187,6 @@ export default function ProductDetailClient({ product }: { product: Product }) {
               <div className="rounded-xl border border-slate-100 bg-slate-50 p-4">
                 <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-500">
                   <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" /> Usage
-                  Information
                 </p>
                 <p className="mt-1.5 text-xs font-semibold text-slate-800">
                   {product.usage}
@@ -186,7 +205,6 @@ export default function ProductDetailClient({ product }: { product: Product }) {
               <div className="rounded-xl border border-slate-100 bg-slate-50 p-4">
                 <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-500">
                   <Thermometer className="h-3.5 w-3.5 text-emerald-600" /> Storage
-                  Instructions
                 </p>
                 <p className="mt-1.5 text-xs font-semibold text-slate-800">
                   {product.storage}
@@ -196,12 +214,11 @@ export default function ProductDetailClient({ product }: { product: Product }) {
           </div>
         </div>
 
-        {/* Related Products */}
         <section className="mt-8">
           <h2 className="text-xl font-extrabold text-slate-900 sm:text-2xl">
             Related Products
           </h2>
-          <div className="mt-4 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {fallbackRelated.map((rel) => (
               <ProductCard key={rel.id} product={rel} />
             ))}

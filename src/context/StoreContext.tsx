@@ -1,6 +1,7 @@
 "use client";
 
 import React, { createContext, useContext, useEffect, useState } from "react";
+import type { CartItem } from "@/types";
 import { PRODUCTS, SITE_DATA } from "@/data";
 
 interface ToastMessage {
@@ -10,12 +11,19 @@ interface ToastMessage {
 }
 
 interface StoreContextValue {
+  cart: CartItem[];
   wishlist: string[];
   location: string;
   isHydrated: boolean;
+  cartCount: number;
   wishlistCount: number;
+  addToCart: (productId: string, qty?: number) => void;
+  removeFromCart: (productId: string) => void;
+  updateQuantity: (productId: string, qty: number) => void;
+  clearCart: () => void;
   toggleWishlist: (productId: string) => void;
   isInWishlist: (productId: string) => boolean;
+  moveWishlistToCart: (productId: string) => void;
   setLocation: (loc: string) => void;
   showToast: (text: string, type?: "success" | "info") => void;
 }
@@ -23,11 +31,13 @@ interface StoreContextValue {
 const StoreContext = createContext<StoreContextValue | null>(null);
 
 const STORAGE_KEYS = {
-  WISHLIST: "chauhan_medical_wishlist_v1",
-  LOCATION: "chauhan_medical_location_v1",
+  CART: "chauhan_pharma_cart_v1",
+  WISHLIST: "chauhan_pharma_wishlist_v1",
+  LOCATION: "chauhan_group_location_v1",
 };
 
 export function StoreProvider({ children }: { children: React.ReactNode }) {
+  const [cart, setCart] = useState<CartItem[]>([]);
   const [wishlist, setWishlist] = useState<string[]>([]);
   const [location, setLocationState] = useState<string>(SITE_DATA.locations[0]);
   const [isHydrated, setIsHydrated] = useState(false);
@@ -35,8 +45,10 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     try {
+      const savedCart = localStorage.getItem(STORAGE_KEYS.CART);
       const savedWishlist = localStorage.getItem(STORAGE_KEYS.WISHLIST);
       const savedLoc = localStorage.getItem(STORAGE_KEYS.LOCATION);
+      if (savedCart) setCart(JSON.parse(savedCart));
       if (savedWishlist) setWishlist(JSON.parse(savedWishlist));
       if (savedLoc) setLocationState(savedLoc);
     } catch {
@@ -45,6 +57,11 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       setIsHydrated(true);
     }
   }, []);
+
+  useEffect(() => {
+    if (!isHydrated) return;
+    localStorage.setItem(STORAGE_KEYS.CART, JSON.stringify(cart));
+  }, [cart, isHydrated]);
 
   useEffect(() => {
     if (!isHydrated) return;
@@ -59,6 +76,41 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     }, 2800);
   };
 
+  const addToCart = (productId: string, qty = 1) => {
+    const product = PRODUCTS.find((p) => p.id === productId);
+    setCart((prev) => {
+      const existing = prev.find((item) => item.productId === productId);
+      if (existing) {
+        return prev.map((item) =>
+          item.productId === productId
+            ? { ...item, quantity: item.quantity + qty }
+            : item
+        );
+      }
+      return [...prev, { productId, quantity: qty }];
+    });
+    showToast(`${product ? product.name : "Item"} added to cart`);
+  };
+
+  const removeFromCart = (productId: string) => {
+    setCart((prev) => prev.filter((item) => item.productId !== productId));
+    showToast("Removed from cart", "info");
+  };
+
+  const updateQuantity = (productId: string, qty: number) => {
+    if (qty <= 0) {
+      removeFromCart(productId);
+      return;
+    }
+    setCart((prev) =>
+      prev.map((item) =>
+        item.productId === productId ? { ...item, quantity: qty } : item
+      )
+    );
+  };
+
+  const clearCart = () => setCart([]);
+
   const isInWishlist = (productId: string) => wishlist.includes(productId);
 
   const toggleWishlist = (productId: string) => {
@@ -66,36 +118,47 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     const exists = wishlist.includes(productId);
     if (exists) {
       setWishlist((prev) => prev.filter((id) => id !== productId));
-      showToast(`${product ? product.name : "Item"} removed from saved list`, "info");
+      showToast(`${product ? product.name : "Item"} removed from wishlist`, "info");
     } else {
       setWishlist((prev) => [...prev, productId]);
       showToast(`${product ? product.name : "Item"} saved to wishlist`);
     }
   };
 
+  const moveWishlistToCart = (productId: string) => {
+    addToCart(productId, 1);
+    setWishlist((prev) => prev.filter((id) => id !== productId));
+  };
+
   const setLocation = (loc: string) => {
     setLocationState(loc);
     localStorage.setItem(STORAGE_KEYS.LOCATION, loc);
-    showToast(`Store area set to ${loc}`, "info");
   };
 
+  const cartCount = cart.reduce((sum, item) => sum + item.quantity, 0);
   const wishlistCount = wishlist.length;
 
   return (
     <StoreContext.Provider
       value={{
+        cart,
         wishlist,
         location,
         isHydrated,
+        cartCount,
         wishlistCount,
+        addToCart,
+        removeFromCart,
+        updateQuantity,
+        clearCart,
         toggleWishlist,
         isInWishlist,
+        moveWishlistToCart,
         setLocation,
         showToast,
       }}
     >
       {children}
-      {/* Toast Notifications */}
       <div className="pointer-events-none fixed bottom-5 right-5 z-[100] flex flex-col gap-2">
         {toasts.map((t) => (
           <div

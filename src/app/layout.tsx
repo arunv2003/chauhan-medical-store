@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { StoreProvider } from "@/context/StoreContext";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import GroupHeader from "@/components/shared/GroupHeader";
+import GroupFooter from "@/components/shared/GroupFooter";
 
 export const metadata: Metadata = {
-  title: "Chauhan Medical Store | Paremnagar, Kasia, Kushinagar",
+  title: "CHAUHAN GROUP | Chauhan Pharma & Chauhan Tent House",
   description:
-    "Premium online pharmacy & medical store in Paremnagar, Kasia, Kushinagar, Uttar Pradesh. Shop genuine prescription medicines, OTC, Ayurvedic, baby care, vitamins, and health devices.",
+    "Your Trusted Partner in Healthcare & Celebrations. Explore Chauhan Pharma for genuine medicines & healthcare products, and Chauhan Tent House for royal wedding & event management in Kushinagar, Uttar Pradesh.",
 };
 
 export default function RootLayout({
@@ -20,9 +20,9 @@ export default function RootLayout({
       <body className="min-h-screen bg-white font-sans text-slate-900 antialiased">
         <StoreProvider>
           <div className="flex min-h-screen flex-col">
-            <Header />
+            <GroupHeader />
             <div className="flex-1">{children}</div>
-            <Footer />
+            <GroupFooter />
           </div>
         </StoreProvider>
       </body>

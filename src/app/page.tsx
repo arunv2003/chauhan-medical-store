@@ -1,315 +1,307 @@
 import Link from "next/link";
 import {
   ArrowRight,
+  Pill,
+  Sparkles,
   ShieldCheck,
-  Truck,
-  Stethoscope,
-  Clock,
   Award,
-  HeartPulse,
-  MapPin,
+  Users,
+  Headphones,
+  BadgeIndianRupee,
+  Phone,
+  MessageCircle,
+  CheckCircle2,
 } from "lucide-react";
-import { PRODUCTS, SITE_DATA } from "@/data";
-import type { ProductTag } from "@/types";
-import ProductCard from "@/components/ProductCard";
-import {
-  CategoryBrowser,
-  NewsletterSection,
-} from "@/components/HomeSections";
+import { GROUP_CONTACT, UNIFIED_GALLERY } from "@/data/tentHouseData";
 
-function ProductShelf({
-  title,
-  tag,
-  bgClass = "bg-white",
-}: {
-  title: string;
-  tag: ProductTag;
-  bgClass?: string;
-}) {
-  const items = PRODUCTS.filter((p) => p.tags.includes(tag)).slice(0, 4);
-
-  return (
-    <section className={`${bgClass} py-12 sm:py-16`}>
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <h2 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
-            {title}
-          </h2>
-          <Link
-            href={`/products?tag=${tag}`}
-            className="inline-flex items-center gap-1.5 text-sm font-bold text-sky-700 hover:underline"
-          >
-            View All <ArrowRight className="h-4 w-4" />
-          </Link>
-        </div>
-
-        <div className="mt-6 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
-          {items.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-export default function HomePage() {
+export default function ChauhanGroupHomePage() {
   return (
     <main>
-      {/* 1. Hero Banner */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-sky-50 via-white to-emerald-50/70 py-10 sm:py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid items-center gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-6">
-            
+      {/* Corporate Hero Section */}
+      <section className="relative overflow-hidden bg-slate-950 text-white">
+        <img
+          src="/images/group-hero-banner.jpg"
+          alt="Chauhan Group Corporate"
+          className="absolute inset-0 h-full w-full object-cover opacity-30"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-slate-950/75 via-slate-950/80 to-slate-950" />
 
-              <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:leading-[1.12]">
-                Your Trusted{" "}
-                <span className="text-sky-600">Medical Store</span> &amp;{" "}
-                <span className="text-emerald-600">Online Pharmacy</span>
-              </h1>
+        <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-amber-400">
+              CHAUHAN GROUP • KUSHINAGAR, UTTAR PRADESH
+            </p>
+            <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+              Your Trusted Partner in{" "}
+              <span className="text-sky-400">Healthcare</span> &amp;{" "}
+              <span className="text-amber-400">Celebrations</span>
+            </h1>
+            <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
+              Quality Healthcare Solutions and Memorable Event Experiences Under
+              One Roof.
+            </p>
+          </div>
 
-              <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600">
-                Shop 100% genuine prescription medicines, OTC remedies, Ayurvedic
-                wellness, baby care, and diagnostic health devices at{" "}
-                <strong>Chauhan Medical Store</strong>.
-              </p>
-
-              <div className="mt-7 flex flex-wrap gap-3.5">
-                <Link
-                  href="/products"
-                  className="inline-flex items-center gap-2 rounded-full bg-sky-600 px-7 py-3.5 text-sm font-bold text-white shadow-md shadow-sky-600/20 transition hover:bg-sky-700"
-                >
-                  Shop All Medicines
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-                <Link
-                  href="/contact"
-                  className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-white px-7 py-3.5 text-sm font-bold text-emerald-700 shadow-sm transition hover:bg-emerald-50"
-                >
-                  Visit Our Store
-                </Link>
-              </div>
-
-              <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
-                {[
-                  { icon: ShieldCheck, text: "100% Genuine Stock" },
-                  { icon: Truck, text: "Fast Kasia Delivery" },
-                  { icon: Clock, text: "Open 8 AM – 10 PM" },
-                ].map(({ icon: Icon, text }) => (
-                  <div
-                    key={text}
-                    className="flex items-center gap-2 rounded-xl border border-slate-200/80 bg-white px-3 py-2 text-xs font-bold text-slate-700 shadow-sm"
-                  >
-                    <Icon className="h-4 w-4 shrink-0 text-emerald-600" />
-                    <span>{text}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="lg:col-span-6">
-              <div className="relative overflow-hidden rounded-3xl border border-sky-100 bg-white shadow-xl">
+          {/* Two Prominent Business Cards */}
+          <div className="mt-12 grid gap-6 md:grid-cols-2">
+            {/* 1. Explore Chauhan Pharma */}
+            <div className="group flex flex-col justify-between overflow-hidden rounded-3xl border border-sky-400/30 bg-white text-slate-900 shadow-2xl transition hover:-translate-y-1">
+              <div className="relative h-52 overflow-hidden bg-sky-50">
                 <img
                   src="/images/hero-banner.jpg"
-                  alt="Chauhan Medical Store Pharmacy Counter"
-                  className="aspect-[16/10] w-full object-cover"
+                  alt="Chauhan Pharma"
+                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/45 via-transparent to-transparent" />
-                <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between rounded-2xl bg-white/95 p-3.5 shadow-lg backdrop-blur-sm">
-                  <div className="flex items-center gap-3">
-                    <img
-                      src="/images/logo.jpg"
-                      alt="Chauhan Medical Store"
-                      className="h-10 w-10 rounded-xl object-cover"
-                    />
-                    <div>
-                      <p className="text-sm font-extrabold text-slate-900">
-                        {SITE_DATA.store.name}
-                      </p>
-                      <p className="text-xs font-semibold text-emerald-700">
-                        Licensed Pharmacy • Kushinagar, UP
-                      </p>
-                    </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-sky-950/70 via-transparent to-transparent" />
+                <div className="absolute bottom-4 left-5 flex items-center gap-2 text-white">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-600">
+                    <Pill className="h-5 w-5" />
                   </div>
-                  <Link
-                    href="/services"
-                    className="hidden rounded-lg bg-emerald-600 px-3 py-1.5 text-xs font-bold text-white sm:inline-block"
-                  >
-                    Our Services
-                  </Link>
+                  <div>
+                    <h2 className="text-xl font-extrabold">CHAUHAN PHARMA</h2>
+                    <p className="text-xs text-sky-100">
+                      Medical Store &amp; Healthcare Products
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      {/* 2. Shop by Categories (22 categories) */}
-      <CategoryBrowser />
-
-      {/* 3. Health & Wellness Section */}
-      <section className="bg-slate-50 py-14 sm:py-18">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="overflow-hidden rounded-3xl border border-emerald-100 bg-gradient-to-r from-sky-900 via-sky-800 to-emerald-800 text-white shadow-xl">
-            <div className="grid items-center lg:grid-cols-12">
-              <div className="p-8 sm:p-12 lg:col-span-6">
-                <h2 className="text-2xl font-extrabold sm:text-4xl">
-                  Complete Family Wellness &amp; Preventive Care
-                </h2>
-                <p className="mt-3 text-sm leading-relaxed text-sky-100 sm:text-base">
-                  Explore immunity boosters, daily multivitamins, diabetic nutrition,
-                  blood pressure monitors, and Ayurvedic tonics curated for families
-                  in Paremnagar, Kasia, and across Kushinagar.
+              <div className="p-6 sm:p-8">
+                <p className="text-sm leading-relaxed text-slate-600">
+                  100% genuine prescription medicines, OTC remedies, Ayurvedic
+                  products, vitamins, baby care, and diagnostic health devices
+                  with online search &amp; cart management.
                 </p>
-                <div className="mt-6 flex flex-wrap gap-3">
-                  <Link
-                    href="/services"
-                    className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-6 py-3 text-sm font-bold text-white transition hover:bg-emerald-600"
-                  >
-                    Explore Healthcare Services
-                    <ArrowRight className="h-4 w-4" />
-                  </Link>
-                  <Link
-                    href="/products?category=vitamins-supplements"
-                    className="inline-flex items-center gap-2 rounded-full bg-white/15 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/25"
-                  >
-                    Shop Wellness
-                  </Link>
+                <ul className="mt-4 grid grid-cols-2 gap-2 text-xs font-semibold text-slate-700">
+                  <li className="flex items-center gap-1.5">
+                    <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+                    18+ Pharma Categories
+                  </li>
+                  <li className="flex items-center gap-1.5">
+                    <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+                    Genuine Batch Stock
+                  </li>
+                  <li className="flex items-center gap-1.5">
+                    <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+                    Health Devices &amp; Care
+                  </li>
+                  <li className="flex items-center gap-1.5">
+                    <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+                    Special Store Offers
+                  </li>
+                </ul>
+                <Link
+                  href="/pharma"
+                  className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-sky-600 px-6 py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-sky-700"
+                >
+                  Explore Chauhan Pharma
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
+
+            {/* 2. Explore Chauhan Tent House */}
+            <div className="group flex flex-col justify-between overflow-hidden rounded-3xl border border-amber-400/40 bg-[#fffbeb] text-slate-900 shadow-2xl transition hover:-translate-y-1">
+              <div className="relative h-52 overflow-hidden bg-amber-950">
+                <img
+                  src="/images/tent-hero-banner.jpg"
+                  alt="Chauhan Tent House"
+                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#451a03]/85 via-transparent to-transparent" />
+                <div className="absolute bottom-4 left-5 flex items-center gap-2 text-white">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#7f1d1d] text-amber-300">
+                    <Sparkles className="h-5 w-5" />
+                  </div>
+                  <div>
+                    <h2 className="text-xl font-extrabold text-amber-100">
+                      CHAUHAN TENT HOUSE
+                    </h2>
+                    <p className="text-xs text-amber-200">
+                      Wedding &amp; Event Management Services
+                    </p>
+                  </div>
                 </div>
               </div>
-              <div className="h-full lg:col-span-6">
-                <img
-                  src="/images/store-banner.jpg"
-                  alt="Health and Wellness Essentials"
-                  className="h-full min-h-[260px] w-full object-cover"
-                />
+
+              <div className="p-6 sm:p-8">
+                <p className="text-sm leading-relaxed text-[#451a03]/85">
+                  Royal wedding stages, floral mandaps, waterproof German hanger
+                  tents, luxury catering counters, DJ sound systems, LED walls,
+                  and complete celebration setups.
+                </p>
+                <ul className="mt-4 grid grid-cols-2 gap-2 text-xs font-semibold text-[#451a03]">
+                  <li className="flex items-center gap-1.5">
+                    <CheckCircle2 className="h-4 w-4 text-amber-600" />
+                    German Hanger Tents
+                  </li>
+                  <li className="flex items-center gap-1.5">
+                    <CheckCircle2 className="h-4 w-4 text-amber-600" />
+                    Mandap &amp; Stage Decor
+                  </li>
+                  <li className="flex items-center gap-1.5">
+                    <CheckCircle2 className="h-4 w-4 text-amber-600" />
+                    Catering &amp; Buffet Setup
+                  </li>
+                  <li className="flex items-center gap-1.5">
+                    <CheckCircle2 className="h-4 w-4 text-amber-600" />
+                    DJ, LED Wall &amp; Lights
+                  </li>
+                </ul>
+                <Link
+                  href="/tent-house"
+                  className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#7f1d1d] px-6 py-3.5 text-sm font-bold text-amber-100 shadow-sm transition hover:bg-[#5f1313]"
+                >
+                  Explore Chauhan Tent House
+                  <ArrowRight className="h-4 w-4 text-amber-300" />
+                </Link>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 7. Featured Products */}
-      <ProductShelf
-        title="Featured Products"
-        tag="featured"
-        bgClass="bg-white"
-      />
-
-      {/* 8. Trending Products */}
-      <ProductShelf
-        title="Trending Products"
-        tag="trending"
-        bgClass="bg-white"
-      />
-
-      {/* 10. Seasonal Healthcare Products */}
-      <ProductShelf
-        title="Seasonal Healthcare Products"
-        tag="seasonal"
-        bgClass="bg-emerald-50/40"
-      />
-
-      {/* 11. Why Choose Us */}
-      <section className="bg-white py-14 sm:py-16">
+      {/* Why Choose Chauhan Group */}
+      <section className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
-              Why Choose Chauhan Medical Store?
+            <h2 className="text-3xl font-extrabold tracking-tight text-slate-900">
+              Why Choose Chauhan Group?
             </h2>
+            <p className="mt-3 text-base text-slate-600">
+              One trusted family-led brand serving Kushinagar with integrity in
+              healthcare and excellence in grand celebrations.
+            </p>
           </div>
 
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
             {[
               {
                 icon: ShieldCheck,
-                title: "100% Authentic Medicines",
-                desc: "Every medicine is sourced from authorized distributors with verified batch & expiry.",
-              },
-              {
-                icon: Stethoscope,
-                title: "Pharmacist Support",
-                desc: "Helpful dosage guidance and clear instructions for every prescription.",
-              },
-              {
-                icon: HeartPulse,
-                title: "Cold-Chain Storage",
-                desc: "Temperature-controlled refrigeration for insulin, drops, and sensitive formulations.",
+                title: "Customer Satisfaction",
+                desc: "Thousands of happy families across Paremnagar, Kasia & Kushinagar.",
               },
               {
                 icon: Award,
-                title: "Trusted in Kushinagar",
-                desc: "Serving Paremnagar, Kasia, and nearby communities with fair pricing.",
+                title: "Quality Services",
+                desc: "100% genuine medicines & premium event infrastructure.",
+              },
+              {
+                icon: Users,
+                title: "Professional Team",
+                desc: "Trained pharmacy staff and experienced event decorators.",
+              },
+              {
+                icon: Headphones,
+                title: "Reliable Support",
+                desc: "Prompt assistance for daily medicine needs and event planning.",
+              },
+              {
+                icon: BadgeIndianRupee,
+                title: "Affordable Pricing",
+                desc: "Transparent billing and honest rates across both divisions.",
               },
             ].map(({ icon: Icon, title, desc }) => (
               <div
                 key={title}
-                className="rounded-2xl border border-slate-200 bg-sky-50/30 p-6 shadow-sm"
+                className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 text-center shadow-sm"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-600 text-white">
+                <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-xl bg-slate-900 text-amber-400">
                   <Icon className="h-5 w-5" />
                 </div>
-                <h3 className="mt-4 text-base font-bold text-slate-900">{title}</h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{desc}</p>
+                <h3 className="mt-4 text-sm font-bold text-slate-900">{title}</h3>
+                <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                  {desc}
+                </p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 12. Health Articles and Blogs */}
-      <section className="bg-sky-50/40 py-14 sm:py-16">
+      {/* Gallery Preview */}
+      <section className="bg-slate-50 py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <h2 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
-              Health Articles &amp; Blogs
-            </h2>
+            <div>
+              <h2 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
+                Chauhan Group Showcase Gallery
+              </h2>
+              <p className="mt-1 text-sm text-slate-600">
+                A glimpse into our pharmacy care and grand celebration setups.
+              </p>
+            </div>
             <Link
-              href="/blogs"
+              href="/gallery"
               className="inline-flex items-center gap-1.5 text-sm font-bold text-sky-700 hover:underline"
             >
-              Read All Articles <ArrowRight className="h-4 w-4" />
+              View Full Gallery <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
 
-          <div className="mt-7 grid gap-4 md:grid-cols-3">
-            {SITE_DATA.blogs.map((blog) => (
-              <article
-                key={blog.id}
-                className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:shadow-md"
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {UNIFIED_GALLERY.slice(0, 4).map((photo) => (
+              <Link
+                key={photo.id}
+                href="/gallery"
+                className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
               >
                 <img
-                  src={blog.image}
-                  alt={blog.title}
-                  className="aspect-[16/10] w-full object-cover"
+                  src={photo.image}
+                  alt={photo.title}
+                  className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105"
                 />
-                <div className="flex flex-1 flex-col p-5">
-                  <div className="flex items-center justify-between text-xs font-semibold text-sky-700">
-                    <span>{blog.category}</span>
-                    <span className="text-slate-400">{blog.readTime}</span>
-                  </div>
-                  <h3 className="mt-2 text-base font-bold text-slate-900">
-                    {blog.title}
-                  </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-slate-600">
-                    {blog.excerpt}
+                <div className="p-3.5">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-amber-700">
+                    {photo.division}
                   </p>
-                  <Link
-                    href="/blogs"
-                    className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-emerald-700 hover:underline"
-                  >
-                    Read Full Article <ArrowRight className="h-3.5 w-3.5" />
-                  </Link>
+                  <p className="mt-0.5 text-sm font-bold text-slate-900">
+                    {photo.title}
+                  </p>
                 </div>
-              </article>
+              </Link>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 16. Newsletter Subscription */}
-      <NewsletterSection />
+      {/* Unified Contact CTA */}
+      <section className="bg-gradient-to-r from-sky-900 via-slate-900 to-[#7f1d1d] py-14 text-white">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 text-center sm:px-6 md:flex-row md:text-left lg:px-8">
+          <div>
+            <h2 className="text-2xl font-extrabold sm:text-3xl">
+              Connect with Chauhan Group Today
+            </h2>
+            <p className="mt-2 text-sm text-slate-200">
+              {GROUP_CONTACT.address}
+            </p>
+          </div>
+          <div className="flex flex-wrap justify-center gap-3">
+            <a
+              href={`tel:${GROUP_CONTACT.phone.replace(/\s+/g, "")}`}
+              className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-slate-900 hover:bg-slate-100"
+            >
+              <Phone className="h-4 w-4 text-sky-700" />
+              Call Now
+            </a>
+            <a
+              href={`https://wa.me/${GROUP_CONTACT.whatsappNumber}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-emerald-600 px-6 py-3 text-sm font-bold text-white hover:bg-emerald-700"
+            >
+              <MessageCircle className="h-4 w-4" />
+              WhatsApp Us
+            </a>
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 px-6 py-3 text-sm font-bold text-white hover:bg-white/10"
+            >
+              Contact Page
+            </Link>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }

@@ -1,115 +1,114 @@
 import Link from "next/link";
-import { ShieldCheck, Target, Eye, HeartHandshake, Award, ArrowRight } from "lucide-react";
-import { SITE_DATA } from "@/data";
+import {
+  Target,
+  Eye,
+  HeartHandshake,
+  ShieldCheck,
+  Pill,
+  Sparkles,
+  ArrowRight,
+} from "lucide-react";
+import { GROUP_CONTACT } from "@/data/tentHouseData";
 
-export default function AboutPage() {
+export default function AboutGroupPage() {
   return (
     <div className="bg-white py-12 sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <h1 className="mt-3 text-3xl font-extrabold text-slate-900 sm:text-4xl">
-              About {SITE_DATA.store.name}
+              {GROUP_CONTACT.tagline}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              Located in <strong>Paremnagar, Kasia, Kushinagar, Uttar Pradesh</strong>,{" "}
-              Chauhan Medical Store was founded with a clear purpose: to make
-              genuine, affordable medicines and healthcare essentials easily
-              accessible to every family in our community.
+              Founded in Paremnagar, Kasia, District Kushinagar, Uttar Pradesh,{" "}
+              <strong>CHAUHAN GROUP</strong> unites two essential community
+              pillars under one trusted name: <strong>Chauhan Pharma</strong>{" "}
+              and <strong>Chauhan Tent House</strong>.
             </p>
             <p className="mt-3 text-sm leading-relaxed text-slate-600">
-              From critical prescription drugs and cold-chain insulin to baby care,
-              Ayurvedic tonics, and home diagnostic devices, we maintain strict
-              quality checks on every batch we stock.
+              Our journey began with a simple commitment: serve families with
+              honesty—whether protecting their health with genuine medicines or
+              making their weddings and milestones truly grand.
             </p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <Link
-                href="/products"
-                className="inline-flex items-center gap-2 rounded-full bg-sky-600 px-6 py-3 text-sm font-bold text-white hover:bg-sky-700"
-              >
-                Explore Products <ArrowRight className="h-4 w-4" />
-              </Link>
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 rounded-full border border-slate-200 px-6 py-3 text-sm font-bold text-slate-700 hover:bg-slate-50"
-              >
-                Visit Our Store
-              </Link>
-            </div>
           </div>
-
           <div className="lg:col-span-6">
             <img
-              src="/images/hero-banner.jpg"
-              alt="Chauhan Medical Store Interior"
-              className="aspect-[16/10] w-full rounded-3xl border border-slate-200 object-cover shadow-lg"
+              src="/images/group-hero-banner.jpg"
+              alt="Chauhan Group"
+              className="aspect-[16/10] w-full rounded-3xl object-cover shadow-lg"
             />
           </div>
         </div>
 
-        {/* Mission & Vision */}
-        <div className="mt-16 grid gap-6 md:grid-cols-2">
-          <div className="rounded-3xl border border-sky-100 bg-sky-50/50 p-8">
-            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-600 text-white">
-              <Target className="h-6 w-6" />
-            </div>
-            <h2 className="mt-4 text-xl font-extrabold text-slate-900">
-              Our Mission
+        {/* Business Overview */}
+        <div className="mt-14 grid gap-6 md:grid-cols-2">
+          <div className="rounded-3xl border border-sky-200 bg-sky-50/50 p-8">
+            <Pill className="h-8 w-8 text-sky-600" />
+            <h2 className="mt-3 text-xl font-extrabold text-slate-900">
+              CHAUHAN PHARMA
             </h2>
-            <p className="mt-2 text-sm leading-relaxed text-slate-600">
-              To deliver 100% authentic medicines, transparent pricing, and
-              attentive pharmacist guidance to residents of Paremnagar, Kasia,
-              and Kushinagar district every single day.
+            <p className="mt-2 text-sm text-slate-600">
+              Prescription medicines, OTC care, Ayurvedic products, baby care,
+              vitamins, and diagnostic health devices with genuine batch stock.
             </p>
+            <Link
+              href="/pharma"
+              className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-sky-700 hover:underline"
+            >
+              Visit Chauhan Pharma <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
 
-          <div className="rounded-3xl border border-emerald-100 bg-emerald-50/50 p-8">
-            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-600 text-white">
-              <Eye className="h-6 w-6" />
-            </div>
-            <h2 className="mt-4 text-xl font-extrabold text-slate-900">
-              Our Vision
+          <div className="rounded-3xl border border-amber-200 bg-[#fffbeb] p-8">
+            <Sparkles className="h-8 w-8 text-[#7f1d1d]" />
+            <h2 className="mt-3 text-xl font-extrabold text-[#451a03]">
+              CHAUHAN TENT HOUSE
             </h2>
-            <p className="mt-2 text-sm leading-relaxed text-slate-600">
-              To be Kushinagar&apos;s most trusted neighborhood healthcare hub,
-              blending modern digital convenience with warm, personal pharmacy
-              care.
+            <p className="mt-2 text-sm text-slate-700">
+              German hanger tents, royal wedding stage &amp; mandap decor,
+              catering setups, DJ sound systems, LED walls, and silent
+              generators.
+            </p>
+            <Link
+              href="/tent-house"
+              className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#7f1d1d] hover:underline"
+            >
+              Visit Chauhan Tent House <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </div>
+
+        {/* Mission, Vision & Values */}
+        <div className="mt-14 grid gap-6 md:grid-cols-3">
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+            <Target className="h-7 w-7 text-sky-600" />
+            <h3 className="mt-3 text-lg font-bold text-slate-900">Our Mission</h3>
+            <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+              Deliver reliable healthcare products and memorable celebration
+              services with transparent pricing and personal care.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+            <Eye className="h-7 w-7 text-emerald-600" />
+            <h3 className="mt-3 text-lg font-bold text-slate-900">Our Vision</h3>
+            <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+              To be Kushinagar&apos;s most respected multi-service family
+              enterprise known for quality, punctuality, and trust.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+            <HeartHandshake className="h-7 w-7 text-amber-600" />
+            <h3 className="mt-3 text-lg font-bold text-slate-900">Our Values</h3>
+            <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+              Integrity, authenticity, customer-first service, and community
+              responsibility in every interaction.
             </p>
           </div>
         </div>
 
-        {/* Healthcare Commitment */}
-        <div className="mt-16 rounded-3xl border border-slate-200 bg-slate-50 p-8 sm:p-12">
-          <h2 className="text-center text-2xl font-extrabold text-slate-900">
-            Our Healthcare Commitment
-          </h2>
-          <div className="mt-8 grid gap-6 sm:grid-cols-3">
-            {[
-              {
-                icon: ShieldCheck,
-                title: "Verified Supply Chain",
-                desc: "Direct procurement from authorized stockists with strict expiry tracking.",
-              },
-              {
-                icon: HeartHandshake,
-                title: "Patient-First Guidance",
-                desc: "Polite, clear explanations for dosage, storage, and home monitoring devices.",
-              },
-              {
-                icon: Award,
-                title: "Fair & Transparent Billing",
-                desc: "Honest discounts on MRP and clear itemized bills for every purchase.",
-              },
-            ].map(({ icon: Icon, title, desc }) => (
-              <div key={title} className="rounded-2xl bg-white p-6 shadow-sm">
-                <Icon className="h-8 w-8 text-emerald-600" />
-                <h3 className="mt-3 text-base font-bold text-slate-900">{title}</h3>
-                <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-                  {desc}
-                </p>
-              </div>
-            ))}
-          </div>
+        <div className="mt-10 flex items-center justify-center gap-2 text-xs font-bold text-slate-500">
+          <ShieldCheck className="h-4 w-4 text-emerald-600" />
+          <span>Serving Paremnagar, Kasia &amp; Kushinagar, Uttar Pradesh</span>
         </div>
       </div>
     </div>

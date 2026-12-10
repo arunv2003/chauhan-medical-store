@@ -110,8 +110,40 @@ export interface CartItem {
   quantity: number;
 }
 
-export interface UserProfile {
+export type TentServiceCategory =
+  | "Tent & Infrastructure"
+  | "Wedding Services"
+  | "Event Services"
+  | "Catering & Dining"
+  | "Lighting & Sound";
+
+export interface TentService {
+  id: string;
+  slug: string;
   name: string;
-  email: string;
-  phone: string;
+  category: TentServiceCategory;
+  shortDesc: string;
+  fullDesc: string;
+  image: string;
+  capacityOrSpec: string;
+  highlights: string[];
+  popular?: boolean;
+}
+
+export interface TentEventShowcase {
+  id: string;
+  title: string;
+  eventType: string;
+  location: string;
+  guests: string;
+  image: string;
+  summary: string;
+}
+
+export interface GalleryPhoto {
+  id: string;
+  title: string;
+  division: "Chauhan Pharma" | "Chauhan Tent House";
+  category: string;
+  image: string;
 }
