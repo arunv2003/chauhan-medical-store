@@ -9,20 +9,12 @@ export default function GroupFooter() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Group Overview */}
           <div className="lg:col-span-4">
-            <div className="flex items-center gap-3">
+            <div className="flex items-center">
               <img
-                src="/images/chauhan-group-logo.jpg"
-                alt="Chauhan Group"
-                className="h-11 w-11 rounded-xl object-cover"
+                src="/images/chauhan-navbar-footer-logo.jpg"
+                alt="Chauhan Group - Pharma & Tent House"
+                className="h-20 w-auto rounded-xl bg-white px-2.5 py-1.5 object-contain shadow-sm"
               />
-              <div>
-                <h3 className="text-lg font-extrabold text-white">
-                  {GROUP_CONTACT.groupName}
-                </h3>
-                <p className="text-xs font-medium text-amber-400">
-                  Healthcare &amp; Celebrations
-                </p>
-              </div>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-slate-400">
               {GROUP_CONTACT.tagline}. Serving families and businesses across

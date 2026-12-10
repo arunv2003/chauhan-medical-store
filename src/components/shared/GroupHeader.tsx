@@ -54,20 +54,12 @@ export default function GroupHeader() {
       <div className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-3">
+          <Link href="/" className="flex shrink-0 items-center">
             <img
-              src="/images/chauhan-group-logo.jpg"
-              alt="Chauhan Group Logo"
-              className="h-11 w-11 rounded-xl border border-slate-200 object-cover shadow-sm"
+              src="/images/chauhan-navbar-footer-logo.jpg"
+              alt="Chauhan Group - Pharma & Tent House"
+              className="h-12 w-auto object-contain"
             />
-            <div className="leading-tight">
-              <span className="block text-lg font-extrabold tracking-tight text-slate-900">
-                CHAUHAN GROUP
-              </span>
-              <span className="block text-[11px] font-semibold text-slate-500">
-                Healthcare &amp; Celebrations • Kushinagar, UP
-              </span>
-            </div>
           </Link>
 
           {/* Desktop Main Navigation */}

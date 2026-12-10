@@ -8,6 +8,10 @@ export const metadata: Metadata = {
   title: "CHAUHAN GROUP | Chauhan Pharma & Chauhan Tent House",
   description:
     "Your Trusted Partner in Healthcare & Celebrations. Explore Chauhan Pharma for genuine medicines & healthcare products, and Chauhan Tent House for royal wedding & event management in Kushinagar, Uttar Pradesh.",
+  icons: {
+    icon: "/images/chauhan-group-logo.jpg",
+    apple: "/images/chauhan-group-logo.jpg",
+  },
 };
 
 export default function RootLayout({
