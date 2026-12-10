@@ -13,7 +13,7 @@ export default function GroupFooter() {
               <img
                 src="/images/chauhan-navbar-footer-logo.jpg"
                 alt="Chauhan Group - Pharma & Tent House"
-                className="h-20 w-auto rounded-xl bg-white px-2.5 py-1.5 object-contain shadow-sm"
+                className="h-20 w-auto rounded-2xl object-contain shadow-sm"
               />
             </div>
             <p className="mt-4 text-sm leading-relaxed text-slate-400">

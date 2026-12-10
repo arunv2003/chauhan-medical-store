@@ -58,7 +58,7 @@ export default function GroupHeader() {
             <img
               src="/images/chauhan-navbar-footer-logo.jpg"
               alt="Chauhan Group - Pharma & Tent House"
-              className="h-12 w-auto object-contain"
+              className="h-12 w-auto rounded-2xl object-contain"
             />
           </Link>
 
