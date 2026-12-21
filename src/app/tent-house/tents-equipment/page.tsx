@@ -7,7 +7,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Rent pillarless waterproof German hanger tents, VIP tents, Pagoda tents, Shamiana, sofa sets, banquet chairs, and dining tables in Kushinagar.",
   path: "/tent-house/tents-equipment",
-  image: "/images/tent-german-hanger.jpg",
+  image: "/images/tent-german-hanger.webp",
 });
 
 export default function TentsEquipmentPage() {
@@ -16,7 +16,7 @@ export default function TentsEquipmentPage() {
       title="German Hanger, Waterproof Tents & Furniture"
       subtitle="Tent & Infrastructure"
       description="Pillarless waterproof German hanger structures, VIP tents, Pagoda tents, Shamiana, canopies, VIP sofa sets, banquet chairs, tables, and complete dining setups."
-      image="/images/tent-german-hanger.jpg"
+      image="/images/tent-german-hanger.webp"
       category="Tent & Infrastructure"
     />
   );

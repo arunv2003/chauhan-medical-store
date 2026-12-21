@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Heart, Star, FileText, ArrowRight } from "lucide-react";
 import type { Product } from "@/types";
 import { useStore } from "@/context/StoreContext";
+import ImageWithSkeleton from "@/components/shared/ImageWithSkeleton";
 
 export default function ProductCard({ product }: { product: Product }) {
   const { toggleWishlist, isInWishlist } = useStore();
@@ -17,10 +18,13 @@ export default function ProductCard({ product }: { product: Product }) {
           href={`/pharma/products/${product.slug}`}
           className="block h-full w-full"
         >
-          <img
+          <ImageWithSkeleton
             src={product.images[0]}
             alt={product.name}
+            width={400}
+            height={300}
             loading="lazy"
+            decoding="async"
             className="h-full w-full object-contain transition duration-300 group-hover:scale-[1.03]"
           />
         </Link>

@@ -20,6 +20,7 @@ import ProductCard from "@/components/ProductCard";
 import GallerySection from "@/components/shared/GallerySection";
 import TestimonialsSection from "@/components/shared/TestimonialsSection";
 import JsonLd from "@/components/shared/JsonLd";
+import ImageWithSkeleton from "@/components/shared/ImageWithSkeleton";
 import { SITE_URL, buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
@@ -27,7 +28,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Visit Chauhan Business Group in Paremnagar, Kasia, Kushinagar for genuine medicines and healthcare essentials at Chauhan Pharma, and German hanger tents, wedding mandap decor, and catering at Chauhan Tent House.",
   path: "/",
-  image: "/images/chauhan-group-main-banner.jpg",
+  image: "/images/chauhan-group-main-banner.webp",
 });
 
 export default function ChauhanBusinessGroupHomePage() {
@@ -43,7 +44,7 @@ export default function ChauhanBusinessGroupHomePage() {
           description:
             "Chauhan Pharma (medical store & pharmacy) and Chauhan Tent House (wedding tents, mandap decoration & catering) in Paremnagar, Kasia, Kushinagar.",
           url: `${SITE_URL}/`,
-          image: `${SITE_URL}/images/chauhan-group-main-banner.jpg`,
+          image: `${SITE_URL}/images/chauhan-group-main-banner.webp`,
           telephone: GROUP_CONTACT.phone,
           email: GROUP_CONTACT.email,
           address: {
@@ -62,22 +63,23 @@ export default function ChauhanBusinessGroupHomePage() {
           openingHours: "Mo-Su 08:00-22:00",
         }}
       />
-      {/* 1. Responsive Hero Banner */}
+      {/* 1. Responsive Hero Banner (Single viewport-matched download via <picture>) */}
       <section className="relative w-full overflow-hidden border-b border-slate-200 bg-white">
-        <img
-          src="/images/chauhan-group-mobile-banner.jpg"
-          alt="Chauhan Pharma and Chauhan Tent House"
-          fetchPriority="high"
-          decoding="async"
-          className="block h-auto w-full object-cover md:hidden"
-        />
-        <img
-          src="/images/chauhan-group-main-banner.jpg"
-          alt="Chauhan Pharma and Chauhan Tent House"
-          fetchPriority="high"
-          decoding="async"
-          className="hidden h-auto w-full object-cover md:block"
-        />
+        <picture>
+          <source
+            media="(min-width: 768px)"
+            srcSet="/images/chauhan-group-main-banner.webp"
+          />
+          <img
+            src="/images/chauhan-group-mobile-banner.webp"
+            alt="Chauhan Pharma and Chauhan Tent House"
+            width={1440}
+            height={600}
+            fetchPriority="high"
+            decoding="sync"
+            className="block h-auto w-full object-cover"
+          />
+        </picture>
 
         <div className="pointer-events-none absolute inset-x-0 bottom-3 flex items-center justify-between gap-2 px-3 sm:bottom-5 sm:px-6 lg:bottom-7 lg:px-10">
           <div className="pointer-events-auto flex items-center gap-2">
@@ -188,12 +190,13 @@ export default function ChauhanBusinessGroupHomePage() {
 
             <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
               <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-                <img
-                  src="/images/cat-wellness.jpg"
+                <ImageWithSkeleton
+                  src="/images/cat-wellness.webp"
                   alt="Chauhan Pharma products"
+                  wrapperClassName="relative aspect-[16/10] w-full overflow-hidden"
                   loading="lazy"
                   decoding="async"
-                  className="aspect-[16/10] w-full object-cover"
+                  className="h-full w-full object-cover"
                 />
                 <div className="p-4">
                   <h2 className="text-base font-bold text-sky-900">
@@ -211,12 +214,14 @@ export default function ChauhanBusinessGroupHomePage() {
               </div>
 
               <div className="overflow-hidden rounded-xl border border-amber-200 bg-[#fdfbf7]">
-                <img
-                  src="/images/tent-stage-mandap.jpg"
+                <ImageWithSkeleton
+                  src="/images/tent-stage-mandap.webp"
                   alt="Chauhan Tent House wedding stage"
+                  wrapperClassName="relative aspect-[16/10] w-full overflow-hidden"
+                  skeletonClassName="bg-amber-100/80"
                   loading="lazy"
                   decoding="async"
-                  className="aspect-[16/10] w-full object-cover"
+                  className="h-full w-full object-cover"
                 />
                 <div className="p-4">
                   <h2 className="text-base font-bold text-[#7f1d1d]">
@@ -383,12 +388,14 @@ export default function ChauhanBusinessGroupHomePage() {
                   href={`/tent-house/services/${srv.slug}`}
                   className="group overflow-hidden rounded-xl border border-amber-200 bg-[#fdfbf7] transition hover:border-amber-400 hover:shadow-md"
                 >
-                  <img
+                  <ImageWithSkeleton
                     src={srv.image}
                     alt={srv.name}
+                    wrapperClassName="relative aspect-[16/10] w-full overflow-hidden"
+                    skeletonClassName="bg-amber-100/80"
                     loading="lazy"
                     decoding="async"
-                    className="aspect-[16/10] w-full object-cover transition duration-300 group-hover:scale-105"
+                    className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                   <div className="p-4">
                     <span className="text-[11px] font-bold uppercase tracking-wide text-[#7f1d1d]">

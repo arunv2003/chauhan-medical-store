@@ -7,7 +7,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Book waterproof German hanger tents, wedding stage & mandap decoration, catering counters, DJ sound, LED walls, and silent generators with Chauhan Tent House in Paremnagar, Kasia, Kushinagar.",
   path: "/tent-house",
-  image: "/images/tent-hero-banner.jpg",
+  image: "/images/tent-hero-banner.webp",
 });
 import {
   ArrowRight,
@@ -42,7 +42,7 @@ export default function TentHouseHomePage() {
       {/* Full-Width Wedding / Event Hero Banner */}
       <section className="relative overflow-hidden bg-[#451a03] text-amber-50">
         <img
-          src="/images/tent-hero-banner.jpg"
+          src="/images/tent-hero-banner.webp"
           alt="Chauhan Tent House Royal Wedding Setup"
           className="absolute inset-0 h-full w-full object-cover opacity-40"
         />

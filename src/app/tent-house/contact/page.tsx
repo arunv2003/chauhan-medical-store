@@ -9,7 +9,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Contact Chauhan Tent House in Paremnagar, Kasia, Kushinagar for wedding date availability, German hanger quotes, and 24/7 event support.",
   path: "/tent-house/contact",
-  image: "/images/tent-hero-banner.jpg",
+  image: "/images/tent-hero-banner.webp",
 });
 
 export default function TentContactPage() {

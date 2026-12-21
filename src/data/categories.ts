@@ -15,7 +15,7 @@ export const CATEGORIES: CategoryItem[] = [
     group: "Medicines",
     description:
       "Authentic, batch-verified allopathic medicines for acute and chronic care including diabetes, blood pressure, cardiac, and pediatric prescriptions.",
-    image: "/images/cat-prescription.jpg",
+    image: "/images/cat-prescription.webp",
     badge: "Rx Verified",
     popularItems: [
       "Antibiotics & Fever Care",
@@ -30,7 +30,7 @@ export const CATEGORIES: CategoryItem[] = [
     group: "Wellness & Care",
     description:
       "Daily multivitamins, calcium & bone health, immunity boosters, protein nutrition, and energy supplements for all age groups.",
-    image: "/images/cat-wellness.jpg",
+    image: "/images/cat-wellness.webp",
     badge: "Immunity & Nutrition",
     popularItems: [
       "Multivitamin Tablets",
@@ -45,7 +45,7 @@ export const CATEGORIES: CategoryItem[] = [
     group: "Devices & First Aid",
     description:
       "Reliable home monitoring devices and diagnostic equipment to track your family's health accurately every day.",
-    image: "/images/cat-devices.jpg",
+    image: "/images/cat-devices.webp",
     badge: "Home Diagnostics",
     popularItems: [
       "Digital BP Monitors",
@@ -60,7 +60,7 @@ export const CATEGORIES: CategoryItem[] = [
     group: "Wellness & Care",
     description:
       "Gentle, dermatologist-tested baby skincare, infant nutrition, diapers, feeding essentials, and prenatal/postnatal care.",
-    image: "/images/cat-baby-care.jpg",
+    image: "/images/cat-baby-care.webp",
     badge: "Gentle Care",
     popularItems: [
       "Baby Lotions & Powders",
@@ -75,7 +75,7 @@ export const CATEGORIES: CategoryItem[] = [
     group: "Wellness & Care",
     description:
       "Trusted classical Ayurvedic formulations, herbal tonics, digestive care, joint pain oils, and natural immunity boosters.",
-    image: "/images/cat-ayurvedic.jpg",
+    image: "/images/cat-ayurvedic.webp",
     badge: "Natural & Herbal",
     popularItems: [
       "Chyawanprash & Tonics",
@@ -90,7 +90,7 @@ export const CATEGORIES: CategoryItem[] = [
     group: "Devices & First Aid",
     description:
       "Essential first-aid kits, sterile dressings, antiseptics, masks, sanitizers, and everyday personal hygiene products.",
-    image: "/images/cat-firstaid.jpg",
+    image: "/images/cat-firstaid.webp",
     badge: "Emergency Ready",
     popularItems: [
       "First Aid Kits & Bandages",

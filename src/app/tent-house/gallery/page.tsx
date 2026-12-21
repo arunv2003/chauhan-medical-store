@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { UNIFIED_GALLERY } from "@/data/tentHouseData";
 import { buildMetadata } from "@/lib/seo";
+import ImageWithSkeleton from "@/components/shared/ImageWithSkeleton";
 
 export const metadata: Metadata = buildMetadata({
   title: "Tent House Photo Gallery - Chauhan Tent House",
   description:
     "View real setups of wedding mandaps, German hangers, royal entry passages, gadda lounges, catering counters, and lighting by Chauhan Tent House.",
   path: "/tent-house/gallery",
-  image: "/images/tent-stage-mandap.jpg",
+  image: "/images/tent-stage-mandap.webp",
 });
 
 export default function TentGalleryPage() {
@@ -34,12 +35,14 @@ export default function TentGalleryPage() {
               key={photo.id}
               className="overflow-hidden rounded-lg border border-amber-200/80 bg-white"
             >
-              <img
+              <ImageWithSkeleton
                 src={photo.image}
                 alt={photo.title}
+                wrapperClassName="relative aspect-[4/3] w-full overflow-hidden"
+                skeletonClassName="bg-amber-100/80"
                 loading="lazy"
                 decoding="async"
-                className="aspect-[4/3] w-full object-cover"
+                className="h-full w-full object-cover"
               />
               <div className="p-4">
                 <span className="text-[11px] font-bold uppercase text-[#7f1d1d]">

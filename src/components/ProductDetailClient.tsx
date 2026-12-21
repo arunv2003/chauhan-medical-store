@@ -19,6 +19,7 @@ import { PRODUCTS } from "@/data";
 import { GROUP_CONTACT } from "@/data/tentHouseData";
 import { useStore } from "@/context/StoreContext";
 import ProductCard from "@/components/ProductCard";
+import ImageWithSkeleton from "@/components/shared/ImageWithSkeleton";
 
 export default function ProductDetailClient({ product }: { product: Product }) {
   const { toggleWishlist, isInWishlist } = useStore();
@@ -70,9 +71,11 @@ export default function ProductDetailClient({ product }: { product: Product }) {
         <div className="mt-4 grid gap-8 rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <div className="aspect-square overflow-hidden rounded-xl border border-slate-200 bg-white p-3">
-              <img
+              <ImageWithSkeleton
                 src={product.images[activeImage] || product.images[0]}
                 alt={product.name}
+                width={600}
+                height={600}
                 className="h-full w-full object-contain"
               />
             </div>

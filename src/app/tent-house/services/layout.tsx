@@ -6,7 +6,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Browse all 5 service categories from Chauhan Tent House: German hanger tents, wedding stage & mandap decor, event setups, catering, and DJ sound & lighting.",
   path: "/tent-house/services",
-  image: "/images/tent-stage-mandap.jpg",
+  image: "/images/tent-stage-mandap.webp",
 });
 
 export default function TentServicesLayout({

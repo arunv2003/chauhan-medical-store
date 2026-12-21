@@ -19,8 +19,12 @@ export default function GroupFooter() {
           {/* Group Overview & Tagline */}
           <div className="lg:col-span-4">
             <img
-              src="/images/chauhan-navbar-footer-logo.jpg"
+              src="/images/chauhan-navbar-footer-logo.webp"
               alt="Chauhan Business Group - Pharma & Tent House"
+              width={260}
+              height={64}
+              loading="lazy"
+              decoding="async"
               className="h-16 w-auto rounded-xl object-contain"
             />
             <p className="mt-3 text-sm font-semibold text-amber-300">

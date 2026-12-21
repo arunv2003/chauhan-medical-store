@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     template: "%s | Chauhan Business Group",
   },
   icons: {
-    icon: "/images/chauhan-group-logo.jpg",
-    apple: "/images/chauhan-group-logo.jpg",
+    icon: "/images/chauhan-group-logo.webp",
+    apple: "/images/chauhan-group-logo.webp",
   },
 };
 
@@ -52,7 +52,7 @@ export default function RootLayout({
               "@type": "Organization",
               name: "Chauhan Business Group",
               url: `${SITE_URL}/`,
-              logo: `${SITE_URL}/images/chauhan-navbar-footer-logo.jpg`,
+              logo: `${SITE_URL}/images/chauhan-navbar-footer-logo.webp`,
               email: GROUP_CONTACT.email,
               telephone: GROUP_CONTACT.phone,
               address: {

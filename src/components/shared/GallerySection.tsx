@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { X, ChevronLeft, ChevronRight, ZoomIn, ArrowRight } from "lucide-react";
 import { UNIFIED_GALLERY } from "@/data/tentHouseData";
+import ImageWithSkeleton from "@/components/shared/ImageWithSkeleton";
 
 const FILTERS = ["All", "Pharma", "Tent House"] as const;
 
@@ -73,9 +74,11 @@ export default function GallerySection({
               className="group overflow-hidden rounded-lg border border-slate-200 bg-white text-left transition hover:border-slate-300 hover:shadow-sm"
             >
               <div className="relative aspect-[4/3] overflow-hidden">
-                <img
+                <ImageWithSkeleton
                   src={photo.image}
                   alt={photo.title}
+                  width={400}
+                  height={300}
                   loading="lazy"
                   decoding="async"
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-105"

@@ -42,7 +42,7 @@ export default function AboutGroupPage() {
           </div>
           <div className="lg:col-span-6">
             <img
-              src="/images/group-hero-banner.jpg"
+              src="/images/group-hero-banner.webp"
               alt="Chauhan Business Group"
               className="aspect-[16/10] w-full rounded-xl object-cover shadow-md"
             />

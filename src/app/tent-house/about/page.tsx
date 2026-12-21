@@ -8,7 +8,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Learn about Chauhan Tent House in Paremnagar, Kasia, Kushinagar — supplying wedding tents, German hangers, mandap decor, catering setups, and generator backup.",
   path: "/tent-house/about",
-  image: "/images/tent-hero-banner.jpg",
+  image: "/images/tent-hero-banner.webp",
 });
 
 export default function TentAboutPage() {
@@ -42,7 +42,7 @@ export default function TentAboutPage() {
             </div>
           </div>
           <img
-            src="/images/tent-hero-banner.jpg"
+            src="/images/tent-hero-banner.webp"
             alt="Chauhan Tent House event setup"
             className="aspect-[16/10] w-full rounded-xl object-cover shadow-sm lg:col-span-6"
           />

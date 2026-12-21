@@ -7,7 +7,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Explore genuine prescription medicines, OTC remedies, vitamins, Ayurvedic products, baby care, and health devices at Chauhan Pharma in Paremnagar, Kasia, Kushinagar.",
   path: "/pharma",
-  image: "/images/hero-banner.jpg",
+  image: "/images/hero-banner.webp",
 });
 import {
   ArrowRight,
@@ -96,7 +96,7 @@ export default function PharmaHomePage() {
 
             <div className="lg:col-span-6">
               <img
-                src="/images/hero-banner.jpg"
+                src="/images/hero-banner.webp"
                 alt="Chauhan Pharma Store"
                 className="aspect-[16/10] w-full rounded-xl border border-slate-200 object-cover shadow-md"
               />

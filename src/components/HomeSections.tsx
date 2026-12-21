@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2, Mail, Copy, Check } from "lucide-react";
 import { CATEGORIES, SITE_DATA } from "@/data";
 import { useStore } from "@/context/StoreContext";
+import ImageWithSkeleton from "@/components/shared/ImageWithSkeleton";
 
 const CATEGORY_GROUPS = [
   "All (22)",
@@ -59,9 +60,11 @@ export function CategoryBrowser() {
               className="group flex flex-col items-center rounded-lg border border-slate-200 bg-white p-3 text-center transition hover:border-slate-300 hover:shadow-sm"
             >
               <div className="aspect-square w-full overflow-hidden rounded-lg bg-slate-50">
-                <img
+                <ImageWithSkeleton
                   src={cat.image}
                   alt={cat.name}
+                  width={300}
+                  height={300}
                   loading="lazy"
                   decoding="async"
                   className="h-full w-full object-cover transition duration-300 group-hover:scale-105"

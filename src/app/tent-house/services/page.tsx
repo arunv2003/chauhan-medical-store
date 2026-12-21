@@ -8,6 +8,7 @@ import {
   TENT_SERVICE_CATEGORIES,
   TENT_SUB_SERVICES,
 } from "@/data/tentHouseData";
+import ImageWithSkeleton from "@/components/shared/ImageWithSkeleton";
 
 export default function TentServicesPage() {
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
@@ -55,10 +56,14 @@ export default function TentServicesPage() {
               key={srv.id}
               className="flex flex-col overflow-hidden rounded-xl border border-amber-200 bg-white shadow-sm"
             >
-              <img
+              <ImageWithSkeleton
                 src={srv.image}
                 alt={srv.name}
-                className="aspect-[16/10] w-full object-cover"
+                wrapperClassName="relative aspect-[16/10] w-full overflow-hidden"
+                skeletonClassName="bg-amber-100/80"
+                loading="lazy"
+                decoding="async"
+                className="h-full w-full object-cover"
               />
               <div className="flex flex-1 flex-col p-6">
                 <span className="text-xs font-semibold text-[#7f1d1d]">

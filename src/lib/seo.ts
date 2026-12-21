@@ -17,7 +17,7 @@ export function buildMetadata({
   description,
   path = "/",
   keywords,
-  image = "/images/chauhan-group-main-banner.jpg",
+  image = "/images/chauhan-group-main-banner.webp",
   noIndex = false,
 }: {
   title: string;

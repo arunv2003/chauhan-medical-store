@@ -8,7 +8,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Learn about Chauhan Pharma in Paremnagar, Kasia, Kushinagar — verified batch medicines, cold-chain storage, and transparent counter billing.",
   path: "/pharma/about",
-  image: "/images/hero-banner.jpg",
+  image: "/images/hero-banner.webp",
 });
 
 export default function PharmaAboutPage() {
@@ -42,7 +42,7 @@ export default function PharmaAboutPage() {
             </div>
           </div>
           <img
-            src="/images/hero-banner.jpg"
+            src="/images/hero-banner.webp"
             alt="Chauhan Pharma store counter"
             className="aspect-[16/10] w-full rounded-xl border border-slate-200 object-cover shadow-sm lg:col-span-6"
           />
