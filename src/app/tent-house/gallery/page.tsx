@@ -37,6 +37,8 @@ export default function TentGalleryPage() {
               <img
                 src={photo.image}
                 alt={photo.title}
+                loading="lazy"
+                decoding="async"
                 className="aspect-[4/3] w-full object-cover"
               />
               <div className="p-4">

@@ -62,6 +62,8 @@ export function CategoryBrowser() {
                 <img
                   src={cat.image}
                   alt={cat.name}
+                  loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                 />
               </div>

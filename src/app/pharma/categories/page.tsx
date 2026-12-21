@@ -34,6 +34,8 @@ export default function PharmaCategoriesPage() {
               <img
                 src={cat.image}
                 alt={cat.name}
+                loading="lazy"
+                decoding="async"
                 className="aspect-[16/10] w-full object-cover transition duration-300 group-hover:scale-105"
               />
               <div className="p-4">

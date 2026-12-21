@@ -76,6 +76,8 @@ export default function GallerySection({
                 <img
                   src={photo.image}
                   alt={photo.title}
+                  loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 flex items-center justify-center bg-slate-900/0 transition group-hover:bg-slate-900/35">

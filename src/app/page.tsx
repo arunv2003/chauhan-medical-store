@@ -67,11 +67,15 @@ export default function ChauhanBusinessGroupHomePage() {
         <img
           src="/images/chauhan-group-mobile-banner.jpg"
           alt="Chauhan Pharma and Chauhan Tent House"
+          fetchPriority="high"
+          decoding="async"
           className="block h-auto w-full object-cover md:hidden"
         />
         <img
           src="/images/chauhan-group-main-banner.jpg"
           alt="Chauhan Pharma and Chauhan Tent House"
+          fetchPriority="high"
+          decoding="async"
           className="hidden h-auto w-full object-cover md:block"
         />
 
@@ -187,6 +191,8 @@ export default function ChauhanBusinessGroupHomePage() {
                 <img
                   src="/images/cat-wellness.jpg"
                   alt="Chauhan Pharma products"
+                  loading="lazy"
+                  decoding="async"
                   className="aspect-[16/10] w-full object-cover"
                 />
                 <div className="p-4">
@@ -208,6 +214,8 @@ export default function ChauhanBusinessGroupHomePage() {
                 <img
                   src="/images/tent-stage-mandap.jpg"
                   alt="Chauhan Tent House wedding stage"
+                  loading="lazy"
+                  decoding="async"
                   className="aspect-[16/10] w-full object-cover"
                 />
                 <div className="p-4">
@@ -378,6 +386,8 @@ export default function ChauhanBusinessGroupHomePage() {
                   <img
                     src={srv.image}
                     alt={srv.name}
+                    loading="lazy"
+                    decoding="async"
                     className="aspect-[16/10] w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                   <div className="p-4">
