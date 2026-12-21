@@ -32,19 +32,19 @@ export default function TentShowcasePage({
           Back to Chauhan Tent House
         </Link>
 
-        <div className="mt-5 grid items-center gap-8 rounded-3xl border border-amber-200 bg-white p-6 shadow-sm sm:p-10 lg:grid-cols-12">
+        <div className="mt-5 grid items-center gap-8 rounded-xl border border-amber-200 bg-white p-6 shadow-sm sm:p-10 lg:grid-cols-12">
           <div className="lg:col-span-6">
-            <span className="inline-flex rounded-full bg-[#7f1d1d] px-3 py-1 text-xs font-bold text-amber-200">
+            <p className="text-xs font-semibold text-[#7f1d1d]">
               {subtitle}
-            </span>
-            <h1 className="mt-3 text-3xl font-extrabold text-[#451a03]">
+            </p>
+            <h1 className="mt-1 text-3xl font-bold text-[#451a03]">
               {title}
             </h1>
             <p className="mt-3 text-sm leading-relaxed text-slate-600">
               {description}
             </p>
 
-            <h2 className="mt-6 text-xs font-extrabold uppercase tracking-wider text-[#7f1d1d]">
+            <h2 className="mt-6 text-xs font-bold uppercase tracking-wider text-[#7f1d1d]">
               What We Provide
             </h2>
             <ul className="mt-3 grid grid-cols-2 gap-2">
@@ -62,7 +62,7 @@ export default function TentShowcasePage({
             <div className="mt-7 flex flex-wrap gap-3">
               <Link
                 href="/tent-house/booking"
-                className="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-6 py-3 text-sm font-extrabold text-[#451a03] hover:bg-amber-400"
+                className="inline-flex items-center gap-2 rounded-lg bg-amber-500 px-5 py-2.5 text-sm font-semibold text-[#451a03] hover:bg-amber-400"
               >
                 <Calendar className="h-4 w-4" />
                 Book Enquiry
@@ -83,7 +83,7 @@ export default function TentShowcasePage({
             <img
               src={image}
               alt={title}
-              className="aspect-[16/11] w-full rounded-2xl object-cover shadow-md"
+              className="aspect-[16/11] w-full rounded-xl object-cover shadow-sm"
             />
           </div>
         </div>

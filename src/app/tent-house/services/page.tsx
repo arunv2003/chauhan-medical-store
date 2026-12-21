@@ -20,29 +20,26 @@ export default function TentServicesPage() {
   return (
     <div className="bg-[#fffbeb] py-12 text-[#451a03] sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center">
-          <span className="inline-flex rounded-full bg-[#7f1d1d] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-amber-200">
-            Chauhan Tent House
-          </span>
-          <h1 className="mt-3 text-3xl font-extrabold sm:text-4xl">
-            Our Tent, Wedding &amp; Event Services
+        <div className="max-w-2xl">
+          <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            Tent, Wedding &amp; Event Services
           </h1>
-          <p className="mx-auto mt-2 max-w-2xl text-sm text-slate-700">
-            Filter by service category to explore our complete range of wedding
-            tents, German hangers, mandap decor, catering setups, and DJ/lighting.
+          <p className="mt-2 text-sm text-slate-700">
+            Filter by service category to view wedding tents, German hangers,
+            mandap decor, catering setups, and sound &amp; lighting.
           </p>
         </div>
 
         {/* Category Filters */}
-        <div className="mt-8 flex flex-wrap justify-center gap-2.5">
+        <div className="mt-7 flex flex-wrap gap-2">
           {["All", ...TENT_SERVICE_CATEGORIES].map((cat) => (
             <button
               key={cat}
               type="button"
               onClick={() => setSelectedCategory(cat)}
-              className={`rounded-full px-4 py-2 text-xs font-bold transition ${
+              className={`rounded-lg px-4 py-2 text-xs font-semibold transition ${
                 selectedCategory === cat
-                  ? "bg-[#7f1d1d] text-amber-200 shadow-sm"
+                  ? "bg-[#7f1d1d] text-amber-100"
                   : "border border-amber-300 bg-white text-[#451a03] hover:bg-amber-50"
               }`}
             >
@@ -52,11 +49,11 @@ export default function TentServicesPage() {
         </div>
 
         {/* Filtered Service Cards */}
-        <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {filteredServices.map((srv) => (
-            <div
+            <article
               key={srv.id}
-              className="flex flex-col overflow-hidden rounded-2xl border border-amber-200 bg-white shadow-sm"
+              className="flex flex-col overflow-hidden rounded-xl border border-amber-200 bg-white shadow-sm"
             >
               <img
                 src={srv.image}
@@ -64,10 +61,10 @@ export default function TentServicesPage() {
                 className="aspect-[16/10] w-full object-cover"
               />
               <div className="flex flex-1 flex-col p-6">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#7f1d1d]">
+                <span className="text-xs font-semibold text-[#7f1d1d]">
                   {srv.category}
                 </span>
-                <h2 className="mt-1 text-xl font-extrabold text-[#451a03]">
+                <h2 className="mt-1 text-lg font-bold text-[#451a03]">
                   {srv.name}
                 </h2>
                 <p className="mt-2 text-xs leading-relaxed text-slate-600">
@@ -107,7 +104,7 @@ export default function TentServicesPage() {
                   </Link>
                 </div>
               </div>
-            </div>
+            </article>
           ))}
         </div>
       </div>

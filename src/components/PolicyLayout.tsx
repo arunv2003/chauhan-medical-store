@@ -28,11 +28,11 @@ export default function PolicyLayout({
           Back to Home
         </Link>
 
-        <div className="mt-4 rounded-3xl border border-slate-200 bg-white p-8 shadow-sm sm:p-12">
-          <span className="inline-flex rounded-full bg-sky-50 px-3 py-1 text-xs font-bold text-sky-700">
+        <div className="mt-4 rounded-xl border border-slate-200 bg-white p-8 shadow-sm sm:p-10">
+          <p className="text-xs font-medium text-slate-500">
             Last Updated: {updatedAt}
-          </span>
-          <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+          </p>
+          <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
             {title}
           </h1>
           <p className="mt-4 text-base leading-relaxed text-slate-600">{intro}</p>

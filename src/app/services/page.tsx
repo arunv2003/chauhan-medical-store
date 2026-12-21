@@ -25,7 +25,7 @@ export default function ServicesPage() {
     <div className="bg-slate-50 py-12 sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <h1 className="mt-3 text-3xl font-extrabold text-slate-900 sm:text-4xl">
+          <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
             Pharmacy &amp; Healthcare Guidance in Paremnagar
           </h1>
           <p className="mt-3 text-base text-slate-600">
@@ -72,8 +72,8 @@ export default function ServicesPage() {
           })}
         </div>
 
-        <div className="mt-12 rounded-3xl bg-gradient-to-r from-sky-700 to-emerald-700 p-8 text-center text-white sm:p-10">
-          <h2 className="text-2xl font-extrabold">
+        <div className="mt-12 rounded-xl bg-sky-800 p-8 text-center text-white sm:p-10">
+          <h2 className="text-2xl font-bold">
             Need Home Healthcare Devices or Prescription Guidance?
           </h2>
           <p className="mx-auto mt-2 max-w-xl text-sm text-sky-100">
@@ -82,14 +82,14 @@ export default function ServicesPage() {
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Link
-              href="/products"
-              className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-sky-800 hover:bg-sky-50"
+              href="/pharma/products"
+              className="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-sky-900 hover:bg-sky-50"
             >
               Browse Products <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3 text-sm font-bold text-white hover:bg-white/20"
+              href="/pharma/contact"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/20"
             >
               Contact Store
             </Link>

@@ -50,11 +50,8 @@ export default function TentBookingPage() {
   return (
     <div className="bg-[#fffbeb] py-12 text-[#451a03] sm:py-16">
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-        <div className="rounded-3xl border border-amber-200 bg-white p-6 shadow-md sm:p-10">
-          <span className="inline-flex rounded-full bg-[#7f1d1d] px-3 py-1 text-xs font-bold uppercase tracking-wider text-amber-200">
-            Booking Enquiry
-          </span>
-          <h1 className="mt-3 text-3xl font-extrabold text-[#451a03]">
+        <div className="rounded-xl border border-amber-200 bg-white p-6 shadow-sm sm:p-10">
+          <h1 className="text-2xl font-bold text-[#451a03] sm:text-3xl">
             Book Chauhan Tent House for Your Event
           </h1>
           <p className="mt-1.5 text-sm text-slate-600">

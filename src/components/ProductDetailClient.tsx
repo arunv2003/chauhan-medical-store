@@ -45,9 +45,9 @@ export default function ProductDetailClient({ product }: { product: Product }) {
           Back to All Pharma Products
         </Link>
 
-        <div className="mt-4 grid gap-8 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8 lg:grid-cols-12">
+        <div className="mt-4 grid gap-8 rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <div className="aspect-square overflow-hidden rounded-2xl border border-slate-100 bg-sky-50/40">
+            <div className="aspect-square overflow-hidden rounded-xl border border-slate-100 bg-sky-50/40">
               <img
                 src={product.images[activeImage] || product.images[0]}
                 alt={product.name}
@@ -97,7 +97,7 @@ export default function ProductDetailClient({ product }: { product: Product }) {
               </span>
             </div>
 
-            <h1 className="mt-3 text-2xl font-extrabold text-slate-900 sm:text-3xl">
+            <h1 className="mt-3 text-2xl font-bold text-slate-900 sm:text-3xl">
               {product.name}
             </h1>
             <p className="mt-1 text-sm font-semibold text-sky-700">
@@ -114,18 +114,6 @@ export default function ProductDetailClient({ product }: { product: Product }) {
               </span>
             </div>
 
-            <div className="mt-4 flex items-baseline gap-3 rounded-2xl bg-emerald-50/70 p-4">
-              <span className="text-3xl font-extrabold text-slate-900">
-                ₹{product.price}
-              </span>
-              <span className="text-sm text-slate-400 line-through">
-                MRP ₹{product.mrp}
-              </span>
-              <span className="rounded-lg bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">
-                Save {product.discountPercent}%
-              </span>
-            </div>
-
             <p className="mt-4 text-sm leading-relaxed text-slate-600">
               {product.description}
             </p>
@@ -139,7 +127,7 @@ export default function ProductDetailClient({ product }: { product: Product }) {
                 >
                   -
                 </button>
-                <span className="px-3 text-sm font-extrabold text-slate-900">
+                <span className="px-3 text-sm font-bold text-slate-900">
                   {qty}
                 </span>
                 <button
@@ -215,7 +203,7 @@ export default function ProductDetailClient({ product }: { product: Product }) {
         </div>
 
         <section className="mt-8">
-          <h2 className="text-xl font-extrabold text-slate-900 sm:text-2xl">
+          <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
             Related Products
           </h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

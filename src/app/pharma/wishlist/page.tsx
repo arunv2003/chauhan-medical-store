@@ -12,19 +12,19 @@ export default function PharmaWishlistPage() {
   return (
     <div className="bg-slate-50 py-12 sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <h1 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
+        <h1 className="text-2xl font-bold text-slate-900 sm:text-3xl">
           Pharma Wishlist ({savedProducts.length})
         </h1>
 
         {savedProducts.length === 0 ? (
-          <div className="mt-8 rounded-3xl border border-dashed border-slate-300 bg-white p-14 text-center">
+          <div className="mt-8 rounded-xl border border-dashed border-slate-300 bg-white p-14 text-center">
             <Heart className="mx-auto h-14 w-14 text-slate-300" />
             <h2 className="mt-4 text-xl font-bold text-slate-900">
               Your wishlist is empty
             </h2>
             <Link
               href="/pharma/products"
-              className="mt-6 inline-flex items-center gap-2 rounded-full bg-sky-600 px-6 py-3 text-sm font-bold text-white"
+              className="mt-6 inline-flex items-center gap-2 rounded-lg bg-sky-700 px-5 py-2.5 text-sm font-semibold text-white"
             >
               Explore Medicines <ArrowRight className="h-4 w-4" />
             </Link>
@@ -34,7 +34,7 @@ export default function PharmaWishlistPage() {
             {savedProducts.map((product) => (
               <div
                 key={product.id}
-                className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
+                className="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm"
               >
                 <Link href={`/pharma/products/${product.slug}`}>
                   <img
@@ -53,14 +53,9 @@ export default function PharmaWishlistPage() {
                   >
                     {product.name}
                   </Link>
-                  <div className="mt-2 flex items-baseline gap-2">
-                    <span className="text-base font-extrabold text-slate-900">
-                      ₹{product.price}
-                    </span>
-                    <span className="text-xs text-slate-400 line-through">
-                      ₹{product.mrp}
-                    </span>
-                  </div>
+                  <p className="mt-1 text-xs text-slate-500">
+                    {product.packSize}
+                  </p>
                   <div className="mt-auto flex gap-2 pt-4">
                     <button
                       type="button"

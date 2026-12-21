@@ -9,22 +9,14 @@ import {
   Minus,
   ArrowRight,
   CheckCircle2,
-  Tag,
+  MessageCircle,
 } from "lucide-react";
 import { PRODUCTS } from "@/data";
+import { GROUP_CONTACT } from "@/data/tentHouseData";
 import { useStore } from "@/context/StoreContext";
 
-const COUPONS: Record<string, number> = {
-  CHAUHAN18: 0.18,
-  IMMUNE15: 0.15,
-  DEVICE25: 0.25,
-};
-
 export default function PharmaCartPage() {
-  const { cart, updateQuantity, removeFromCart, clearCart, showToast } =
-    useStore();
-  const [couponInput, setCouponInput] = useState("");
-  const [appliedCoupon, setAppliedCoupon] = useState<string | null>(null);
+  const { cart, updateQuantity, removeFromCart, clearCart } = useStore();
   const [orderPlaced, setOrderPlaced] = useState(false);
 
   const detailedItems = cart
@@ -34,47 +26,31 @@ export default function PharmaCartPage() {
     })
     .filter((x): x is NonNullable<typeof x> => x !== null);
 
-  const mrpTotal = detailedItems.reduce(
-    (sum, i) => sum + i.product.mrp * i.quantity,
-    0
-  );
-  const sellingSubtotal = detailedItems.reduce(
-    (sum, i) => sum + i.product.price * i.quantity,
-    0
-  );
-  const productSavings = mrpTotal - sellingSubtotal;
-  const couponDiscount = appliedCoupon
-    ? Math.round(sellingSubtotal * (COUPONS[appliedCoupon] || 0))
-    : 0;
-  const totalAmount = Math.max(0, sellingSubtotal - couponDiscount);
+  const totalUnits = detailedItems.reduce((sum, i) => sum + i.quantity, 0);
 
-  const handleApplyCoupon = (e: React.FormEvent) => {
-    e.preventDefault();
-    const code = couponInput.trim().toUpperCase();
-    if (COUPONS[code]) {
-      setAppliedCoupon(code);
-      showToast(`Coupon ${code} applied!`);
-    } else {
-      showToast("Invalid coupon. Try CHAUHAN18, IMMUNE15, or DEVICE25", "info");
-    }
-  };
+  const whatsappSummary = encodeURIComponent(
+    `Hello Chauhan Pharma, I would like to enquire about:\n` +
+      detailedItems
+        .map((i) => `- ${i.product.name} (${i.product.packSize}) x ${i.quantity}`)
+        .join("\n")
+  );
 
   if (orderPlaced) {
     return (
       <div className="mx-auto max-w-2xl px-4 py-20 text-center">
         <CheckCircle2 className="mx-auto h-16 w-16 text-emerald-600" />
-        <h1 className="mt-4 text-3xl font-extrabold text-slate-900">
-          Order Request Saved!
+        <h1 className="mt-4 text-2xl font-bold text-slate-900">
+          Medicine List Saved
         </h1>
         <p className="mt-2 text-sm text-slate-600">
-          Thank you for choosing Chauhan Pharma. Your order summary has been
-          saved.
+          Thank you for choosing Chauhan Pharma. Visit our counter in
+          Paremnagar, Kasia, or message us on WhatsApp to confirm availability.
         </p>
         <Link
           href="/pharma/products"
-          className="mt-6 inline-flex items-center gap-2 rounded-full bg-sky-600 px-6 py-3 text-sm font-bold text-white hover:bg-sky-700"
+          className="mt-6 inline-flex items-center gap-2 rounded-lg bg-sky-700 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-800"
         >
-          Continue Shopping
+          Browse More Products
         </Link>
       </div>
     );
@@ -83,12 +59,12 @@ export default function PharmaCartPage() {
   return (
     <div className="bg-slate-50 py-12 sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <h1 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
-          Chauhan Pharma Cart ({detailedItems.length})
+        <h1 className="text-2xl font-bold text-slate-900 sm:text-3xl">
+          Selected Medicines ({detailedItems.length})
         </h1>
 
         {detailedItems.length === 0 ? (
-          <div className="mt-8 rounded-3xl border border-dashed border-slate-300 bg-white p-14 text-center">
+          <div className="mt-8 rounded-xl border border-dashed border-slate-300 bg-white p-14 text-center">
             <ShoppingBag className="mx-auto h-14 w-14 text-slate-300" />
             <h2 className="mt-4 text-xl font-bold text-slate-900">
               Your cart is empty
@@ -98,9 +74,9 @@ export default function PharmaCartPage() {
             </p>
             <Link
               href="/pharma/products"
-              className="mt-6 inline-flex items-center gap-2 rounded-full bg-sky-600 px-6 py-3 text-sm font-bold text-white hover:bg-sky-700"
+              className="mt-6 inline-flex items-center gap-2 rounded-lg bg-sky-700 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-800"
             >
-              Continue Shopping <ArrowRight className="h-4 w-4" />
+              Continue Browsing <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         ) : (
@@ -109,13 +85,13 @@ export default function PharmaCartPage() {
               {detailedItems.map(({ product, quantity }) => (
                 <div
                   key={product.id}
-                  className="flex flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:flex-row sm:items-center sm:justify-between"
+                  className="flex flex-col gap-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:flex-row sm:items-center sm:justify-between"
                 >
                   <div className="flex items-center gap-4">
                     <img
                       src={product.images[0]}
                       alt={product.name}
-                      className="h-20 w-20 rounded-xl border border-slate-100 object-cover"
+                      className="h-20 w-20 rounded-lg border border-slate-100 object-cover"
                     />
                     <div>
                       <Link
@@ -127,23 +103,16 @@ export default function PharmaCartPage() {
                       <p className="mt-0.5 text-xs text-slate-500">
                         {product.brand} • {product.packSize}
                       </p>
-                      <div className="mt-1.5 flex items-baseline gap-2">
-                        <span className="text-sm font-extrabold text-slate-900">
-                          ₹{product.price}
-                        </span>
-                        <span className="text-xs text-slate-400 line-through">
-                          ₹{product.mrp}
-                        </span>
-                      </div>
                     </div>
                   </div>
 
                   <div className="flex items-center justify-between gap-4 sm:justify-end">
-                    <div className="flex items-center rounded-xl border border-slate-200 bg-slate-50">
+                    <div className="flex items-center rounded-lg border border-slate-200 bg-slate-50">
                       <button
                         type="button"
                         onClick={() => updateQuantity(product.id, quantity - 1)}
                         className="p-2 text-slate-700"
+                        aria-label="Decrease quantity"
                       >
                         <Minus className="h-3.5 w-3.5" />
                       </button>
@@ -152,17 +121,16 @@ export default function PharmaCartPage() {
                         type="button"
                         onClick={() => updateQuantity(product.id, quantity + 1)}
                         className="p-2 text-slate-700"
+                        aria-label="Increase quantity"
                       >
                         <Plus className="h-3.5 w-3.5" />
                       </button>
                     </div>
-                    <p className="w-20 text-right text-sm font-extrabold text-slate-900">
-                      ₹{product.price * quantity}
-                    </p>
                     <button
                       type="button"
                       onClick={() => removeFromCart(product.id)}
                       className="rounded-lg p-2 text-slate-400 hover:bg-rose-50 hover:text-rose-600"
+                      aria-label="Remove item"
                     >
                       <Trash2 className="h-4 w-4" />
                     </button>
@@ -172,49 +140,35 @@ export default function PharmaCartPage() {
             </div>
 
             <div className="lg:col-span-4">
-              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-                <h2 className="text-lg font-extrabold text-slate-900">
-                  Bill Summary
+              <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+                <h2 className="text-lg font-bold text-slate-900">
+                  Enquiry Summary
                 </h2>
-                <form onSubmit={handleApplyCoupon} className="mt-4 flex gap-2">
-                  <div className="relative flex-1">
-                    <Tag className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
-                    <input
-                      type="text"
-                      value={couponInput}
-                      onChange={(e) => setCouponInput(e.target.value)}
-                      placeholder="Coupon (CHAUHAN18)"
-                      className="w-full rounded-xl border border-slate-200 py-2 pl-8 pr-3 text-xs font-semibold uppercase outline-none"
-                    />
-                  </div>
-                  <button
-                    type="submit"
-                    className="rounded-xl bg-slate-900 px-4 py-2 text-xs font-bold text-white"
-                  >
-                    Apply
-                  </button>
-                </form>
 
-                <div className="mt-5 space-y-2.5 border-t border-slate-100 pt-4 text-sm">
-                  <div className="flex justify-between text-slate-600">
-                    <span>Total MRP</span>
-                    <span>₹{mrpTotal}</span>
+                <div className="mt-4 space-y-2 border-t border-slate-100 pt-4 text-sm text-slate-600">
+                  <div className="flex justify-between">
+                    <span>Distinct Products</span>
+                    <span className="font-semibold text-slate-900">
+                      {detailedItems.length}
+                    </span>
                   </div>
-                  <div className="flex justify-between text-emerald-700">
-                    <span>Discount</span>
-                    <span>-₹{productSavings}</span>
-                  </div>
-                  {couponDiscount > 0 && (
-                    <div className="flex justify-between text-emerald-700">
-                      <span>Coupon ({appliedCoupon})</span>
-                      <span>-₹{couponDiscount}</span>
-                    </div>
-                  )}
-                  <div className="flex justify-between border-t border-slate-100 pt-3 text-base font-extrabold text-slate-900">
-                    <span>Total</span>
-                    <span>₹{totalAmount}</span>
+                  <div className="flex justify-between">
+                    <span>Total Quantity</span>
+                    <span className="font-semibold text-slate-900">
+                      {totalUnits}
+                    </span>
                   </div>
                 </div>
+
+                <a
+                  href={`https://wa.me/${GROUP_CONTACT.pharma.whatsappNumber}?text=${whatsappSummary}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-emerald-600 py-3 text-sm font-semibold text-white hover:bg-emerald-700"
+                >
+                  <MessageCircle className="h-4 w-4" />
+                  Enquire on WhatsApp
+                </a>
 
                 <button
                   type="button"
@@ -222,9 +176,9 @@ export default function PharmaCartPage() {
                     clearCart();
                     setOrderPlaced(true);
                   }}
-                  className="mt-6 w-full rounded-xl bg-emerald-600 py-3 text-sm font-bold text-white hover:bg-emerald-700"
+                  className="mt-3 w-full rounded-lg border border-slate-200 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
                 >
-                  Confirm Order Summary
+                  Clear &amp; Save Summary
                 </button>
               </div>
             </div>

@@ -11,7 +11,7 @@ import {
   CheckCircle2,
   Navigation,
   Pill,
-  Sparkles,
+  Tent,
 } from "lucide-react";
 import { GROUP_CONTACT } from "@/data/tentHouseData";
 
@@ -39,20 +39,21 @@ export default function ContactGroupPage() {
     <div className="bg-slate-50 py-12 sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <h1 className="mt-3 text-3xl font-extrabold text-slate-900 sm:text-4xl">
-            Get in Touch with Our Divisions
+          <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+            Contact Us
           </h1>
           <p className="mt-2 text-sm text-slate-600">
-            {GROUP_CONTACT.address}
+            Visit us in Paremnagar, Kasia, or reach out directly to our Pharma
+            or Tent House desk.
           </p>
         </div>
 
-        {/* Three Contact Cards: Common, Pharma, Tent House */}
+        {/* Three Contact Cards */}
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {/* Common Group */}
-          <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h2 className="text-lg font-extrabold text-slate-900">
-              CHAUHAN GROUP (Head Office)
+          <article className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h2 className="text-lg font-bold text-slate-900">
+              Chauhan Business Group
             </h2>
             <div className="mt-4 space-y-2.5 text-xs text-slate-600">
               <p className="flex items-start gap-2">
@@ -72,17 +73,17 @@ export default function ContactGroupPage() {
               href="https://www.google.com/maps/search/?api=1&query=Paremnagar+Kasia+Kushinagar+Uttar+Pradesh"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-4 py-2 text-xs font-bold text-white"
+              className="mt-5 inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800"
             >
               <Navigation className="h-3.5 w-3.5" /> Open Google Maps
             </a>
-          </div>
+          </article>
 
           {/* Chauhan Pharma */}
-          <div className="rounded-3xl border border-sky-200 bg-sky-50/50 p-6 shadow-sm">
-            <div className="flex items-center gap-2 text-sky-800">
+          <article className="rounded-xl border border-sky-200 bg-sky-50/40 p-6 shadow-sm">
+            <div className="flex items-center gap-2 text-sky-900">
               <Pill className="h-5 w-5" />
-              <h2 className="text-lg font-extrabold">CHAUHAN PHARMA</h2>
+              <h2 className="text-lg font-bold">Chauhan Pharma</h2>
             </div>
             <div className="mt-4 space-y-2.5 text-xs text-slate-700">
               <p className="flex items-center gap-2 font-bold">
@@ -102,17 +103,17 @@ export default function ContactGroupPage() {
               href={`https://wa.me/${GROUP_CONTACT.pharma.whatsappNumber}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-1.5 rounded-xl bg-sky-600 px-4 py-2 text-xs font-bold text-white hover:bg-sky-700"
+              className="mt-5 inline-flex items-center gap-1.5 rounded-lg bg-sky-700 px-4 py-2 text-xs font-semibold text-white hover:bg-sky-800"
             >
               <MessageCircle className="h-3.5 w-3.5" /> WhatsApp Pharma
             </a>
-          </div>
+          </article>
 
           {/* Chauhan Tent House */}
-          <div className="rounded-3xl border border-amber-300 bg-[#fffbeb] p-6 shadow-sm">
+          <article className="rounded-xl border border-amber-200 bg-[#fdfbf7] p-6 shadow-sm">
             <div className="flex items-center gap-2 text-[#7f1d1d]">
-              <Sparkles className="h-5 w-5" />
-              <h2 className="text-lg font-extrabold">CHAUHAN TENT HOUSE</h2>
+              <Tent className="h-5 w-5" />
+              <h2 className="text-lg font-bold">Chauhan Tent House</h2>
             </div>
             <div className="mt-4 space-y-2.5 text-xs text-[#451a03]">
               <p className="flex items-center gap-2 font-bold">
@@ -132,16 +133,16 @@ export default function ContactGroupPage() {
               href={`https://wa.me/${GROUP_CONTACT.tentHouse.whatsappNumber}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-1.5 rounded-xl bg-[#7f1d1d] px-4 py-2 text-xs font-bold text-amber-100 hover:bg-[#5f1313]"
+              className="mt-5 inline-flex items-center gap-1.5 rounded-lg bg-[#7f1d1d] px-4 py-2 text-xs font-semibold text-white hover:bg-[#5f1313]"
             >
               <MessageCircle className="h-3.5 w-3.5" /> WhatsApp Tent House
             </a>
-          </div>
+          </article>
         </div>
 
         {/* Contact Form */}
-        <div className="mx-auto mt-12 max-w-3xl rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-10">
-          <h2 className="text-xl font-extrabold text-slate-900">
+        <div className="mx-auto mt-12 max-w-3xl rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-10">
+          <h2 className="text-xl font-bold text-slate-900">
             Send a Direct Enquiry
           </h2>
           {sent ? (

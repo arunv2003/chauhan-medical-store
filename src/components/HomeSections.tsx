@@ -29,12 +29,9 @@ export function CategoryBrowser() {
     <section id="categories" className="bg-slate-50/70 py-14 sm:py-18">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
-          <div>
-           
-            <h2 className="mt-2.5 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
-              Shop by Categories
-            </h2>
-          </div>
+          <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+            Shop by Categories
+          </h2>
 
           <div className="flex flex-wrap gap-2">
             {CATEGORY_GROUPS.map((g) => (
@@ -42,9 +39,9 @@ export function CategoryBrowser() {
                 key={g}
                 type="button"
                 onClick={() => setGroup(g)}
-                className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
+                className={`rounded-lg px-3.5 py-1.5 text-xs font-semibold transition ${
                   group === g
-                    ? "bg-sky-600 text-white shadow-sm"
+                    ? "bg-sky-700 text-white"
                     : "border border-slate-200 bg-white text-slate-600 hover:border-sky-300 hover:text-sky-700"
                 }`}
               >
@@ -59,16 +56,16 @@ export function CategoryBrowser() {
             <Link
               key={cat.id}
               href={`/pharma/products?category=${cat.id}`}
-              className="group flex flex-col items-center rounded-2xl border border-slate-200/90 bg-white p-3.5 text-center shadow-sm transition hover:-translate-y-1 hover:border-emerald-300 hover:shadow-md"
+              className="group flex flex-col items-center rounded-xl border border-slate-200 bg-white p-3.5 text-center transition hover:border-emerald-300 hover:shadow-sm"
             >
-              <div className="aspect-square w-full overflow-hidden rounded-xl bg-sky-50">
+              <div className="aspect-square w-full overflow-hidden rounded-lg bg-slate-50">
                 <img
                   src={cat.image}
                   alt={cat.name}
                   className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                 />
               </div>
-              <h3 className="mt-3 text-xs font-bold text-slate-800 group-hover:text-emerald-700 sm:text-sm">
+              <h3 className="mt-3 text-xs font-semibold text-slate-800 group-hover:text-emerald-700 sm:text-sm">
                 {cat.name}
               </h3>
             </Link>
@@ -80,7 +77,7 @@ export function CategoryBrowser() {
             <button
               type="button"
               onClick={() => setShowAll(!showAll)}
-              className="inline-flex items-center gap-2 rounded-full border border-sky-200 bg-white px-6 py-2.5 text-xs font-bold text-sky-700 shadow-sm transition hover:bg-sky-50"
+              className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-xs font-semibold text-slate-800 transition hover:bg-slate-50"
             >
               {showAll ? "Show Fewer Categories" : `View All ${CATEGORIES.length} Categories`}
               <ArrowRight className="h-3.5 w-3.5" />

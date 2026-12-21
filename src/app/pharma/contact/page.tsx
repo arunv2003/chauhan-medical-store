@@ -6,11 +6,8 @@ export default function PharmaContactPage() {
   return (
     <div className="bg-slate-50 py-12 sm:py-16">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="rounded-3xl border border-sky-200 bg-white p-8 shadow-sm sm:p-12">
-          <span className="inline-flex rounded-full bg-sky-100 px-3 py-1 text-xs font-bold uppercase tracking-wider text-sky-800">
-            Chauhan Pharma Contact
-          </span>
-          <h1 className="mt-3 text-3xl font-extrabold text-slate-900">
+        <div className="rounded-xl border border-sky-200 bg-white p-8 shadow-sm sm:p-10">
+          <h1 className="text-2xl font-bold text-slate-900 sm:text-3xl">
             Contact Chauhan Pharma
           </h1>
           <p className="mt-2 text-sm text-slate-600">

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import {
   ArrowRight,
-  Sparkles,
+  Tent,
   CheckCircle2,
   Star,
   Calendar,
@@ -40,26 +40,26 @@ export default function TentHouseHomePage() {
 
         <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
           <div className="max-w-2xl">
-            <h1 className="mt-5 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 className="text-3xl font-bold tracking-tight text-white sm:text-5xl">
               Make Every Celebration{" "}
               <span className="text-amber-400">Memorable</span>
             </h1>
             <p className="mt-5 text-base leading-relaxed text-amber-100/90 sm:text-lg">
-              Royal wedding tents, German hangers, floral mandaps, luxury
-              catering setups, DJ sound systems, and LED lighting across
-              Paremnagar, Kasia, and Kushinagar.
+              Wedding tents, German hangers, floral mandaps, catering counters,
+              DJ sound systems, and generator backup across Paremnagar, Kasia,
+              and Kushinagar.
             </p>
-            <div className="mt-8 flex flex-wrap gap-4">
+            <div className="mt-8 flex flex-wrap gap-3">
               <Link
                 href="/tent-house/services"
-                className="inline-flex items-center gap-2 rounded-full bg-amber-500 px-7 py-3.5 text-sm font-extrabold text-[#451a03] shadow-lg transition hover:bg-amber-400"
+                className="inline-flex items-center gap-2 rounded-lg bg-amber-500 px-6 py-3 text-sm font-bold text-[#451a03] shadow-sm transition hover:bg-amber-400"
               >
                 Explore Our Services
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
                 href="/tent-house/booking"
-                className="inline-flex items-center gap-2 rounded-full border border-amber-300/50 bg-[#7f1d1d]/80 px-7 py-3.5 text-sm font-bold text-amber-100 transition hover:bg-[#7f1d1d]"
+                className="inline-flex items-center gap-2 rounded-lg border border-amber-300/50 bg-[#7f1d1d]/80 px-6 py-3 text-sm font-semibold text-amber-100 transition hover:bg-[#7f1d1d]"
               >
                 <Calendar className="h-4 w-4 text-amber-300" />
                 Book Event Enquiry
@@ -73,14 +73,9 @@ export default function TentHouseHomePage() {
       <section className="py-14 sm:py-18">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <span className="text-xs font-extrabold uppercase tracking-wider text-[#7f1d1d]">
-                Complete Event Solutions
-              </span>
-              <h2 className="mt-1 text-2xl font-extrabold text-[#451a03] sm:text-3xl">
-                Popular Tent &amp; Decoration Services
-              </h2>
-            </div>
+            <h2 className="text-2xl font-bold text-[#451a03] sm:text-3xl">
+              Popular Tent &amp; Decoration Services
+            </h2>
             <Link
               href="/tent-house/services"
               className="inline-flex items-center gap-1.5 text-sm font-bold text-[#7f1d1d] hover:underline"
@@ -102,7 +97,7 @@ export default function TentHouseHomePage() {
                     alt={srv.name}
                     className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                   />
-                  <span className="absolute left-3 top-3 rounded-full bg-[#7f1d1d] px-3 py-1 text-[11px] font-bold text-amber-200">
+                  <span className="absolute left-3 top-3 rounded-md bg-[#7f1d1d] px-2.5 py-1 text-[11px] font-semibold text-amber-200">
                     {srv.category}
                   </span>
                 </div>
@@ -220,8 +215,8 @@ export default function TentHouseHomePage() {
                 desc: "All-weather sturdy structures for worry-free celebrations.",
               },
               {
-                icon: Sparkles,
-                title: "Royal Maroon & Gold Decor",
+                icon: Tent,
+                title: "Maroon & Gold Decor",
                 desc: "Custom stage, mandap, Haldi & Mehndi floral themes.",
               },
               {

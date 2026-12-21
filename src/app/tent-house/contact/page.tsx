@@ -6,11 +6,8 @@ export default function TentContactPage() {
   return (
     <div className="bg-[#fffbeb] py-12 text-[#451a03] sm:py-16">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="rounded-3xl border border-amber-200 bg-white p-8 shadow-sm sm:p-12">
-          <span className="inline-flex rounded-full bg-[#7f1d1d] px-3 py-1 text-xs font-bold uppercase tracking-wider text-amber-200">
-            Contact Tent House
-          </span>
-          <h1 className="mt-3 text-3xl font-extrabold">
+        <div className="rounded-xl border border-amber-200 bg-white p-8 shadow-sm sm:p-10">
+          <h1 className="text-2xl font-bold sm:text-3xl">
             Contact Chauhan Tent House
           </h1>
           <p className="mt-2 text-sm text-slate-600">

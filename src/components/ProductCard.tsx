@@ -13,7 +13,7 @@ export default function ProductCard({ product }: { product: Product }) {
   const wishlisted = isInWishlist(product.id);
 
   return (
-    <article className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-sky-200 hover:shadow-lg">
+    <article className="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition hover:border-sky-300 hover:shadow-md">
       <div className="relative aspect-[4/3] w-full overflow-hidden bg-sky-50/40">
         <Link
           href={`/pharma/products/${product.slug}`}
@@ -25,10 +25,6 @@ export default function ProductCard({ product }: { product: Product }) {
             className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
           />
         </Link>
-
-        <span className="absolute left-3 top-3 rounded-full bg-emerald-600 px-2.5 py-0.5 text-[11px] font-bold text-white shadow-sm">
-          {product.discountPercent}% OFF
-        </span>
 
         {product.isPrescriptionRequired && (
           <span className="absolute bottom-3 left-3 inline-flex items-center gap-1 rounded-full bg-sky-700/95 px-2.5 py-0.5 text-[10px] font-bold text-white">
@@ -70,15 +66,6 @@ export default function ProductCard({ product }: { product: Product }) {
         <p className="mt-1 text-xs text-slate-500">{product.packSize}</p>
 
         <div className="mt-auto pt-4">
-          <div className="flex items-baseline gap-2">
-            <span className="text-lg font-extrabold text-slate-900">
-              ₹{product.price}
-            </span>
-            <span className="text-xs text-slate-400 line-through">
-              MRP ₹{product.mrp}
-            </span>
-          </div>
-
           {cartItem ? (
             <div className="mt-3 flex items-center justify-between rounded-xl border border-emerald-200 bg-emerald-50 px-2 py-1.5">
               <button
@@ -89,7 +76,7 @@ export default function ProductCard({ product }: { product: Product }) {
               >
                 <Minus className="h-3.5 w-3.5" />
               </button>
-              <span className="text-xs font-extrabold text-emerald-900">
+              <span className="text-xs font-bold text-emerald-900">
                 {cartItem.quantity} in Cart
               </span>
               <button

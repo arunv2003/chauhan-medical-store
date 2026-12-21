@@ -5,7 +5,7 @@ import {
   HeartHandshake,
   ShieldCheck,
   Pill,
-  Sparkles,
+  Tent,
   ArrowRight,
 } from "lucide-react";
 import { GROUP_CONTACT } from "@/data/tentHouseData";
@@ -16,36 +16,36 @@ export default function AboutGroupPage() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-12">
           <div className="lg:col-span-6">
-            <h1 className="mt-3 text-3xl font-extrabold text-slate-900 sm:text-4xl">
+            <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
               {GROUP_CONTACT.tagline}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              Founded in Paremnagar, Kasia, District Kushinagar, Uttar Pradesh,{" "}
-              <strong>CHAUHAN GROUP</strong> unites two essential community
-              pillars under one trusted name: <strong>Chauhan Pharma</strong>{" "}
-              and <strong>Chauhan Tent House</strong>.
+              Based in Paremnagar, Kasia, District Kushinagar, Uttar Pradesh,{" "}
+              <strong>Chauhan Business Group</strong> runs two local
+              divisions: <strong>Chauhan Pharma</strong> and{" "}
+              <strong>Chauhan Tent House</strong>.
             </p>
             <p className="mt-3 text-sm leading-relaxed text-slate-600">
-              Our journey began with a simple commitment: serve families with
-              honesty—whether protecting their health with genuine medicines or
-              making their weddings and milestones truly grand.
+              We focus on practical, dependable service—supplying genuine
+              medicines at our pharmacy counter and setting up weddings and
+              family events on schedule.
             </p>
           </div>
           <div className="lg:col-span-6">
             <img
               src="/images/group-hero-banner.jpg"
-              alt="Chauhan Group"
-              className="aspect-[16/10] w-full rounded-3xl object-cover shadow-lg"
+              alt="Chauhan Business Group"
+              className="aspect-[16/10] w-full rounded-xl object-cover shadow-md"
             />
           </div>
         </div>
 
         {/* Business Overview */}
         <div className="mt-14 grid gap-6 md:grid-cols-2">
-          <div className="rounded-3xl border border-sky-200 bg-sky-50/50 p-8">
-            <Pill className="h-8 w-8 text-sky-600" />
-            <h2 className="mt-3 text-xl font-extrabold text-slate-900">
-              CHAUHAN PHARMA
+          <div className="rounded-xl border border-slate-200 bg-sky-50/40 p-7">
+            <Pill className="h-7 w-7 text-sky-700" />
+            <h2 className="mt-3 text-xl font-bold text-slate-900">
+              Chauhan Pharma
             </h2>
             <p className="mt-2 text-sm text-slate-600">
               Prescription medicines, OTC care, Ayurvedic products, baby care,
@@ -59,10 +59,10 @@ export default function AboutGroupPage() {
             </Link>
           </div>
 
-          <div className="rounded-3xl border border-amber-200 bg-[#fffbeb] p-8">
-            <Sparkles className="h-8 w-8 text-[#7f1d1d]" />
-            <h2 className="mt-3 text-xl font-extrabold text-[#451a03]">
-              CHAUHAN TENT HOUSE
+          <div className="rounded-xl border border-amber-200 bg-[#fdfbf7] p-7">
+            <Tent className="h-7 w-7 text-[#7f1d1d]" />
+            <h2 className="mt-3 text-xl font-bold text-[#451a03]">
+              Chauhan Tent House
             </h2>
             <p className="mt-2 text-sm text-slate-700">
               German hanger tents, royal wedding stage &amp; mandap decor,
@@ -84,24 +84,24 @@ export default function AboutGroupPage() {
             <Target className="h-7 w-7 text-sky-600" />
             <h3 className="mt-3 text-lg font-bold text-slate-900">Our Mission</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-              Deliver reliable healthcare products and memorable celebration
-              services with transparent pricing and personal care.
+              Provide genuine medicines and well-organized event setups at
+              transparent, fair prices.
             </p>
           </div>
-          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-6">
             <Eye className="h-7 w-7 text-emerald-600" />
             <h3 className="mt-3 text-lg font-bold text-slate-900">Our Vision</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-              To be Kushinagar&apos;s most respected multi-service family
-              enterprise known for quality, punctuality, and trust.
+              Grow steadily in Kushinagar by keeping our pharmacy stock
+              reliable and our event setups punctual.
             </p>
           </div>
-          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-6">
             <HeartHandshake className="h-7 w-7 text-amber-600" />
             <h3 className="mt-3 text-lg font-bold text-slate-900">Our Values</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-              Integrity, authenticity, customer-first service, and community
-              responsibility in every interaction.
+              Honest billing, verified stock, and respectful service for every
+              family we work with.
             </p>
           </div>
         </div>

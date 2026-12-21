@@ -5,6 +5,8 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
   Phone,
+  Mail,
+  MapPin,
   MessageCircle,
   Menu,
   X,
@@ -12,7 +14,8 @@ import {
   Heart,
   ShoppingCart,
   Pill,
-  Sparkles,
+  Tent,
+  ChevronDown,
 } from "lucide-react";
 import { useStore } from "@/context/StoreContext";
 import { GROUP_CONTACT } from "@/data/tentHouseData";
@@ -22,20 +25,12 @@ export default function GroupHeader() {
   const router = useRouter();
   const { cartCount, wishlistCount } = useStore();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [businessMenuOpen, setBusinessMenuOpen] = useState(false);
   const [pharmaSearch, setPharmaSearch] = useState("");
 
   const isPharma =
     pathname.startsWith("/pharma") || pathname.startsWith("/products");
   const isTent = pathname.startsWith("/tent-house");
-
-  const mainNav = [
-    { href: "/", label: "Home" },
-    { href: "/about", label: "About Us" },
-    { href: "/pharma", label: "Chauhan Pharma" },
-    { href: "/tent-house", label: "Chauhan Tent House" },
-    { href: "/gallery", label: "Gallery" },
-    { href: "/contact", label: "Contact Us" },
-  ];
 
   const handlePharmaSearch = (e: React.FormEvent) => {
     e.preventDefault();
@@ -50,66 +45,175 @@ export default function GroupHeader() {
 
   return (
     <header className="sticky top-0 z-50 bg-white shadow-sm">
-      {/* Main Chauhan Group Corporate Header */}
+      {/* Top Information Bar (Navy Blue Corporate) */}
+      <div className="bg-slate-900 px-4 py-2 text-xs text-slate-200">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
+            <a
+              href={`tel:${GROUP_CONTACT.phone.replace(/\s+/g, "")}`}
+              className="flex items-center gap-1.5 font-semibold text-white hover:text-amber-300"
+            >
+              <Phone className="h-3.5 w-3.5 text-amber-400" />
+              {GROUP_CONTACT.phone}
+            </a>
+            <a
+              href={`mailto:${GROUP_CONTACT.email}`}
+              className="hidden items-center gap-1.5 hover:text-white sm:flex"
+            >
+              <Mail className="h-3.5 w-3.5 text-sky-400" />
+              {GROUP_CONTACT.email}
+            </a>
+            <span className="hidden items-center gap-1.5 text-slate-300 md:flex">
+              <MapPin className="h-3.5 w-3.5 text-emerald-400" />
+              Paremnagar, Kasia, Kushinagar, Uttar Pradesh
+            </span>
+          </div>
+          <span className="font-semibold italic text-amber-300">
+            {GROUP_CONTACT.tagline}
+          </span>
+        </div>
+      </div>
+
+      {/* Main Chauhan Business Group Navigation */}
       <div className="border-b border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2.5 sm:px-6 lg:px-8">
           {/* Logo */}
           <Link href="/" className="flex shrink-0 items-center">
             <img
               src="/images/chauhan-navbar-footer-logo.jpg"
-              alt="Chauhan Group - Pharma & Tent House"
+              alt="Chauhan Business Group - Pharma & Tent House"
               className="h-12 w-auto rounded-2xl object-contain"
             />
           </Link>
 
-          {/* Desktop Main Navigation */}
+          {/* Desktop Navigation */}
           <nav className="hidden items-center gap-6 lg:flex">
-            {mainNav.map((item) => {
-              const active =
-                item.href === "/"
-                  ? pathname === "/"
-                  : pathname.startsWith(item.href);
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className={`text-sm font-bold transition ${
-                    active
-                      ? isTent && item.href === "/tent-house"
-                        ? "text-red-900"
-                        : "text-sky-700"
-                      : "text-slate-700 hover:text-sky-700"
-                  }`}
-                >
-                  {item.label}
-                </Link>
-              );
-            })}
+            <Link
+              href="/"
+              className={`text-sm font-bold transition ${
+                pathname === "/"
+                  ? "text-slate-900 underline decoration-amber-500 decoration-2 underline-offset-4"
+                  : "text-slate-700 hover:text-slate-900"
+              }`}
+            >
+              Home
+            </Link>
+            <Link
+              href="/about"
+              className={`text-sm font-bold transition ${
+                pathname === "/about"
+                  ? "text-slate-900 underline decoration-amber-500 decoration-2 underline-offset-4"
+                  : "text-slate-700 hover:text-slate-900"
+              }`}
+            >
+              About Us
+            </Link>
+
+            {/* Our Businesses Dropdown */}
+            <div
+              className="relative"
+              onMouseEnter={() => setBusinessMenuOpen(true)}
+              onMouseLeave={() => setBusinessMenuOpen(false)}
+            >
+              <button
+                type="button"
+                onClick={() => setBusinessMenuOpen(!businessMenuOpen)}
+                className={`inline-flex items-center gap-1 text-sm font-bold transition ${
+                  isPharma || isTent
+                    ? "text-slate-900 underline decoration-amber-500 decoration-2 underline-offset-4"
+                    : "text-slate-700 hover:text-slate-900"
+                }`}
+              >
+                Our Businesses
+                <ChevronDown className="h-4 w-4" />
+              </button>
+
+              {businessMenuOpen && (
+                <div className="absolute left-0 top-full z-50 w-64 pt-2">
+                  <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
+                    <Link
+                      href="/pharma"
+                      onClick={() => setBusinessMenuOpen(false)}
+                      className="flex items-start gap-3 rounded-xl p-3 transition hover:bg-sky-50"
+                    >
+                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-sky-600 text-white">
+                        <Pill className="h-4 w-4" />
+                      </div>
+                      <div>
+                        <p className="text-sm font-extrabold text-slate-900">
+                          Chauhan Pharma
+                        </p>
+                        <p className="text-[11px] text-slate-500">
+                          Your Health, Our Priority
+                        </p>
+                      </div>
+                    </Link>
+
+                    <Link
+                      href="/tent-house"
+                      onClick={() => setBusinessMenuOpen(false)}
+                      className="mt-1 flex items-start gap-3 rounded-xl p-3 transition hover:bg-amber-50"
+                    >
+                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#7f1d1d] text-amber-300">
+                        <Tent className="h-4 w-4" />
+                      </div>
+                      <div>
+                        <p className="text-sm font-extrabold text-[#451a03]">
+                          Chauhan Tent House
+                        </p>
+                        <p className="text-[11px] text-slate-500">
+                          Make Your Event Special
+                        </p>
+                      </div>
+                    </Link>
+                  </div>
+                </div>
+              )}
+            </div>
+
+            <Link
+              href="/gallery"
+              className={`text-sm font-bold transition ${
+                pathname === "/gallery"
+                  ? "text-slate-900 underline decoration-amber-500 decoration-2 underline-offset-4"
+                  : "text-slate-700 hover:text-slate-900"
+              }`}
+            >
+              Gallery
+            </Link>
+            <Link
+              href="/#testimonials"
+              className="text-sm font-bold text-slate-700 transition hover:text-slate-900"
+            >
+              Testimonials
+            </Link>
+            <Link
+              href="/contact"
+              className={`text-sm font-bold transition ${
+                pathname === "/contact"
+                  ? "text-slate-900 underline decoration-amber-500 decoration-2 underline-offset-4"
+                  : "text-slate-700 hover:text-slate-900"
+              }`}
+            >
+              Contact Us
+            </Link>
           </nav>
 
-          {/* Call Now & WhatsApp */}
           <div className="flex items-center gap-2">
             <a
-              href={`tel:${GROUP_CONTACT.phone.replace(/\s+/g, "")}`}
-              className="hidden items-center gap-1.5 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs font-bold text-slate-800 transition hover:border-sky-300 hover:bg-sky-50 sm:inline-flex"
-            >
-              <Phone className="h-3.5 w-3.5 text-sky-600" />
-              Call Now
-            </a>
-            <a
-              href={`https://wa.me/${GROUP_CONTACT.whatsappNumber}?text=Hello%20Chauhan%20Group%2C%20I%20would%20like%20to%20enquire.`}
+              href={`https://wa.me/${GROUP_CONTACT.whatsappNumber}?text=Hello%20Chauhan%20Business%20Group%2C%20I%20would%20like%20to%20enquire.`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-3.5 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-emerald-700"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-4 py-2 text-xs font-semibold text-white transition hover:bg-emerald-700"
             >
-              <MessageCircle className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">WhatsApp</span>
+              <MessageCircle className="h-4 w-4" />
+              WhatsApp Us
             </a>
 
             <button
               type="button"
               onClick={() => setMobileOpen(!mobileOpen)}
-              className="rounded-xl border border-slate-200 p-2 text-slate-700 lg:hidden"
+              className="rounded-lg border border-slate-200 p-2 text-slate-700 lg:hidden"
               aria-label="Toggle Menu"
             >
               {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -118,9 +222,12 @@ export default function GroupHeader() {
         </div>
       </div>
 
-      {/* Dedicated Sub-Navbar for CHAUHAN PHARMA */}
+      {/* Contextual Sub-Navbar for CHAUHAN PHARMA */}
       {isPharma && (
-        <div className="border-b border-sky-200 bg-gradient-to-r from-sky-700 via-sky-600 to-emerald-600 text-white">
+        <nav
+          aria-label="Chauhan Pharma"
+          className="border-b border-sky-200 bg-sky-800 text-white"
+        >
           <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-2 sm:px-6 lg:px-8">
             <div className="flex items-center gap-4 overflow-x-auto text-xs font-bold">
               <span className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-white/15 px-2.5 py-1">
@@ -132,7 +239,6 @@ export default function GroupHeader() {
                 { href: "/pharma/categories", label: "Categories" },
                 { href: "/pharma/brands", label: "Brands" },
                 { href: "/pharma/services", label: "Services" },
-                { href: "/pharma/blogs", label: "Health Blogs" },
                 { href: "/pharma/about", label: "About" },
                 { href: "/pharma/faq", label: "FAQ" },
                 { href: "/pharma/contact", label: "Contact" },
@@ -170,20 +276,23 @@ export default function GroupHeader() {
                 className="relative inline-flex items-center gap-1 rounded-lg bg-emerald-500 px-2.5 py-1 text-xs font-bold text-white hover:bg-emerald-400"
               >
                 <ShoppingCart className="h-3.5 w-3.5" />
-                <span>Cart ({cartCount})</span>
+                Cart ({cartCount})
               </Link>
             </div>
           </div>
-        </div>
+        </nav>
       )}
 
-      {/* Dedicated Sub-Navbar for CHAUHAN TENT HOUSE */}
+      {/* Contextual Sub-Navbar for CHAUHAN TENT HOUSE */}
       {isTent && (
-        <div className="border-b border-amber-300/40 bg-gradient-to-r from-[#451a03] via-[#7f1d1d] to-[#451a03] text-amber-50">
+        <nav
+          aria-label="Chauhan Tent House"
+          className="border-b border-amber-300/30 bg-[#5c1414] text-amber-50"
+        >
           <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-2 sm:px-6 lg:px-8">
             <div className="flex items-center gap-4 overflow-x-auto text-xs font-bold">
               <span className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-amber-500/20 px-2.5 py-1 text-amber-300">
-                <Sparkles className="h-3.5 w-3.5" /> CHAUHAN TENT HOUSE
+                <Tent className="h-3.5 w-3.5" /> CHAUHAN TENT HOUSE
               </span>
               {[
                 { href: "/tent-house", label: "Tent Home" },
@@ -210,44 +319,83 @@ export default function GroupHeader() {
               href="/tent-house/booking"
               className="shrink-0 rounded-lg bg-amber-500 px-3 py-1 text-xs font-extrabold text-amber-950 transition hover:bg-amber-400"
             >
-              Book Enquiry
+              Book Now
             </Link>
           </div>
-        </div>
+        </nav>
       )}
 
-      {/* Mobile Menu Drawer */}
+      {/* Mobile Navigation Drawer */}
       {mobileOpen && (
         <div className="border-t border-slate-200 bg-white px-4 py-4 lg:hidden">
           <ul className="space-y-1 text-sm font-bold text-slate-800">
-            {mainNav.map((item) => (
-              <li key={item.href}>
+            <li>
+              <Link
+                href="/"
+                onClick={() => setMobileOpen(false)}
+                className="block rounded-xl px-3 py-2 hover:bg-slate-100"
+              >
+                Home
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/about"
+                onClick={() => setMobileOpen(false)}
+                className="block rounded-xl px-3 py-2 hover:bg-slate-100"
+              >
+                About Us
+              </Link>
+            </li>
+            <li className="rounded-xl bg-slate-50 p-2">
+              <p className="px-2 pb-1 text-[11px] font-extrabold uppercase tracking-wider text-slate-500">
+                Our Businesses
+              </p>
+              <div className="grid grid-cols-2 gap-2">
                 <Link
-                  href={item.href}
+                  href="/pharma"
                   onClick={() => setMobileOpen(false)}
-                  className="block rounded-xl px-3 py-2 hover:bg-slate-100"
+                  className="rounded-lg bg-sky-600 px-3 py-2 text-center text-xs font-bold text-white"
                 >
-                  {item.label}
+                  Chauhan Pharma
                 </Link>
-              </li>
-            ))}
+                <Link
+                  href="/tent-house"
+                  onClick={() => setMobileOpen(false)}
+                  className="rounded-lg bg-[#7f1d1d] px-3 py-2 text-center text-xs font-bold text-amber-100"
+                >
+                  Chauhan Tent House
+                </Link>
+              </div>
+            </li>
+            <li>
+              <Link
+                href="/gallery"
+                onClick={() => setMobileOpen(false)}
+                className="block rounded-xl px-3 py-2 hover:bg-slate-100"
+              >
+                Gallery
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/#testimonials"
+                onClick={() => setMobileOpen(false)}
+                className="block rounded-xl px-3 py-2 hover:bg-slate-100"
+              >
+                Testimonials
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/contact"
+                onClick={() => setMobileOpen(false)}
+                className="block rounded-xl px-3 py-2 hover:bg-slate-100"
+              >
+                Contact Us
+              </Link>
+            </li>
           </ul>
-          <div className="mt-3 grid grid-cols-2 gap-2 border-t border-slate-100 pt-3">
-            <Link
-              href="/pharma/products"
-              onClick={() => setMobileOpen(false)}
-              className="rounded-xl bg-sky-600 px-3 py-2 text-center text-xs font-bold text-white"
-            >
-              Pharma Store
-            </Link>
-            <Link
-              href="/tent-house/booking"
-              onClick={() => setMobileOpen(false)}
-              className="rounded-xl bg-[#7f1d1d] px-3 py-2 text-center text-xs font-bold text-amber-100"
-            >
-              Book Tent House
-            </Link>
-          </div>
         </div>
       )}
     </header>

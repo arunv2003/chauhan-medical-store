@@ -27,10 +27,7 @@ export default function ProductsClient() {
   const [selectedBrand, setSelectedBrand] = useState(initialBrand);
   const [searchQuery, setSearchQuery] = useState(initialSearch);
   const [selectedTag, setSelectedTag] = useState<ProductTag | null>(initialTag);
-  const [maxPrice, setMaxPrice] = useState<number>(3000);
-  const [sortBy, setSortBy] = useState<
-    "popularity" | "price-asc" | "price-desc" | "rating"
-  >("popularity");
+  const [sortBy, setSortBy] = useState<"popularity" | "rating">("popularity");
   const [page, setPage] = useState(1);
   const [showMobileFilters, setShowMobileFilters] = useState(false);
 
@@ -54,27 +51,20 @@ export default function ProductsClient() {
         selectedCategory === "all" || p.categoryId === selectedCategory;
       const matchBrand = selectedBrand === "all" || p.brand === selectedBrand;
       const matchTag = !selectedTag || p.tags.includes(selectedTag);
-      const matchPrice = p.price <= maxPrice;
       const matchSearch =
         !q ||
         p.name.toLowerCase().includes(q) ||
         p.brand.toLowerCase().includes(q) ||
         p.categoryName.toLowerCase().includes(q) ||
         p.composition.toLowerCase().includes(q);
-      return matchCat && matchBrand && matchTag && matchPrice && matchSearch;
+      return matchCat && matchBrand && matchTag && matchSearch;
     });
 
-    if (sortBy === "price-asc") {
-      return [...list].sort((a, b) => a.price - b.price);
-    }
-    if (sortBy === "price-desc") {
-      return [...list].sort((a, b) => b.price - a.price);
-    }
     if (sortBy === "rating") {
       return [...list].sort((a, b) => b.rating - a.rating);
     }
     return [...list].sort((a, b) => b.reviewCount - a.reviewCount);
-  }, [selectedCategory, selectedBrand, selectedTag, maxPrice, searchQuery, sortBy]);
+  }, [selectedCategory, selectedBrand, selectedTag, searchQuery, sortBy]);
 
   const totalPages = Math.max(1, Math.ceil(filteredProducts.length / ITEMS_PER_PAGE));
   const paginated = filteredProducts.slice(
@@ -87,7 +77,6 @@ export default function ProductsClient() {
     setSelectedBrand("all");
     setSelectedTag(null);
     setSearchQuery("");
-    setMaxPrice(3000);
     setSortBy("popularity");
     setPage(1);
   };
@@ -124,20 +113,12 @@ export default function ProductsClient() {
             <select
               value={sortBy}
               onChange={(e) =>
-                setSortBy(
-                  e.target.value as
-                    | "popularity"
-                    | "price-asc"
-                    | "price-desc"
-                    | "rating"
-                )
+                setSortBy(e.target.value as "popularity" | "rating")
               }
               aria-label="Sort products"
               className="rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-sm font-semibold text-slate-700 outline-none focus:border-sky-500"
             >
               <option value="popularity">Sort: Popularity</option>
-              <option value="price-asc">Price: Low to High</option>
-              <option value="price-desc">Price: High to Low</option>
               <option value="rating">Highest Rated</option>
             </select>
 
@@ -172,26 +153,6 @@ export default function ProductsClient() {
                   <RotateCcw className="h-3 w-3" />
                   Reset
                 </button>
-              </div>
-
-              {/* Price Range */}
-              <div>
-                <div className="flex items-center justify-between text-xs font-bold text-slate-700">
-                  <span>Max Price</span>
-                  <span className="text-emerald-700">₹{maxPrice}</span>
-                </div>
-                <input
-                  type="range"
-                  min={50}
-                  max={3000}
-                  step={50}
-                  value={maxPrice}
-                  onChange={(e) => {
-                    setMaxPrice(Number(e.target.value));
-                    setPage(1);
-                  }}
-                  className="mt-2 w-full accent-emerald-600"
-                />
               </div>
 
               {/* Brand Filter */}

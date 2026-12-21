@@ -6,12 +6,9 @@ export default function PharmaCategoriesPage() {
   return (
     <div className="bg-slate-50 py-12 sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center">
-          <span className="inline-flex rounded-full bg-sky-100 px-3 py-1 text-xs font-bold uppercase tracking-wider text-sky-800">
-            Chauhan Pharma
-          </span>
-          <h1 className="mt-3 text-3xl font-extrabold text-slate-900 sm:text-4xl">
-            All Healthcare &amp; Medicine Categories
+        <div className="max-w-2xl">
+          <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+            Healthcare &amp; Medicine Categories
           </h1>
           <p className="mt-2 text-sm text-slate-600">
             Browse all {CATEGORIES.length} categories available at Chauhan Pharma.
@@ -23,7 +20,7 @@ export default function PharmaCategoriesPage() {
             <Link
               key={cat.id}
               href={`/pharma/products?category=${cat.id}`}
-              className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:border-sky-300 hover:shadow-md"
+              className="group overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition hover:border-sky-300 hover:shadow-md"
             >
               <img
                 src={cat.image}

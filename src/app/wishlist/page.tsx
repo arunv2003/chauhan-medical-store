@@ -62,14 +62,9 @@ export default function WishlistPage() {
                   >
                     {product.name}
                   </Link>
-                  <div className="mt-2 flex items-baseline gap-2">
-                    <span className="text-base font-extrabold text-slate-900">
-                      ₹{product.price}
-                    </span>
-                    <span className="text-xs text-slate-400 line-through">
-                      ₹{product.mrp}
-                    </span>
-                  </div>
+                  <p className="mt-1 text-xs text-slate-500">
+                    {product.packSize}
+                  </p>
 
                   <div className="mt-auto flex gap-2 pt-4">
                     <Link
