@@ -1,23 +1,23 @@
 "use client";
 
 import Link from "next/link";
-import { Heart, ShoppingCart, Trash2, ArrowRight } from "lucide-react";
+import { Heart, Trash2, ArrowRight } from "lucide-react";
 import { PRODUCTS } from "@/data";
 import { useStore } from "@/context/StoreContext";
 
 export default function PharmaWishlistPage() {
-  const { wishlist, toggleWishlist, moveWishlistToCart } = useStore();
+  const { wishlist, toggleWishlist } = useStore();
   const savedProducts = PRODUCTS.filter((p) => wishlist.includes(p.id));
 
   return (
-    <div className="bg-slate-50 py-12 sm:py-16">
+    <div className="bg-slate-50 py-8 sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h1 className="text-2xl font-bold text-slate-900 sm:text-3xl">
           Pharma Wishlist ({savedProducts.length})
         </h1>
 
         {savedProducts.length === 0 ? (
-          <div className="mt-8 rounded-xl border border-dashed border-slate-300 bg-white p-14 text-center">
+          <div className="mt-6 rounded-xl border border-dashed border-slate-300 bg-white p-8 text-center sm:p-10">
             <Heart className="mx-auto h-14 w-14 text-slate-300" />
             <h2 className="mt-4 text-xl font-bold text-slate-900">
               Your wishlist is empty
@@ -57,14 +57,13 @@ export default function PharmaWishlistPage() {
                     {product.packSize}
                   </p>
                   <div className="mt-auto flex gap-2 pt-4">
-                    <button
-                      type="button"
-                      onClick={() => moveWishlistToCart(product.id)}
-                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-emerald-600 px-3 py-2 text-xs font-bold text-white"
+                    <Link
+                      href={`/pharma/products/${product.slug}`}
+                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-sky-600 px-3 py-2 text-xs font-bold text-white transition hover:bg-sky-700"
                     >
-                      <ShoppingCart className="h-3.5 w-3.5" />
-                      Move to Cart
-                    </button>
+                      View Details
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </Link>
                     <button
                       type="button"
                       onClick={() => toggleWishlist(product.id)}

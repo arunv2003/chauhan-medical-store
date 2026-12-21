@@ -3,11 +3,31 @@ import "./globals.css";
 import { StoreProvider } from "@/context/StoreContext";
 import GroupHeader from "@/components/shared/GroupHeader";
 import GroupFooter from "@/components/shared/GroupFooter";
+import JsonLd from "@/components/shared/JsonLd";
+import { SITE_URL, buildMetadata } from "@/lib/seo";
+import { GROUP_CONTACT } from "@/data/tentHouseData";
 
 export const metadata: Metadata = {
-  title: "Chauhan Business Group | Better Health... Bigger Celebrations...",
-  description:
-    "Chauhan Business Group unites Chauhan Pharma (genuine medicines & healthcare products) and Chauhan Tent House (royal wedding, tent & event management) in Kushinagar, Uttar Pradesh.",
+  metadataBase: new URL(SITE_URL),
+  ...buildMetadata({
+    title: "Chauhan Business Group | Chauhan Pharma & Chauhan Tent House",
+    description:
+      "Chauhan Business Group in Paremnagar, Kasia, Kushinagar unites Chauhan Pharma (genuine medicines & healthcare products) and Chauhan Tent House (wedding tents, mandap decor & event management).",
+    path: "/",
+    keywords: [
+      "Chauhan Business Group",
+      "Chauhan Pharma",
+      "Chauhan Medical Store",
+      "Chauhan Tent House",
+      "Paremnagar Kasia Kushinagar",
+      "Medical Store Kushinagar",
+      "Wedding Tent House Kasia",
+    ],
+  }),
+  title: {
+    default: "Chauhan Business Group | Chauhan Pharma & Chauhan Tent House",
+    template: "%s | Chauhan Business Group",
+  },
   icons: {
     icon: "/images/chauhan-group-logo.jpg",
     apple: "/images/chauhan-group-logo.jpg",
@@ -26,6 +46,38 @@ export default function RootLayout({
         className="min-h-screen overflow-x-hidden bg-white font-sans text-slate-900 antialiased"
       >
         <StoreProvider>
+          <JsonLd
+            data={{
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "Chauhan Business Group",
+              url: `${SITE_URL}/`,
+              logo: `${SITE_URL}/images/chauhan-navbar-footer-logo.jpg`,
+              email: GROUP_CONTACT.email,
+              telephone: GROUP_CONTACT.phone,
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "Paremnagar, Kasia",
+                addressLocality: "Kushinagar",
+                addressRegion: "Uttar Pradesh",
+                postalCode: "274402",
+                addressCountry: "IN",
+              },
+            }}
+          />
+          <JsonLd
+            data={{
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "Chauhan Business Group",
+              url: `${SITE_URL}/`,
+              potentialAction: {
+                "@type": "SearchAction",
+                target: `${SITE_URL}/pharma/products/?q={search_term_string}`,
+                "query-input": "required name=search_term_string",
+              },
+            }}
+          />
           <div className="flex min-h-screen flex-col">
             <GroupHeader />
             <div className="flex-1">{children}</div>

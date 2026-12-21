@@ -18,8 +18,8 @@ export default function PolicyLayout({
   sections: PolicySection[];
 }) {
   return (
-    <div className="bg-slate-50 py-12 sm:py-16">
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+    <div className="bg-slate-50 py-8 sm:py-10">
+      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
           className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 hover:underline"
@@ -28,7 +28,7 @@ export default function PolicyLayout({
           Back to Home
         </Link>
 
-        <div className="mt-4 rounded-xl border border-slate-200 bg-white p-8 shadow-sm sm:p-10">
+        <div className="mt-4 rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
           <p className="text-xs font-medium text-slate-500">
             Last Updated: {updatedAt}
           </p>
@@ -37,7 +37,7 @@ export default function PolicyLayout({
           </h1>
           <p className="mt-4 text-base leading-relaxed text-slate-600">{intro}</p>
 
-          <div className="mt-8 space-y-7 border-t border-slate-100 pt-8">
+          <div className="mt-6 space-y-5 border-t border-slate-100 pt-6">
             {sections.map((sec) => (
               <section key={sec.heading}>
                 <h2 className="text-lg font-bold text-slate-900">{sec.heading}</h2>

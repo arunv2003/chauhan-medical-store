@@ -1,4 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Pharmacy & Healthcare Services",
+  description:
+    "Explore pharmacy services, medicine guidance, diabetes & BP care, and home healthcare support at Chauhan Medical Store in Paremnagar, Kasia, Kushinagar.",
+  path: "/services",
+});
 import {
   Pill,
   ClipboardCheck,
@@ -22,9 +31,9 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
 
 export default function ServicesPage() {
   return (
-    <div className="bg-slate-50 py-12 sm:py-16">
+    <div className="bg-slate-50 py-8 sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
+        <div className="mx-auto max-w-3xl text-center">
           <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
             Pharmacy &amp; Healthcare Guidance in Paremnagar
           </h1>
@@ -35,16 +44,16 @@ export default function ServicesPage() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {SITE_DATA.services.map((srv) => {
             const Icon = ICON_MAP[srv.icon] || Pill;
             return (
               <div
                 key={srv.id}
-                className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
+                className="flex flex-col rounded-lg border border-slate-200 bg-white p-5 transition hover:border-slate-300 hover:shadow-sm"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-600 text-white">
-                  <Icon className="h-6 w-6" />
+                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-sky-700 text-white">
+                  <Icon className="h-5 w-5" />
                 </div>
                 <span className="mt-4 text-xs font-bold uppercase tracking-wider text-emerald-700">
                   {srv.subtitle}
@@ -72,7 +81,7 @@ export default function ServicesPage() {
           })}
         </div>
 
-        <div className="mt-12 rounded-xl bg-sky-800 p-8 text-center text-white sm:p-10">
+        <div className="mt-8 rounded-xl bg-sky-800 p-6 text-center text-white sm:p-8">
           <h2 className="text-2xl font-bold">
             Need Home Healthcare Devices or Prescription Guidance?
           </h2>

@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import PolicyLayout from "@/components/PolicyLayout";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Return & Refund Policy",
+  description: "Return and refund guidelines for medicines and healthcare items at Chauhan Medical Store.",
+  path: "/return-policy",
+});
 
 export default function ReturnPolicyPage() {
   return (

@@ -1,12 +1,22 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { MapPin, Phone, Mail, Clock, MessageCircle, Calendar } from "lucide-react";
 import { GROUP_CONTACT } from "@/data/tentHouseData";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Contact Chauhan Tent House",
+  description:
+    "Contact Chauhan Tent House in Paremnagar, Kasia, Kushinagar for wedding date availability, German hanger quotes, and 24/7 event support.",
+  path: "/tent-house/contact",
+  image: "/images/tent-hero-banner.jpg",
+});
 
 export default function TentContactPage() {
   return (
-    <div className="bg-[#fffbeb] py-12 text-[#451a03] sm:py-16">
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="rounded-xl border border-amber-200 bg-white p-8 shadow-sm sm:p-10">
+    <div className="bg-[#fffbeb] py-8 text-[#451a03] sm:py-10">
+      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        <div className="rounded-xl border border-amber-200 bg-white p-6 shadow-sm sm:p-8">
           <h1 className="text-2xl font-bold sm:text-3xl">
             Contact Chauhan Tent House
           </h1>
@@ -15,30 +25,30 @@ export default function TentContactPage() {
             check wedding date availability.
           </p>
 
-          <div className="mt-8 grid gap-5 sm:grid-cols-2">
-            <div className="rounded-2xl bg-[#fffbeb] p-5">
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            <div className="rounded-lg border border-amber-200/80 bg-[#fdfbf7] p-4 sm:p-5">
               <MapPin className="h-5 w-5 text-[#7f1d1d]" />
-              <h2 className="mt-2 text-sm font-bold">Office Address</h2>
+              <h2 className="mt-2 text-sm font-semibold">Office Address</h2>
               <p className="mt-1 text-xs text-slate-700">{GROUP_CONTACT.address}</p>
             </div>
-            <div className="rounded-2xl bg-[#fffbeb] p-5">
+            <div className="rounded-lg border border-amber-200/80 bg-[#fdfbf7] p-4 sm:p-5">
               <Clock className="h-5 w-5 text-[#7f1d1d]" />
-              <h2 className="mt-2 text-sm font-bold">Booking Hours</h2>
+              <h2 className="mt-2 text-sm font-semibold">Booking Hours</h2>
               <p className="mt-1 text-xs text-slate-700">
                 {GROUP_CONTACT.tentHouse.hours}
               </p>
             </div>
-            <div className="rounded-2xl bg-amber-50 p-5">
-              <Phone className="h-5 w-5 text-amber-700" />
-              <h2 className="mt-2 text-sm font-bold">Phone</h2>
-              <p className="mt-1 text-sm font-bold">
+            <div className="rounded-lg border border-amber-200/80 bg-[#fdfbf7] p-4 sm:p-5">
+              <Phone className="h-5 w-5 text-[#7f1d1d]" />
+              <h2 className="mt-2 text-sm font-semibold">Phone</h2>
+              <p className="mt-1 text-sm font-semibold">
                 {GROUP_CONTACT.tentHouse.phone}
               </p>
             </div>
-            <div className="rounded-2xl bg-amber-50 p-5">
-              <Mail className="h-5 w-5 text-amber-700" />
-              <h2 className="mt-2 text-sm font-bold">Email</h2>
-              <p className="mt-1 text-xs font-semibold">
+            <div className="rounded-lg border border-amber-200/80 bg-[#fdfbf7] p-4 sm:p-5">
+              <Mail className="h-5 w-5 text-[#7f1d1d]" />
+              <h2 className="mt-2 text-sm font-semibold">Email</h2>
+              <p className="mt-1 text-xs font-medium">
                 {GROUP_CONTACT.tentHouse.email}
               </p>
             </div>

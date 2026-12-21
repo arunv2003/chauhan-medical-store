@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import PolicyLayout from "@/components/PolicyLayout";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Shipping & Local Delivery Policy",
+  description: "Local pickup and delivery guidelines for Chauhan Medical Store in Paremnagar, Kasia, Kushinagar.",
+  path: "/shipping-policy",
+});
 
 export default function ShippingPolicyPage() {
   return (

@@ -1,12 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { MapPin, Phone, Mail, Clock, MessageCircle } from "lucide-react";
 import { GROUP_CONTACT } from "@/data/tentHouseData";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Contact Chauhan Pharma",
+  description:
+    "Contact Chauhan Pharma in Paremnagar, Kasia, Kushinagar for medicine availability, store hours (8 AM – 10 PM), and WhatsApp enquiries.",
+  path: "/pharma/contact",
+});
 
 export default function PharmaContactPage() {
   return (
-    <div className="bg-slate-50 py-12 sm:py-16">
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="rounded-xl border border-sky-200 bg-white p-8 shadow-sm sm:p-10">
+    <div className="bg-slate-50 py-8 sm:py-10">
+      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        <div className="rounded-xl border border-sky-200 bg-white p-6 shadow-sm sm:p-8">
           <h1 className="text-2xl font-bold text-slate-900 sm:text-3xl">
             Contact Chauhan Pharma
           </h1>
@@ -15,30 +24,30 @@ export default function PharmaContactPage() {
             medicine availability and healthcare inquiries.
           </p>
 
-          <div className="mt-8 grid gap-5 sm:grid-cols-2">
-            <div className="rounded-2xl bg-sky-50/60 p-5">
-              <MapPin className="h-5 w-5 text-sky-600" />
-              <h2 className="mt-2 text-sm font-bold text-slate-900">Address</h2>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            <div className="rounded-lg border border-slate-200 bg-slate-50 p-4 sm:p-5">
+              <MapPin className="h-5 w-5 text-sky-700" />
+              <h2 className="mt-2 text-sm font-semibold text-slate-900">Address</h2>
               <p className="mt-1 text-xs text-slate-600">{GROUP_CONTACT.address}</p>
             </div>
-            <div className="rounded-2xl bg-sky-50/60 p-5">
-              <Clock className="h-5 w-5 text-sky-600" />
-              <h2 className="mt-2 text-sm font-bold text-slate-900">Store Hours</h2>
+            <div className="rounded-lg border border-slate-200 bg-slate-50 p-4 sm:p-5">
+              <Clock className="h-5 w-5 text-sky-700" />
+              <h2 className="mt-2 text-sm font-semibold text-slate-900">Store Hours</h2>
               <p className="mt-1 text-xs text-slate-600">
                 {GROUP_CONTACT.pharma.hours}
               </p>
             </div>
-            <div className="rounded-2xl bg-emerald-50/60 p-5">
-              <Phone className="h-5 w-5 text-emerald-600" />
-              <h2 className="mt-2 text-sm font-bold text-slate-900">Phone</h2>
-              <p className="mt-1 text-sm font-bold text-slate-800">
+            <div className="rounded-lg border border-slate-200 bg-slate-50 p-4 sm:p-5">
+              <Phone className="h-5 w-5 text-sky-700" />
+              <h2 className="mt-2 text-sm font-semibold text-slate-900">Phone</h2>
+              <p className="mt-1 text-sm font-semibold text-slate-800">
                 {GROUP_CONTACT.pharma.phone}
               </p>
             </div>
-            <div className="rounded-2xl bg-emerald-50/60 p-5">
-              <Mail className="h-5 w-5 text-emerald-600" />
-              <h2 className="mt-2 text-sm font-bold text-slate-900">Email</h2>
-              <p className="mt-1 text-xs font-semibold text-slate-800">
+            <div className="rounded-lg border border-slate-200 bg-slate-50 p-4 sm:p-5">
+              <Mail className="h-5 w-5 text-sky-700" />
+              <h2 className="mt-2 text-sm font-semibold text-slate-900">Email</h2>
+              <p className="mt-1 text-xs font-medium text-slate-800">
                 {GROUP_CONTACT.pharma.email}
               </p>
             </div>

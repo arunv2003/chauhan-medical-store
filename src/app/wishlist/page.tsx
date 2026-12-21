@@ -11,7 +11,7 @@ export default function WishlistPage() {
   const savedProducts = PRODUCTS.filter((p) => wishlist.includes(p.id));
 
   return (
-    <div className="bg-slate-50 py-12 sm:py-16">
+    <div className="bg-slate-50 py-8 sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h1 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
           Saved Medicines &amp; Products ({savedProducts.length})
@@ -22,7 +22,7 @@ export default function WishlistPage() {
         </p>
 
         {savedProducts.length === 0 ? (
-          <div className="mt-8 rounded-3xl border border-dashed border-slate-300 bg-white p-14 text-center">
+          <div className="mt-6 rounded-lg border border-dashed border-slate-300 bg-white p-8 text-center sm:p-10">
             <Heart className="mx-auto h-14 w-14 text-slate-300" />
             <h2 className="mt-4 text-xl font-bold text-slate-900">
               No saved items yet
@@ -43,7 +43,7 @@ export default function WishlistPage() {
             {savedProducts.map((product) => (
               <div
                 key={product.id}
-                className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
+                className="flex flex-col overflow-hidden rounded-lg border border-slate-200 bg-white"
               >
                 <Link href={`/products/${product.slug}`}>
                   <img

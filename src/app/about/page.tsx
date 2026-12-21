@@ -1,4 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "About Chauhan Business Group",
+  description:
+    "Learn about Chauhan Business Group in Paremnagar, Kasia, Kushinagar — uniting Chauhan Pharma (genuine medicines & healthcare) and Chauhan Tent House (weddings & events).",
+  path: "/about",
+});
 import {
   Target,
   Eye,
@@ -12,9 +21,9 @@ import { GROUP_CONTACT } from "@/data/tentHouseData";
 
 export default function AboutGroupPage() {
   return (
-    <div className="bg-white py-12 sm:py-16">
+    <div className="bg-white py-8 sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-10 lg:grid-cols-12">
+        <div className="grid items-center gap-6 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
               {GROUP_CONTACT.tagline}
@@ -41,8 +50,8 @@ export default function AboutGroupPage() {
         </div>
 
         {/* Business Overview */}
-        <div className="mt-14 grid gap-6 md:grid-cols-2">
-          <div className="rounded-xl border border-slate-200 bg-sky-50/40 p-7">
+        <div className="mt-8 grid gap-5 md:grid-cols-2">
+          <div className="rounded-xl border border-slate-200 bg-sky-50/40 p-5 sm:p-6">
             <Pill className="h-7 w-7 text-sky-700" />
             <h2 className="mt-3 text-xl font-bold text-slate-900">
               Chauhan Pharma
@@ -59,7 +68,7 @@ export default function AboutGroupPage() {
             </Link>
           </div>
 
-          <div className="rounded-xl border border-amber-200 bg-[#fdfbf7] p-7">
+          <div className="rounded-xl border border-amber-200 bg-[#fdfbf7] p-5 sm:p-6">
             <Tent className="h-7 w-7 text-[#7f1d1d]" />
             <h2 className="mt-3 text-xl font-bold text-[#451a03]">
               Chauhan Tent House
@@ -79,8 +88,8 @@ export default function AboutGroupPage() {
         </div>
 
         {/* Mission, Vision & Values */}
-        <div className="mt-14 grid gap-6 md:grid-cols-3">
-          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+        <div className="mt-8 grid gap-5 md:grid-cols-3">
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-5">
             <Target className="h-7 w-7 text-sky-600" />
             <h3 className="mt-3 text-lg font-bold text-slate-900">Our Mission</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
@@ -88,7 +97,7 @@ export default function AboutGroupPage() {
               transparent, fair prices.
             </p>
           </div>
-          <div className="rounded-xl border border-slate-200 bg-slate-50 p-6">
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-5">
             <Eye className="h-7 w-7 text-emerald-600" />
             <h3 className="mt-3 text-lg font-bold text-slate-900">Our Vision</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
@@ -96,7 +105,7 @@ export default function AboutGroupPage() {
               reliable and our event setups punctual.
             </p>
           </div>
-          <div className="rounded-xl border border-slate-200 bg-slate-50 p-6">
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-5">
             <HeartHandshake className="h-7 w-7 text-amber-600" />
             <h3 className="mt-3 text-lg font-bold text-slate-900">Our Values</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
@@ -106,7 +115,7 @@ export default function AboutGroupPage() {
           </div>
         </div>
 
-        <div className="mt-10 flex items-center justify-center gap-2 text-xs font-bold text-slate-500">
+        <div className="mt-6 flex items-center justify-center gap-2 text-xs font-bold text-slate-500">
           <ShieldCheck className="h-4 w-4 text-emerald-600" />
           <span>Serving Paremnagar, Kasia &amp; Kushinagar, Uttar Pradesh</span>
         </div>

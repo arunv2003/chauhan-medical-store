@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, CheckCircle2, Calendar, MessageCircle } from "lucide-react";
@@ -6,9 +7,42 @@ import {
   TENT_SUB_SERVICES,
   GROUP_CONTACT,
 } from "@/data/tentHouseData";
+import JsonLd from "@/components/shared/JsonLd";
+import { SITE_URL, buildMetadata, canonicalUrl } from "@/lib/seo";
 
 export function generateStaticParams() {
   return TENT_SERVICES.map((s) => ({ slug: s.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const service = TENT_SERVICES.find((s) => s.slug === slug);
+
+  if (!service) {
+    return buildMetadata({
+      title: "Service Not Found",
+      description: "The requested tent house service could not be found.",
+      path: `/tent-house/services/${slug}`,
+      noIndex: true,
+    });
+  }
+
+  return buildMetadata({
+    title: `${service.name} - Chauhan Tent House`,
+    description: `${service.shortDesc} Book with Chauhan Tent House in Paremnagar, Kasia, Kushinagar.`,
+    path: `/tent-house/services/${service.slug}`,
+    image: service.image,
+    keywords: [
+      service.name,
+      service.category,
+      "Chauhan Tent House",
+      "Kushinagar Wedding Tent",
+    ],
+  });
 }
 
 export default async function TentServiceDetailPage({
@@ -26,8 +60,65 @@ export default async function TentServiceDetailPage({
   const subItems = TENT_SUB_SERVICES[service.category];
 
   return (
-    <div className="bg-[#fffbeb] py-10 text-[#451a03] sm:py-14">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <div className="bg-[#fffbeb] py-6 text-[#451a03] sm:py-8">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: service.name,
+          description: service.fullDesc,
+          serviceType: service.category,
+          image: `${SITE_URL}${service.image}`,
+          provider: {
+            "@type": "LocalBusiness",
+            name: "Chauhan Tent House",
+            telephone: GROUP_CONTACT.tentHouse.phone,
+            areaServed: "Kushinagar, Uttar Pradesh",
+          },
+        }}
+      />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Home",
+              item: canonicalUrl("/"),
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: "Chauhan Tent House",
+              item: canonicalUrl("/tent-house"),
+            },
+            {
+              "@type": "ListItem",
+              position: 3,
+              name: "Services",
+              item: canonicalUrl("/tent-house/services"),
+            },
+            {
+              "@type": "ListItem",
+              position: 4,
+              name: service.name,
+              item: canonicalUrl(`/tent-house/services/${service.slug}`),
+            },
+          ],
+        }}
+      />
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <nav aria-label="Breadcrumb" className="mb-3 flex flex-wrap items-center gap-1.5 text-xs text-slate-600">
+          <Link href="/" className="hover:text-[#7f1d1d] hover:underline">Home</Link>
+          <span>/</span>
+          <Link href="/tent-house" className="hover:text-[#7f1d1d] hover:underline">Chauhan Tent House</Link>
+          <span>/</span>
+          <Link href="/tent-house/services" className="hover:text-[#7f1d1d] hover:underline">Services</Link>
+          <span>/</span>
+          <span className="font-semibold text-[#451a03]">{service.name}</span>
+        </nav>
         <Link
           href="/tent-house/services"
           className="inline-flex items-center gap-1.5 text-xs font-bold text-[#7f1d1d] hover:underline"
@@ -36,12 +127,12 @@ export default async function TentServiceDetailPage({
           Back to All Tent House Services
         </Link>
 
-        <div className="mt-5 grid gap-8 rounded-3xl border border-amber-200 bg-white p-6 shadow-sm sm:p-10 lg:grid-cols-12">
+        <div className="mt-4 grid gap-6 rounded-lg border border-amber-200 bg-white p-5 sm:p-7 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <img
               src={service.image}
               alt={service.name}
-              className="aspect-[16/11] w-full rounded-2xl object-cover"
+              className="aspect-[16/11] w-full rounded-lg object-cover"
             />
           </div>
 

@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import PolicyLayout from "@/components/PolicyLayout";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Terms & Conditions",
+  description: "Terms and conditions for Chauhan Medical Store / Chauhan Pharma in Paremnagar, Kasia, Kushinagar.",
+  path: "/terms",
+});
 
 export default function TermsPage() {
   return (

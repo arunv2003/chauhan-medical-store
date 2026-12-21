@@ -12,19 +12,19 @@ export const GROUP_CONTACT = {
   address: "Paremnagar, Kasia, District Kushinagar, Uttar Pradesh - 274402",
   phone: "+91 96215 82325",
   whatsappNumber: "919621582325",
-  email: "info@chauhankushinagar.in",
+  email: "cdipendra319@gmail.com",
   pharma: {
     name: "CHAUHAN PHARMA",
     phone: "+91 96215 82325",
     whatsappNumber: "919621582325",
-    email: "pharma@chauhankushinagar.in",
+    email: "cdipendra319@gmail.com",
     hours: "Mon – Sun: 8:00 AM – 10:00 PM",
   },
   tentHouse: {
     name: "CHAUHAN TENT HOUSE",
     phone: "+91 96215 82325",
     whatsappNumber: "919621582325",
-    email: "events@chauhankushinagar.in",
+    email: "cdipendra319@gmail.com",
     hours: "Mon – Sun: 9:00 AM – 9:00 PM (24/7 Event Support)",
   },
 };
@@ -137,7 +137,7 @@ export const TENT_SERVICES: TentService[] = [
       "Complete event infrastructure and decor for birthdays, anniversaries, corporate meets, religious functions, and exhibitions.",
     fullDesc:
       "Whether it is a joyful birthday party, golden anniversary, school/college annual day, religious katha, or commercial exhibition, we deliver clean, punctual, and well-organized setups.",
-    image: "/images/tent-hero-banner.jpg",
+    image: "/images/tent-colorful-shamiana.jpg",
     capacityOrSpec: "50 to 2,500+ Guests",
     highlights: [
       "Birthday & Anniversary Themes",
@@ -173,12 +173,66 @@ export const TENT_SERVICES: TentService[] = [
       "High-clarity sound systems, DJ consoles, giant LED walls, stage & decorative lighting, and silent backup generators.",
     fullDesc:
       "Keep every celebration vibrant and uninterrupted with crystal-clear audio, dynamic DJ setups, bright LED walls for live wedding feeds, fairy & chandelier lighting, and reliable silent DG generators.",
-    image: "/images/tent-hero-banner.jpg",
+    image: "/images/tent-chandelier-ceiling-lights.jpg",
     capacityOrSpec: "Silent DG + Pro Audio",
     highlights: [
       "Pro DJ Setup & Sound Systems",
       "HD LED Walls & Stage Lighting",
       "24/7 Silent Generator Backup",
+    ],
+    popular: true,
+  },
+  {
+    id: "ts-6",
+    slug: "royal-entry-passage-welcome-gate",
+    name: "Royal Entry Passage & Welcome Gate Decor",
+    category: "Wedding Services",
+    shortDesc:
+      "Grand floral welcome gates, chandelier-lit entry corridors, carpeted pathways, and draped gallery panels for Baraat & guests.",
+    fullDesc:
+      "Create an unforgettable first impression with floral entrance gates, crystal chandelier corridors, saffron & royal blue drapery panels, and warm pathway lighting tailored to your wedding venue.",
+    image: "/images/tent-royal-blue-entry.png",
+    capacityOrSpec: "Custom Gate & Corridor",
+    highlights: [
+      "Floral Welcome Gate & Arches",
+      "Chandelier Entry Corridor",
+      "Carpeted & Draped Pathways",
+    ],
+    popular: true,
+  },
+  {
+    id: "ts-7",
+    slug: "vip-gadda-lounge-sofa-seating",
+    name: "VIP Gadda Lounge & Sofa Seating Setup",
+    category: "Tent & Infrastructure",
+    shortDesc:
+      "Comfortable traditional gadda & bolster seating, VIP wedding sofa sets, covered banquet chairs, and draped ceiling pandals.",
+    fullDesc:
+      "Ideal for Mehendi, Haldi, Sangeet, and family gatherings, featuring clean white & maroon gadda lounges, embroidered bolsters, VIP sofa sets, and pleated ceiling drapery.",
+    image: "/images/tent-pink-gadda-lounge.jpg",
+    capacityOrSpec: "50 to 1,500+ Guests",
+    highlights: [
+      "Traditional Gadda & Bolsters",
+      "VIP Sofa Sets & Banquet Chairs",
+      "Pleated Ceiling Drapery",
+    ],
+    popular: true,
+  },
+  {
+    id: "ts-8",
+    slug: "lawn-canopy-banquet-dining-setup",
+    name: "Lawn Canopy & Banquet Dining Setup",
+    category: "Catering & Dining",
+    shortDesc:
+      "Open-lawn red & white canopy stalls, round banquet tables with ribboned chair covers, and organized guest dining zones.",
+    fullDesc:
+      "Complete outdoor lawn dining arrangements with crisp red-and-white canopy tents, dressed round tables, covered chairs with sash ribbons, and clean buffet service lines.",
+    image: "/images/tent-red-white-lawn-dining.jpg",
+    capacityOrSpec: "100 to 2,000+ Guests",
+    highlights: [
+      "Outdoor Lawn Canopy Stalls",
+      "Round Tables & Dressed Chairs",
+      "Organized Buffet Dining Zones",
     ],
     popular: true,
   },
@@ -214,6 +268,36 @@ export const TENT_FEATURED_EVENTS: TentEventShowcase[] = [
     image: "/images/tent-catering-lighting.jpg",
     summary:
       "Designer food counters, warm decorative lighting, DJ floor, and LED wall display.",
+  },
+  {
+    id: "ev-4",
+    title: "Floral Welcome Gate & Baraat Entry",
+    eventType: "Wedding Entry Decor",
+    location: "Kasia, Kushinagar",
+    guests: "1,000 Guests",
+    image: "/images/tent-floral-welcome-gate.jpg",
+    summary:
+      "Fresh floral archways, draped red-and-white welcome corridor, and carpeted Baraat pathway.",
+  },
+  {
+    id: "ev-5",
+    title: "Grand Dome Jhoomar & Banquet Hall",
+    eventType: "Banquet & Pandal",
+    location: "Paremnagar, Kushinagar",
+    guests: "1,500 Guests",
+    image: "/images/tent-floral-dome-seating.jpg",
+    summary:
+      "Maroon & yellow pleated dome jhoomar, cushioned banquet chair seating, and patterned carpet flooring.",
+  },
+  {
+    id: "ev-6",
+    title: "Saffron & White Draped Wedding Gallery",
+    eventType: "Haldi & Sangeet Gallery",
+    location: "Hata Road, Kushinagar",
+    guests: "700 Guests",
+    image: "/images/tent-saffron-gallery.jpg",
+    summary:
+      "Warm saffron ceiling drapery, white pillar curtains, photo easels, and floral carpet walkway.",
   },
 ];
 
@@ -436,5 +520,103 @@ export const UNIFIED_GALLERY: GalleryPhoto[] = [
     division: "Chauhan Tent House",
     category: "Canopy Tent",
     image: "/images/tent-canopy-gazebo.jpg",
+  },
+  {
+    id: "g-28",
+    title: "Maroon & Gold Tent Drapery & Jhalar",
+    division: "Chauhan Tent House",
+    category: "Stage & Drapery",
+    image: "/images/tent-drapery-jhalar.jpg",
+  },
+  {
+    id: "g-29",
+    title: "Heavy-Duty Waterproof Tarpaulin Sheet",
+    division: "Chauhan Tent House",
+    category: "Waterproof Covers",
+    image: "/images/tent-waterproof-tarpaulin.jpg",
+  },
+  {
+    id: "g-30",
+    title: "Colorful Wedding Shamiana & Chair Seating",
+    division: "Chauhan Tent House",
+    category: "Shamiana",
+    image: "/images/tent-colorful-shamiana.jpg",
+  },
+  {
+    id: "g-31",
+    title: "Royal Blue & White Chandelier Entry Passage",
+    division: "Chauhan Tent House",
+    category: "Entry Decor",
+    image: "/images/tent-royal-blue-entry.png",
+  },
+  {
+    id: "g-32",
+    title: "Saffron & White Draped Wedding Gallery",
+    division: "Chauhan Tent House",
+    category: "Entry Decor",
+    image: "/images/tent-saffron-gallery.jpg",
+  },
+  {
+    id: "g-33",
+    title: "Outdoor Multicolor Canopy & Dining Setup",
+    division: "Chauhan Tent House",
+    category: "Canopy Tent",
+    image: "/images/tent-multicolor-canopy.jpg",
+  },
+  {
+    id: "g-34",
+    title: "Red & Yellow Checkered Pandal & Carpet",
+    division: "Chauhan Tent House",
+    category: "Pandal Setup",
+    image: "/images/tent-checkered-pandal.jpg",
+  },
+  {
+    id: "g-35",
+    title: "Floral Wedding Welcome Gate & Corridor",
+    division: "Chauhan Tent House",
+    category: "Wedding Gate",
+    image: "/images/tent-floral-welcome-gate.jpg",
+  },
+  {
+    id: "g-36",
+    title: "Pink & White Gadda Lounge & Bolster Seating",
+    division: "Chauhan Tent House",
+    category: "Lounge Seating",
+    image: "/images/tent-pink-gadda-lounge.jpg",
+  },
+  {
+    id: "g-37",
+    title: "Pink & White Radial Canopy & Lawn Tent",
+    division: "Chauhan Tent House",
+    category: "Shamiana",
+    image: "/images/tent-pink-white-canopy.jpg",
+  },
+  {
+    id: "g-38",
+    title: "Multicolor Wedding Lounge & Sofa Seating",
+    division: "Chauhan Tent House",
+    category: "Wedding Lounge",
+    image: "/images/tent-colorful-lounge-pandal.jpg",
+  },
+  {
+    id: "g-39",
+    title: "Red & White Lawn Canopy & Banquet Seating",
+    division: "Chauhan Tent House",
+    category: "Dining Setup",
+    image: "/images/tent-red-white-lawn-dining.jpg",
+  },
+  {
+    id: "g-40",
+    title: "Chandelier & Decorative Ceiling Tent Lighting",
+    division: "Chauhan Tent House",
+    category: "Lighting & Decor",
+    image: "/images/tent-chandelier-ceiling-lights.jpg",
+  },
+  {
+    id: "g-41",
+    title: "Grand Dome Jhoomar & Banquet Chair Setup",
+    division: "Chauhan Tent House",
+    category: "Pandal Setup",
+    image: "/images/tent-floral-dome-seating.jpg",
   },
 ];

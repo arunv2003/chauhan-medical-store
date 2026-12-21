@@ -18,7 +18,7 @@ export default function TentServicesPage() {
       : TENT_SERVICES.filter((s) => s.category === selectedCategory);
 
   return (
-    <div className="bg-[#fffbeb] py-12 text-[#451a03] sm:py-16">
+    <div className="bg-[#fffbeb] py-8 text-[#451a03] sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">

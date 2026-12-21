@@ -33,7 +33,7 @@ export default function GallerySection({
   const activePhoto = lightboxIdx !== null ? photos[lightboxIdx] : null;
 
   return (
-    <section id="gallery" className="bg-slate-50 py-16">
+    <section id="gallery" className="bg-slate-50 py-10 sm:py-12">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left">
           <div>
@@ -64,13 +64,13 @@ export default function GallerySection({
           </div>
         </div>
 
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {photos.map((photo, idx) => (
             <button
               key={photo.id}
               type="button"
               onClick={() => setLightboxIdx(idx)}
-              className="group overflow-hidden rounded-xl border border-slate-200 bg-white text-left transition hover:shadow-md"
+              className="group overflow-hidden rounded-lg border border-slate-200 bg-white text-left transition hover:border-slate-300 hover:shadow-sm"
             >
               <div className="relative aspect-[4/3] overflow-hidden">
                 <img
@@ -92,7 +92,7 @@ export default function GallerySection({
                 >
                   {photo.division} • {photo.category}
                 </p>
-                <p className="mt-0.5 text-sm font-bold text-slate-900">
+                <p className="mt-0.5 text-sm font-semibold text-slate-900">
                   {photo.title}
                 </p>
               </div>

@@ -12,7 +12,6 @@ import {
   X,
   Search,
   Heart,
-  ShoppingCart,
   Pill,
   Tent,
   ChevronDown,
@@ -23,7 +22,7 @@ import { GROUP_CONTACT } from "@/data/tentHouseData";
 export default function GroupHeader() {
   const pathname = usePathname();
   const router = useRouter();
-  const { cartCount, wishlistCount } = useStore();
+  const { wishlistCount } = useStore();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [businessMenuOpen, setBusinessMenuOpen] = useState(false);
   const [pharmaSearch, setPharmaSearch] = useState("");
@@ -271,13 +270,6 @@ export default function GroupHeader() {
                 <Heart className="h-3.5 w-3.5" />
                 <span>{wishlistCount}</span>
               </Link>
-              <Link
-                href="/pharma/cart"
-                className="relative inline-flex items-center gap-1 rounded-lg bg-emerald-500 px-2.5 py-1 text-xs font-bold text-white hover:bg-emerald-400"
-              >
-                <ShoppingCart className="h-3.5 w-3.5" />
-                Cart ({cartCount})
-              </Link>
             </div>
           </div>
         </nav>
@@ -315,12 +307,14 @@ export default function GroupHeader() {
               ))}
             </div>
 
-            <Link
-              href="/tent-house/booking"
+            <a
+              href={`https://wa.me/${GROUP_CONTACT.tentHouse.whatsappNumber}?text=${encodeURIComponent("Hello Chauhan Tent House, I would like to book an event / enquire about tent services.")}`}
+              target="_blank"
+              rel="noopener noreferrer"
               className="shrink-0 rounded-lg bg-amber-500 px-3 py-1 text-xs font-extrabold text-amber-950 transition hover:bg-amber-400"
             >
               Book Now
-            </Link>
+            </a>
           </div>
         </nav>
       )}

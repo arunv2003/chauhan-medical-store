@@ -8,8 +8,8 @@ export default function FaqPage() {
   const [openId, setOpenId] = useState<string | null>(SITE_DATA.faqs[0]?.id || null);
 
   return (
-    <div className="bg-slate-50 py-12 sm:py-16">
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+    <div className="bg-slate-50 py-8 sm:py-10">
+      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <span className="inline-flex rounded-full bg-sky-100 px-3 py-1 text-xs font-bold uppercase tracking-wider text-sky-800">
             Help Center
@@ -23,13 +23,13 @@ export default function FaqPage() {
           </p>
         </div>
 
-        <div className="mt-10 space-y-3">
+        <div className="mt-6 space-y-3">
           {SITE_DATA.faqs.map((faq) => {
             const isOpen = openId === faq.id;
             return (
               <div
                 key={faq.id}
-                className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
+                className="overflow-hidden rounded-lg border border-slate-200 bg-white"
               >
                 <button
                   type="button"

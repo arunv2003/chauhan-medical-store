@@ -20,8 +20,8 @@ export default function OffersPage() {
   };
 
   return (
-    <div className="bg-slate-50 py-12 sm:py-16">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <div className="bg-slate-50 py-8 sm:py-10">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <span className="inline-flex rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold uppercase tracking-wider text-emerald-800">
             Special Offers
@@ -35,11 +35,11 @@ export default function OffersPage() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
+        <div className="mt-6 grid gap-5 md:grid-cols-2">
           {SITE_DATA.offers.map((offer) => (
             <div
               key={offer.id}
-              className="flex flex-col justify-between rounded-3xl border border-emerald-200 bg-white p-6 shadow-sm sm:p-8"
+              className="flex flex-col justify-between rounded-lg border border-slate-200 bg-white p-5 sm:p-6"
             >
               <div>
                 <div className="flex items-center justify-between">

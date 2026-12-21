@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import PolicyLayout from "@/components/PolicyLayout";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Privacy Policy",
+  description: "Privacy policy for the Chauhan Medical Store / Chauhan Pharma static website.",
+  path: "/privacy-policy",
+});
 
 export default function PrivacyPolicyPage() {
   return (

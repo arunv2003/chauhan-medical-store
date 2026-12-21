@@ -1,12 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { SITE_DATA } from "@/data";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Healthcare & Pharma Brands",
+  description:
+    "Browse trusted pharmaceutical and wellness brands stocked at Chauhan Pharma in Paremnagar, Kasia, Kushinagar.",
+  path: "/brands",
+});
 
 export default function BrandsPage() {
   return (
-    <div className="bg-slate-50 py-12 sm:py-16">
+    <div className="bg-slate-50 py-8 sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
+        <div className="max-w-3xl">
           <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
             Healthcare &amp; Pharma Brands
           </h1>
@@ -16,12 +25,12 @@ export default function BrandsPage() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {SITE_DATA.brands.map((brand) => (
             <Link
               key={brand.id}
               href={`/products?brand=${encodeURIComponent(brand.name)}`}
-              className="group flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-sky-300 hover:shadow-md"
+              className="group flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-sky-300 hover:shadow-md"
             >
               <div>
                 <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-sky-50 text-base font-bold text-sky-700">

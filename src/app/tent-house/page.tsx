@@ -1,4 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Chauhan Tent House - Wedding Tents, Mandap Decor & Events in Kushinagar",
+  description:
+    "Book waterproof German hanger tents, wedding stage & mandap decoration, catering counters, DJ sound, LED walls, and silent generators with Chauhan Tent House in Paremnagar, Kasia, Kushinagar.",
+  path: "/tent-house",
+  image: "/images/tent-hero-banner.jpg",
+});
 import {
   ArrowRight,
   Tent,
@@ -38,7 +48,7 @@ export default function TentHouseHomePage() {
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#451a03]/95 via-[#7f1d1d]/80 to-[#451a03]/70" />
 
-        <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+        <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
           <div className="max-w-2xl">
             <h1 className="text-3xl font-bold tracking-tight text-white sm:text-5xl">
               Make Every Celebration{" "}
@@ -70,7 +80,7 @@ export default function TentHouseHomePage() {
       </section>
 
       {/* Popular Decoration & Tent Services */}
-      <section className="py-14 sm:py-18">
+      <section className="py-10 sm:py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <h2 className="text-2xl font-bold text-[#451a03] sm:text-3xl">
@@ -89,7 +99,7 @@ export default function TentHouseHomePage() {
               <Link
                 key={srv.id}
                 href={`/tent-house/services/${srv.slug}`}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-amber-200 bg-white shadow-sm transition hover:-translate-y-1 hover:border-amber-400 hover:shadow-lg"
+                className="group flex flex-col overflow-hidden rounded-lg border border-amber-200/80 bg-white transition hover:border-amber-400 hover:shadow-sm"
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <img
@@ -127,16 +137,16 @@ export default function TentHouseHomePage() {
       </section>
 
       {/* Full Service Directory Summary */}
-      <section className="bg-[#7f1d1d] py-14 text-amber-50">
+      <section className="bg-[#7f1d1d] py-10 text-amber-50 sm:py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-center text-2xl font-extrabold text-amber-200 sm:text-3xl">
             Everything Under Chauhan Tent House
           </h2>
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {TENT_SERVICE_CATEGORIES.map((cat) => (
               <div
                 key={cat}
-                className="rounded-2xl border border-amber-400/30 bg-[#451a03]/60 p-5"
+                className="rounded-lg border border-amber-400/25 bg-[#451a03]/60 p-4 sm:p-5"
               >
                 <h3 className="text-sm font-extrabold text-amber-300">{cat}</h3>
                 <ul className="mt-3 space-y-1.5 text-xs text-amber-100/90">
@@ -154,7 +164,7 @@ export default function TentHouseHomePage() {
       </section>
 
       {/* Wedding Setup Showcase & Featured Events */}
-      <section className="bg-white py-14 sm:py-18">
+      <section className="bg-white py-10 sm:py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             
@@ -167,7 +177,7 @@ export default function TentHouseHomePage() {
             {TENT_FEATURED_EVENTS.map((ev) => (
               <div
                 key={ev.id}
-                className="overflow-hidden rounded-2xl border border-amber-200 bg-[#fffbeb] shadow-sm"
+                className="overflow-hidden rounded-lg border border-amber-200/80 bg-[#fdfbf7]"
               >
                 <img
                   src={ev.image}
@@ -202,7 +212,7 @@ export default function TentHouseHomePage() {
       </section>
 
       {/* Why Choose Chauhan Tent House */}
-      <section className="bg-[#fffbeb] py-14">
+      <section className="bg-[#fffbeb] py-10 sm:py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-center text-2xl font-extrabold text-[#451a03] sm:text-3xl">
             Why Choose Chauhan Tent House?
@@ -232,7 +242,7 @@ export default function TentHouseHomePage() {
             ].map(({ icon: Icon, title, desc }) => (
               <div
                 key={title}
-                className="rounded-2xl border border-amber-200 bg-white p-6 shadow-sm"
+                className="rounded-lg border border-amber-200/80 bg-white p-5"
               >
                 <Icon className="h-7 w-7 text-[#7f1d1d]" />
                 <h3 className="mt-3 text-base font-bold text-[#451a03]">
@@ -248,7 +258,7 @@ export default function TentHouseHomePage() {
       </section>
 
       {/* Photo Gallery Preview */}
-      <section className="bg-white py-14">
+      <section className="bg-white py-10 sm:py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-end justify-between gap-4">
             <h2 className="text-2xl font-extrabold text-[#451a03] sm:text-3xl">
@@ -265,7 +275,7 @@ export default function TentHouseHomePage() {
             {tentPhotos.map((photo) => (
               <div
                 key={photo.id}
-                className="overflow-hidden rounded-2xl border border-amber-200 bg-[#fffbeb]"
+                className="overflow-hidden rounded-lg border border-amber-200/80 bg-[#fdfbf7]"
               >
                 <img
                   src={photo.image}
@@ -291,7 +301,7 @@ export default function TentHouseHomePage() {
             {TENT_REVIEWS.map((rev) => (
               <div
                 key={rev.id}
-                className="rounded-2xl border border-amber-200 bg-white p-6 shadow-sm"
+                className="rounded-lg border border-amber-200/80 bg-white p-5"
               >
                 <div className="flex gap-1 text-amber-500">
                   {Array.from({ length: rev.rating }).map((_, i) => (

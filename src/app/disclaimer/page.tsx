@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import PolicyLayout from "@/components/PolicyLayout";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Medical Disclaimer",
+  description: "Medical information disclaimer for Chauhan Medical Store / Chauhan Pharma.",
+  path: "/disclaimer",
+});
 
 export default function DisclaimerPage() {
   return (

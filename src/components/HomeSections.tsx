@@ -26,7 +26,7 @@ export function CategoryBrowser() {
   const visible = showAll || group !== "All (22)" ? filtered : filtered.slice(0, 12);
 
   return (
-    <section id="categories" className="bg-slate-50/70 py-14 sm:py-18">
+    <section id="categories" className="bg-slate-50/70 py-8 sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
@@ -51,12 +51,12 @@ export function CategoryBrowser() {
           </div>
         </div>
 
-        <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+        <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
           {visible.map((cat) => (
             <Link
               key={cat.id}
               href={`/pharma/products?category=${cat.id}`}
-              className="group flex flex-col items-center rounded-xl border border-slate-200 bg-white p-3.5 text-center transition hover:border-emerald-300 hover:shadow-sm"
+              className="group flex flex-col items-center rounded-lg border border-slate-200 bg-white p-3 text-center transition hover:border-slate-300 hover:shadow-sm"
             >
               <div className="aspect-square w-full overflow-hidden rounded-lg bg-slate-50">
                 <img
@@ -73,7 +73,7 @@ export function CategoryBrowser() {
         </div>
 
         {group === "All (22)" && (
-          <div className="mt-8 text-center">
+          <div className="mt-6 text-center">
             <button
               type="button"
               onClick={() => setShowAll(!showAll)}
@@ -103,11 +103,11 @@ export function OffersStrip() {
   };
 
   return (
-    <section className="bg-gradient-to-r from-sky-50 via-white to-emerald-50 py-14">
+    <section className="border-t border-slate-200 bg-slate-50 py-8 sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h2 className="mt-2 text-2xl font-extrabold text-slate-900 sm:text-3xl">
+            <h2 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
               Exclusive Pharmacy Deals
             </h2>
           </div>
@@ -119,11 +119,11 @@ export function OffersStrip() {
           </Link>
         </div>
 
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {SITE_DATA.offers.map((offer) => (
             <div
               key={offer.id}
-              className="flex flex-col justify-between rounded-2xl border border-emerald-200 bg-white p-5 shadow-sm transition hover:shadow-md"
+              className="flex flex-col justify-between rounded-lg border border-slate-200 bg-white p-5 transition hover:border-slate-300 hover:shadow-sm"
             >
               <div>
                 <span className="inline-block rounded-lg bg-emerald-600 px-2.5 py-1 text-xs font-extrabold text-white">
@@ -178,9 +178,9 @@ export function NewsletterSection() {
   };
 
   return (
-    <section className="bg-gradient-to-br from-sky-700 via-sky-800 to-emerald-800 py-14 text-white">
-      <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-white/15">
+    <section className="bg-sky-900 py-10 text-white">
+      <div className="mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
+        <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-lg bg-white/10">
           <Mail className="h-6 w-6 text-emerald-300" />
         </div>
         <h2 className="mt-4 text-2xl font-extrabold sm:text-3xl">

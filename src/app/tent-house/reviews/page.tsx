@@ -1,10 +1,19 @@
+import type { Metadata } from "next";
 import { Star } from "lucide-react";
 import { TENT_REVIEWS } from "@/data/tentHouseData";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Client Reviews - Chauhan Tent House",
+  description:
+    "Read genuine reviews from families and institutions who booked Chauhan Tent House in Kasia and Kushinagar.",
+  path: "/tent-house/reviews",
+});
 
 export default function TentReviewsPage() {
   return (
-    <div className="bg-[#fffbeb] py-12 text-[#451a03] sm:py-16">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <div className="bg-[#fffbeb] py-8 text-[#451a03] sm:py-10">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
             Client Reviews
@@ -15,7 +24,7 @@ export default function TentReviewsPage() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
+        <div className="mt-6 grid gap-5 md:grid-cols-3">
           {TENT_REVIEWS.map((rev) => (
             <article
               key={rev.id}

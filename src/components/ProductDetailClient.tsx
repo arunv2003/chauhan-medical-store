@@ -4,8 +4,8 @@ import { useState } from "react";
 import Link from "next/link";
 import {
   Star,
-  ShoppingCart,
   Heart,
+  MessageCircle,
   ShieldCheck,
   Building2,
   Thermometer,
@@ -16,13 +16,13 @@ import {
 } from "lucide-react";
 import type { Product } from "@/types";
 import { PRODUCTS } from "@/data";
+import { GROUP_CONTACT } from "@/data/tentHouseData";
 import { useStore } from "@/context/StoreContext";
 import ProductCard from "@/components/ProductCard";
 
 export default function ProductDetailClient({ product }: { product: Product }) {
-  const { addToCart, toggleWishlist, isInWishlist } = useStore();
+  const { toggleWishlist, isInWishlist } = useStore();
   const [activeImage, setActiveImage] = useState(0);
-  const [qty, setQty] = useState(1);
 
   const wishlisted = isInWishlist(product.id);
   const related = PRODUCTS.filter(
@@ -37,6 +37,28 @@ export default function ProductDetailClient({ product }: { product: Product }) {
   return (
     <div className="bg-slate-50 py-6 sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <nav
+          aria-label="Breadcrumb"
+          className="mb-3 flex flex-wrap items-center gap-1.5 text-xs text-slate-500"
+        >
+          <Link href="/" className="hover:text-sky-700 hover:underline">
+            Home
+          </Link>
+          <span>/</span>
+          <Link href="/pharma" className="hover:text-sky-700 hover:underline">
+            Chauhan Pharma
+          </Link>
+          <span>/</span>
+          <Link
+            href={`/pharma/products?category=${product.categoryId}`}
+            className="hover:text-sky-700 hover:underline"
+          >
+            {product.categoryName}
+          </Link>
+          <span>/</span>
+          <span className="font-semibold text-slate-800">{product.name}</span>
+        </nav>
+
         <Link
           href="/pharma/products"
           className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 hover:underline"
@@ -47,11 +69,11 @@ export default function ProductDetailClient({ product }: { product: Product }) {
 
         <div className="mt-4 grid gap-8 rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <div className="aspect-square overflow-hidden rounded-xl border border-slate-100 bg-sky-50/40">
+            <div className="aspect-square overflow-hidden rounded-xl border border-slate-200 bg-white p-3">
               <img
                 src={product.images[activeImage] || product.images[0]}
                 alt={product.name}
-                className="h-full w-full object-cover"
+                className="h-full w-full object-contain"
               />
             </div>
 
@@ -70,7 +92,8 @@ export default function ProductDetailClient({ product }: { product: Product }) {
                   <img
                     src={img}
                     alt={`${product.name} view ${idx + 1}`}
-                    className="h-full w-full object-cover"
+                    loading="lazy"
+                    className="h-full w-full object-contain p-1"
                   />
                 </button>
               ))}
@@ -119,34 +142,15 @@ export default function ProductDetailClient({ product }: { product: Product }) {
             </p>
 
             <div className="mt-6 flex flex-wrap items-center gap-3">
-              <div className="flex items-center rounded-xl border border-slate-200 bg-slate-50">
-                <button
-                  type="button"
-                  onClick={() => setQty((q) => Math.max(1, q - 1))}
-                  className="px-3.5 py-2.5 text-sm font-bold text-slate-700"
-                >
-                  -
-                </button>
-                <span className="px-3 text-sm font-bold text-slate-900">
-                  {qty}
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setQty((q) => Math.min(product.stock, q + 1))}
-                  className="px-3.5 py-2.5 text-sm font-bold text-slate-700"
-                >
-                  +
-                </button>
-              </div>
-
-              <button
-                type="button"
-                onClick={() => addToCart(product.id, qty)}
-                className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-sky-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-sky-700 sm:flex-none"
+              <a
+                href={`https://wa.me/${GROUP_CONTACT.pharma.whatsappNumber}?text=${encodeURIComponent(`Hello Chauhan Pharma, I would like to enquire about ${product.name} (${product.packSize}).`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-emerald-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-700 sm:flex-none"
               >
-                <ShoppingCart className="h-4 w-4" />
-                Add to Cart
-              </button>
+                <MessageCircle className="h-4 w-4" />
+                Enquire on WhatsApp
+              </a>
 
               <button
                 type="button"

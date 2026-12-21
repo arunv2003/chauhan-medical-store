@@ -14,8 +14,8 @@ import { GROUP_CONTACT } from "@/data/tentHouseData";
 export default function GroupFooter() {
   return (
     <footer className="border-t border-slate-800 bg-slate-950 text-slate-300">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-12">
           {/* Group Overview & Tagline */}
           <div className="lg:col-span-4">
             <img
@@ -174,7 +174,7 @@ export default function GroupFooter() {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-slate-800 pt-6 text-center text-xs text-slate-500">
+        <div className="mt-8 border-t border-slate-800 pt-5 text-center text-xs text-slate-500">
           © {new Date().getFullYear()} Chauhan Business Group (Chauhan Pharma
           &amp; Chauhan Tent House). All rights reserved.
         </div>

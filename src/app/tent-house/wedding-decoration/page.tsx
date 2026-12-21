@@ -1,4 +1,14 @@
+import type { Metadata } from "next";
 import TentShowcasePage from "@/components/tent-house/TentShowcasePage";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Wedding & Mandap Decoration - Chauhan Tent House",
+  description:
+    "Custom Jaimala stage, floral mandap, Haldi, Mehndi, Engagement, and Baraat entry decoration by Chauhan Tent House in Kushinagar.",
+  path: "/tent-house/wedding-decoration",
+  image: "/images/tent-stage-mandap.jpg",
+});
 
 export default function WeddingDecorationPage() {
   return (

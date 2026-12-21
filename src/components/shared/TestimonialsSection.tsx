@@ -61,7 +61,7 @@ export default function TestimonialsSection() {
   return (
     <section
       id="testimonials"
-      className="border-t border-slate-200 bg-white py-16 sm:py-20"
+      className="border-t border-slate-200 bg-white py-10 sm:py-12"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header Row */}
@@ -101,7 +101,7 @@ export default function TestimonialsSection() {
         <div
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
-          className="mt-12 grid gap-10 border-t border-slate-200 pt-10 md:grid-cols-3 md:gap-0 md:divide-x md:divide-slate-200"
+          className="mt-7 grid gap-6 border-t border-slate-200 pt-7 md:grid-cols-3 md:gap-0 md:divide-x md:divide-slate-200"
         >
           {visibleItems.map((rev, idx) => (
             <article

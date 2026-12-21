@@ -1,0 +1,17 @@
+import type { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Saved Wishlist - Chauhan Pharma",
+  description: "Your saved medicines and healthcare items at Chauhan Pharma.",
+  path: "/wishlist",
+  noIndex: true,
+});
+
+export default function WishlistLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return children;
+}

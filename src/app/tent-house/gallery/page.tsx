@@ -1,4 +1,14 @@
+import type { Metadata } from "next";
 import { UNIFIED_GALLERY } from "@/data/tentHouseData";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Tent House Photo Gallery - Chauhan Tent House",
+  description:
+    "View real setups of wedding mandaps, German hangers, royal entry passages, gadda lounges, catering counters, and lighting by Chauhan Tent House.",
+  path: "/tent-house/gallery",
+  image: "/images/tent-stage-mandap.jpg",
+});
 
 export default function TentGalleryPage() {
   const photos = UNIFIED_GALLERY.filter(
@@ -6,11 +16,10 @@ export default function TentGalleryPage() {
   );
 
   return (
-    <div className="bg-[#fffbeb] py-12 text-[#451a03] sm:py-16">
+    <div className="bg-[#fffbeb] py-8 text-[#451a03] sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
-          
-          <h1 className="mt-3 text-3xl font-extrabold sm:text-4xl">
+          <h1 className="text-3xl font-extrabold sm:text-4xl">
             Chauhan Tent House Photo Gallery
           </h1>
           <p className="mt-2 text-sm text-slate-600">
@@ -19,11 +28,11 @@ export default function TentGalleryPage() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {photos.map((photo) => (
             <div
               key={photo.id}
-              className="overflow-hidden rounded-2xl border border-amber-200 bg-white shadow-sm"
+              className="overflow-hidden rounded-lg border border-amber-200/80 bg-white"
             >
               <img
                 src={photo.image}

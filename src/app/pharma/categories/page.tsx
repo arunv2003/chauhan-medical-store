@@ -1,12 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { CATEGORIES } from "@/data";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "22 Healthcare & Medicine Categories - Chauhan Pharma",
+  description:
+    "Browse all 22 healthcare categories at Chauhan Pharma including Prescription Medicines, OTC, Diabetes Care, Heart Care, Ayurvedic, Baby Care, and Health Devices.",
+  path: "/pharma/categories",
+});
 
 export default function PharmaCategoriesPage() {
   return (
-    <div className="bg-slate-50 py-12 sm:py-16">
+    <div className="bg-slate-50 py-8 sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
+        <div className="max-w-3xl">
           <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
             Healthcare &amp; Medicine Categories
           </h1>
@@ -15,7 +24,7 @@ export default function PharmaCategoriesPage() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
           {CATEGORIES.map((cat) => (
             <Link
               key={cat.id}

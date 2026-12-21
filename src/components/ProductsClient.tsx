@@ -82,12 +82,12 @@ export default function ProductsClient() {
   };
 
   return (
-    <div className="bg-slate-50 py-10 sm:py-14">
+    <div className="bg-slate-50 py-6 sm:py-8">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Page Header */}
-        <div className="flex flex-col justify-between gap-4 border-b border-slate-200 pb-6 md:flex-row md:items-end">
+        <div className="flex flex-col justify-between gap-4 border-b border-slate-200 pb-4 md:flex-row md:items-end">
           <div>
-            <h1 className="mt-2 text-2xl font-extrabold text-slate-900 sm:text-3xl">
+            <h1 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
               Medicines &amp; Healthcare Products
             </h1>
             <p className="mt-1 text-sm text-slate-600">
@@ -133,14 +133,14 @@ export default function ProductsClient() {
           </div>
         </div>
 
-        <div className="mt-8 grid gap-8 lg:grid-cols-12">
+        <div className="mt-6 grid gap-6 lg:grid-cols-12">
           {/* Sidebar Filters */}
           <aside
             className={`lg:col-span-3 ${
               showMobileFilters ? "block" : "hidden lg:block"
             }`}
           >
-            <div className="space-y-6 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="space-y-6 rounded-lg border border-slate-200 bg-white p-4 sm:p-5">
               <div className="flex items-center justify-between">
                 <h2 className="text-sm font-extrabold uppercase tracking-wider text-slate-900">
                   Filters
@@ -222,7 +222,7 @@ export default function ProductsClient() {
           {/* Product Grid */}
           <div className="min-w-0 lg:col-span-9">
             {paginated.length === 0 ? (
-              <div className="rounded-3xl border border-dashed border-slate-300 bg-white p-12 text-center">
+              <div className="rounded-lg border border-dashed border-slate-300 bg-white p-10 text-center">
                 <PackageX className="mx-auto h-12 w-12 text-slate-400" />
                 <h3 className="mt-3 text-lg font-bold text-slate-900">
                   No matching medicines or products found

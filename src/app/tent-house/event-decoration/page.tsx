@@ -1,4 +1,14 @@
+import type { Metadata } from "next";
 import TentShowcasePage from "@/components/tent-house/TentShowcasePage";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Event Decoration Services - Chauhan Tent House",
+  description:
+    "Birthday party, anniversary, corporate event, religious function, and exhibition decoration services in Kushinagar by Chauhan Tent House.",
+  path: "/tent-house/event-decoration",
+  image: "/images/tent-hero-banner.jpg",
+});
 
 export default function EventDecorationPage() {
   return (

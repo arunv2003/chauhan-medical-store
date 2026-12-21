@@ -1,11 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ShieldCheck, ArrowRight, HeartPulse, Award } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "About Chauhan Pharma",
+  description:
+    "Learn about Chauhan Pharma in Paremnagar, Kasia, Kushinagar — verified batch medicines, cold-chain storage, and transparent counter billing.",
+  path: "/pharma/about",
+  image: "/images/hero-banner.jpg",
+});
 
 export default function PharmaAboutPage() {
   return (
-    <div className="bg-white py-12 sm:py-16">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-10 lg:grid-cols-12">
+    <div className="bg-white py-8 sm:py-10">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid items-center gap-6 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
               About Chauhan Pharma
@@ -38,7 +48,7 @@ export default function PharmaAboutPage() {
           />
         </div>
 
-        <div className="mt-14 grid gap-6 sm:grid-cols-3">
+        <div className="mt-8 grid gap-5 sm:grid-cols-3">
           {[
             {
               icon: ShieldCheck,

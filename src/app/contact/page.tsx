@@ -36,7 +36,7 @@ export default function ContactGroupPage() {
   };
 
   return (
-    <div className="bg-slate-50 py-12 sm:py-16">
+    <div className="bg-slate-50 py-8 sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
@@ -49,7 +49,7 @@ export default function ContactGroupPage() {
         </div>
 
         {/* Three Contact Cards */}
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
+        <div className="mt-6 grid gap-5 md:grid-cols-3">
           {/* Common Group */}
           <article className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
             <h2 className="text-lg font-bold text-slate-900">
@@ -141,12 +141,12 @@ export default function ContactGroupPage() {
         </div>
 
         {/* Contact Form */}
-        <div className="mx-auto mt-12 max-w-3xl rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-10">
+        <div className="mx-auto mt-8 max-w-5xl rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
           <h2 className="text-xl font-bold text-slate-900">
             Send a Direct Enquiry
           </h2>
           {sent ? (
-            <div className="mt-6 rounded-2xl border border-emerald-200 bg-emerald-50 p-8 text-center">
+            <div className="mt-6 rounded-lg border border-emerald-200 bg-emerald-50 p-6 text-center">
               <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-600" />
               <h3 className="mt-3 text-lg font-bold text-slate-900">
                 Enquiry Submitted for {division}!
@@ -186,11 +186,10 @@ export default function ContactGroupPage() {
                         key={div}
                         type="button"
                         onClick={() => setDivision(div)}
-                        className={`rounded-xl border py-2.5 text-xs font-bold transition ${
-                          division === div
-                            ? "border-slate-900 bg-slate-900 text-white"
-                            : "border-slate-200 bg-slate-50 text-slate-700"
-                        }`}
+                        className={`rounded-xl border py-2.5 text-xs font-bold transition ${division === div
+                          ? "border-slate-900 bg-slate-900 text-white"
+                          : "border-slate-200 bg-slate-50 text-slate-700"
+                          }`}
                       >
                         {div}
                       </button>

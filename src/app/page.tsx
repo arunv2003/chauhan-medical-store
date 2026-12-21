@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -13,13 +14,54 @@ import {
   MessageCircle,
   Navigation,
 } from "lucide-react";
-import { GROUP_CONTACT } from "@/data/tentHouseData";
+import { GROUP_CONTACT, TENT_SERVICES } from "@/data/tentHouseData";
+import { PRODUCTS } from "@/data";
+import ProductCard from "@/components/ProductCard";
 import GallerySection from "@/components/shared/GallerySection";
 import TestimonialsSection from "@/components/shared/TestimonialsSection";
+import JsonLd from "@/components/shared/JsonLd";
+import { SITE_URL, buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Chauhan Business Group | Chauhan Pharma & Chauhan Tent House in Kushinagar",
+  description:
+    "Visit Chauhan Business Group in Paremnagar, Kasia, Kushinagar for genuine medicines and healthcare essentials at Chauhan Pharma, and German hanger tents, wedding mandap decor, and catering at Chauhan Tent House.",
+  path: "/",
+  image: "/images/chauhan-group-main-banner.jpg",
+});
 
 export default function ChauhanBusinessGroupHomePage() {
+  const featuredPharma = PRODUCTS.slice(0, 4);
+  const featuredTent = TENT_SERVICES.slice(0, 3);
   return (
     <main className="bg-white">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          name: "Chauhan Business Group",
+          description:
+            "Chauhan Pharma (medical store & pharmacy) and Chauhan Tent House (wedding tents, mandap decoration & catering) in Paremnagar, Kasia, Kushinagar.",
+          url: `${SITE_URL}/`,
+          image: `${SITE_URL}/images/chauhan-group-main-banner.jpg`,
+          telephone: GROUP_CONTACT.phone,
+          email: GROUP_CONTACT.email,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Paremnagar, Kasia",
+            addressLocality: "Kushinagar",
+            addressRegion: "Uttar Pradesh",
+            postalCode: "274402",
+            addressCountry: "IN",
+          },
+          geo: {
+            "@type": "GeoCoordinates",
+            latitude: 26.7515435,
+            longitude: 83.9268235,
+          },
+          openingHours: "Mo-Su 08:00-22:00",
+        }}
+      />
       {/* 1. Responsive Hero Banner */}
       <section className="relative w-full overflow-hidden border-b border-slate-200 bg-white">
         <img
@@ -57,34 +99,37 @@ export default function ChauhanBusinessGroupHomePage() {
             >
               Explore Services
             </Link>
-            <Link
-              href="/tent-house/booking"
+            <a
+              href={`https://wa.me/${GROUP_CONTACT.tentHouse.whatsappNumber}?text=${encodeURIComponent("Hello Chauhan Tent House, I would like to book an event / enquire about tent services.")}`}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 rounded-lg bg-[#7f1d1d] px-3.5 py-2 text-xs font-semibold text-white shadow-md transition hover:bg-[#5f1313] sm:px-5 sm:py-2.5 sm:text-sm"
             >
               Book Now
               <ArrowRight className="h-4 w-4" />
-            </Link>
+            </a>
           </div>
         </div>
       </section>
 
       {/* 2. Trust & Highlights Strip */}
       <section className="border-b border-slate-200 bg-white">
-        <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-5 lg:divide-x lg:divide-slate-200">
+        <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6 sm:py-5 lg:px-8">
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5 lg:divide-x lg:divide-slate-200">
             {[
               { icon: ShieldCheck, label: "Quality Assurance" },
               { icon: Award, label: "Trusted Partner" },
               { icon: Users, label: "Experienced Team" },
               { icon: Headphones, label: "24/7 Support" },
               { icon: ThumbsUp, label: "Customer Satisfaction" },
-            ].map(({ icon: Icon, label }) => (
+            ].map(({ icon: Icon, label }, idx) => (
               <div
                 key={label}
-                className="flex items-center justify-center gap-3 px-2"
+                className={`flex items-center justify-center gap-2.5 px-2 ${idx === 4 ? "col-span-2 sm:col-span-1" : ""
+                  }`}
               >
-                <Icon className="h-5 w-5 shrink-0 text-slate-800" />
-                <span className="text-sm font-semibold text-slate-800">
+                <Icon className="h-4 w-4 shrink-0 text-slate-800 sm:h-5 sm:w-5" />
+                <span className="text-xs font-semibold text-slate-800 sm:text-sm">
                   {label}
                 </span>
               </div>
@@ -93,110 +138,140 @@ export default function ChauhanBusinessGroupHomePage() {
         </div>
       </section>
 
-      {/* 3. About Us (Two Distinct Editorial Blocks) */}
-      <section id="about" className="bg-slate-50 py-16 sm:py-20">
+      {/* 3. About Us (Asymmetric Editorial Layout) */}
+      <section id="about" className="border-b border-slate-200 bg-slate-50 py-10 sm:py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-              About Chauhan Business Group
-            </h1>
-            <p className="mt-2 text-base text-slate-600">
-              Two independent divisions serving families in Paremnagar, Kasia,
-              and Kushinagar with reliable healthcare and event management.
-            </p>
-          </div>
-
-          <div className="mt-10 grid gap-8 lg:grid-cols-2">
-            {/* Chauhan Pharma */}
-            <article className="grid overflow-hidden rounded-xl border border-slate-200 bg-white sm:grid-cols-12">
-              <div className="flex flex-col justify-between p-6 sm:col-span-7 sm:p-8">
+          <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-5">
+              <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+                About Chauhan Business Group
+              </h1>
+              <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
+                Serving Paremnagar, Kasia, and Kushinagar under one trusted
+                local name, Chauhan Business Group brings together two dedicated
+                divisions: genuine pharmacy care and complete wedding &amp;
+                event infrastructure.
+              </p>
+              <div className="mt-5 grid grid-cols-2 gap-3 border-t border-slate-200 pt-5 text-xs text-slate-700">
                 <div>
-                  <h2 className="text-xl font-bold text-sky-900">
-                    Chauhan Pharma
-                  </h2>
-                  <p className="mt-1 text-sm font-medium text-emerald-700">
-                    Your Health, Our Priority
-                  </p>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-600">
-                    Genuine prescription medicines, OTC remedies, Ayurvedic
-                    formulations, and home diagnostic devices sourced from
-                    authorized distributors with proper batch and cold-chain
-                    storage.
+                  <p className="font-bold text-sky-900">Chauhan Pharma</p>
+                  <p className="mt-0.5 text-slate-600">
+                    Open 8:00 AM – 10:00 PM daily
                   </p>
                 </div>
+                <div>
+                  <p className="font-bold text-[#7f1d1d]">Chauhan Tent House</p>
+                  <p className="mt-0.5 text-slate-600">
+                    24/7 Wedding &amp; Event Support
+                  </p>
+                </div>
+              </div>
+              <div className="mt-6 flex flex-wrap gap-3">
                 <Link
                   href="/pharma/about"
-                  className="mt-6 inline-flex w-fit items-center gap-1.5 rounded-lg bg-sky-700 px-4 py-2 text-xs font-semibold text-white transition hover:bg-sky-800"
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-sky-700 px-4 py-2 text-xs font-semibold text-white transition hover:bg-sky-800"
                 >
                   About Chauhan Pharma <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
-              </div>
-              <img
-                src="/images/cat-wellness.jpg"
-                alt="Chauhan Pharma products"
-                className="h-48 w-full object-cover sm:col-span-5 sm:h-full"
-              />
-            </article>
-
-            {/* Chauhan Tent House */}
-            <article className="grid overflow-hidden rounded-xl border border-amber-200 bg-[#fdfbf7] sm:grid-cols-12">
-              <div className="flex flex-col justify-between p-6 sm:col-span-7 sm:p-8">
-                <div>
-                  <h2 className="text-xl font-bold text-[#7f1d1d]">
-                    Chauhan Tent House
-                  </h2>
-                  <p className="mt-1 text-sm font-medium text-amber-700">
-                    Make Your Event Special
-                  </p>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-700">
-                    Waterproof German hanger tents, wedding mandaps, stage
-                    decoration, catering setups, DJ sound systems, and silent
-                    generator support for weddings and community gatherings.
-                  </p>
-                </div>
                 <Link
                   href="/tent-house/about"
-                  className="mt-6 inline-flex w-fit items-center gap-1.5 rounded-lg bg-[#7f1d1d] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#5f1313]"
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#7f1d1d] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#5f1313]"
                 >
                   About Tent House <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
               </div>
-              <img
-                src="/images/tent-stage-mandap.jpg"
-                alt="Chauhan Tent House wedding stage"
-                className="h-48 w-full object-cover sm:col-span-5 sm:h-full"
-              />
-            </article>
+            </div>
+
+            <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
+              <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
+                <img
+                  src="/images/cat-wellness.jpg"
+                  alt="Chauhan Pharma products"
+                  className="aspect-[16/10] w-full object-cover"
+                />
+                <div className="p-4">
+                  <h2 className="text-base font-bold text-sky-900">
+                    Chauhan Pharma
+                  </h2>
+                  <p className="mt-0.5 text-xs font-medium text-emerald-700">
+                    Your Health, Our Priority
+                  </p>
+                  <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                    Prescription medicines, OTC remedies, Ayurvedic formulations,
+                    and home diagnostic devices with proper batch and cold-chain
+                    storage.
+                  </p>
+                </div>
+              </div>
+
+              <div className="overflow-hidden rounded-xl border border-amber-200 bg-[#fdfbf7]">
+                <img
+                  src="/images/tent-stage-mandap.jpg"
+                  alt="Chauhan Tent House wedding stage"
+                  className="aspect-[16/10] w-full object-cover"
+                />
+                <div className="p-4">
+                  <h2 className="text-base font-bold text-[#7f1d1d]">
+                    Chauhan Tent House
+                  </h2>
+                  <p className="mt-0.5 text-xs font-medium text-amber-700">
+                    Make Your Event Special
+                  </p>
+                  <p className="mt-2 text-xs leading-relaxed text-slate-700">
+                    Waterproof German hanger tents, wedding mandaps, stage
+                    decoration, catering setups, DJ sound systems, and silent
+                    generator backup.
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* 4. Our Businesses & Services */}
-      <section className="bg-white py-16 sm:py-20">
+      {/* 4. Our Businesses & Services (With Live Catalog Previews) */}
+      <section className="bg-white py-10 sm:py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-              Our Businesses &amp; Services
-            </h2>
-            <p className="mt-2 text-base text-slate-600">
-              Explore our pharmaceutical catalog or plan your upcoming wedding
-              and event setup.
-            </p>
+          <div className="flex flex-col justify-between gap-3 border-b border-slate-200 pb-4 sm:flex-row sm:items-end">
+            <div>
+              <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+                Our Businesses &amp; Services
+              </h2>
+              <p className="mt-1 text-sm text-slate-600">
+                Explore our pharmaceutical catalog or plan your upcoming
+                wedding and event setup.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              <Link
+                href="/pharma"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-sky-700 px-4 py-2 text-xs font-semibold text-white transition hover:bg-sky-800"
+              >
+                Visit Chauhan Pharma <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+              <Link
+                href="/tent-house"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-[#7f1d1d] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#5f1313]"
+              >
+                Visit Chauhan Tent House <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </div>
           </div>
 
-          <div className="mt-10 grid gap-8 md:grid-cols-2">
+          {/* Division Overview Strip */}
+          <div className="mt-6 grid gap-5 md:grid-cols-2">
             {/* Pharma Services */}
-            <article className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-7 sm:p-8">
+            <article className="flex flex-col justify-between rounded-xl border border-slate-200 bg-sky-50/30 p-5">
               <div>
-                <div className="flex items-center justify-between border-b border-slate-100 pb-4">
-                  <h3 className="text-xl font-bold text-sky-900">
+                <div className="flex items-center justify-between border-b border-slate-200/80 pb-3">
+                  <h3 className="text-lg font-bold text-sky-900">
                     Chauhan Pharma
                   </h3>
                   <span className="text-xs font-semibold text-emerald-700">
                     Healthcare Division
                   </span>
                 </div>
-                <ul className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                <ul className="mt-4 grid grid-cols-2 gap-2.5">
                   {[
                     "Pharmaceutical Products",
                     "Healthcare Products",
@@ -205,7 +280,7 @@ export default function ChauhanBusinessGroupHomePage() {
                   ].map((item) => (
                     <li
                       key={item}
-                      className="flex items-center gap-2 text-sm text-slate-700"
+                      className="flex items-center gap-2 text-xs font-medium text-slate-700 sm:text-sm"
                     >
                       <Check className="h-4 w-4 shrink-0 text-emerald-600" />
                       {item}
@@ -214,25 +289,25 @@ export default function ChauhanBusinessGroupHomePage() {
                 </ul>
               </div>
               <Link
-                href="/pharma"
-                className="mt-8 inline-flex w-fit items-center gap-2 rounded-lg bg-sky-700 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-sky-800"
+                href="/pharma/products"
+                className="mt-5 inline-flex w-fit items-center gap-1.5 text-xs font-bold text-sky-700 hover:underline"
               >
-                Visit Chauhan Pharma <ArrowRight className="h-4 w-4" />
+                Browse All Pharma Products <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </article>
 
             {/* Tent House Services */}
-            <article className="flex flex-col justify-between rounded-xl border border-amber-200 bg-[#fdfbf7] p-7 sm:p-8">
+            <article className="flex flex-col justify-between rounded-xl border border-amber-200 bg-[#fdfbf7] p-5">
               <div>
-                <div className="flex items-center justify-between border-b border-amber-200/70 pb-4">
-                  <h3 className="text-xl font-bold text-[#7f1d1d]">
+                <div className="flex items-center justify-between border-b border-amber-200/70 pb-3">
+                  <h3 className="text-lg font-bold text-[#7f1d1d]">
                     Chauhan Tent House
                   </h3>
                   <span className="text-xs font-semibold text-amber-800">
                     Events &amp; Weddings
                   </span>
                 </div>
-                <ul className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                <ul className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-3">
                   {[
                     "Wedding Events",
                     "Birthday Parties",
@@ -243,7 +318,7 @@ export default function ChauhanBusinessGroupHomePage() {
                   ].map((item) => (
                     <li
                       key={item}
-                      className="flex items-center gap-2 text-sm text-[#451a03]"
+                      className="flex items-center gap-2 text-xs font-medium text-[#451a03] sm:text-sm"
                     >
                       <Check className="h-4 w-4 shrink-0 text-[#7f1d1d]" />
                       {item}
@@ -252,12 +327,73 @@ export default function ChauhanBusinessGroupHomePage() {
                 </ul>
               </div>
               <Link
-                href="/tent-house"
-                className="mt-8 inline-flex w-fit items-center gap-2 rounded-lg bg-[#7f1d1d] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#5f1313]"
+                href="/tent-house/services"
+                className="mt-5 inline-flex w-fit items-center gap-1.5 text-xs font-bold text-[#7f1d1d] hover:underline"
               >
-                Visit Chauhan Tent House <ArrowRight className="h-4 w-4" />
+                Explore All Tent Services <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </article>
+          </div>
+
+          {/* Featured Pharma Products Preview */}
+          <div className="mt-8">
+            <div className="flex items-end justify-between gap-4">
+              <h3 className="text-lg font-bold text-slate-900 sm:text-xl">
+                Featured Pharma Products
+              </h3>
+              <Link
+                href="/pharma/products"
+                className="inline-flex items-center gap-1 text-xs font-bold text-sky-700 hover:underline sm:text-sm"
+              >
+                View All <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+            <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {featuredPharma.map((product) => (
+                <ProductCard key={product.id} product={product} />
+              ))}
+            </div>
+          </div>
+
+          {/* Featured Tent House Services Preview */}
+          <div className="mt-8 border-t border-slate-200 pt-8">
+            <div className="flex items-end justify-between gap-4">
+              <h3 className="text-lg font-bold text-[#451a03] sm:text-xl">
+                Featured Tent &amp; Wedding Setups
+              </h3>
+              <Link
+                href="/tent-house/services"
+                className="inline-flex items-center gap-1 text-xs font-bold text-[#7f1d1d] hover:underline sm:text-sm"
+              >
+                All Services <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+            <div className="mt-4 grid gap-4 md:grid-cols-3">
+              {featuredTent.map((srv) => (
+                <Link
+                  key={srv.id}
+                  href={`/tent-house/services/${srv.slug}`}
+                  className="group overflow-hidden rounded-xl border border-amber-200 bg-[#fdfbf7] transition hover:border-amber-400 hover:shadow-md"
+                >
+                  <img
+                    src={srv.image}
+                    alt={srv.name}
+                    className="aspect-[16/10] w-full object-cover transition duration-300 group-hover:scale-105"
+                  />
+                  <div className="p-4">
+                    <span className="text-[11px] font-bold uppercase tracking-wide text-[#7f1d1d]">
+                      {srv.category}
+                    </span>
+                    <h4 className="mt-1 text-base font-bold text-[#451a03] group-hover:text-[#7f1d1d]">
+                      {srv.name}
+                    </h4>
+                    <p className="mt-1 line-clamp-2 text-xs text-slate-600">
+                      {srv.shortDesc}
+                    </p>
+                  </div>
+                </Link>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -269,9 +405,9 @@ export default function ChauhanBusinessGroupHomePage() {
       <TestimonialsSection />
 
       {/* 7. Unified Contact Section */}
-      <section className="bg-slate-900 py-16 text-white">
+      <section className="bg-slate-900 py-10 text-white sm:py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
+          <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-6">
               <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
                 Contact Chauhan Business Group

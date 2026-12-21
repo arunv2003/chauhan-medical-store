@@ -1,4 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Chauhan Pharma - Medical Store & Pharmacy in Paremnagar, Kasia",
+  description:
+    "Explore genuine prescription medicines, OTC remedies, vitamins, Ayurvedic products, baby care, and health devices at Chauhan Pharma in Paremnagar, Kasia, Kushinagar.",
+  path: "/pharma",
+  image: "/images/hero-banner.jpg",
+});
 import {
   ArrowRight,
   ShieldCheck,
@@ -24,7 +34,7 @@ function PharmaShelf({
   const items = PRODUCTS.filter((p) => p.tags.includes(tag)).slice(0, 4);
 
   return (
-    <section className={`${bgClass} py-12`}>
+    <section className={`${bgClass} py-8 sm:py-10`}>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
@@ -52,9 +62,9 @@ export default function PharmaHomePage() {
   return (
     <main>
       {/* Pharmacy Hero Banner & Medicine Search UI */}
-      <section className="border-b border-slate-200 bg-sky-50/40 py-12 sm:py-16">
+      <section className="border-b border-slate-200 bg-sky-50/40 py-8 sm:py-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid items-center gap-10 lg:grid-cols-12">
+          <div className="grid items-center gap-6 lg:grid-cols-12">
             <div className="lg:col-span-6">
               <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-5xl">
                 Genuine Medicines &amp;{" "}
@@ -119,7 +129,7 @@ export default function PharmaHomePage() {
       />
 
       {/* Featured Brands */}
-      <section className="bg-white py-14">
+      <section className="bg-white py-8 sm:py-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-end justify-between gap-4">
             <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
@@ -132,7 +142,7 @@ export default function PharmaHomePage() {
               All Brands <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
-          <div className="mt-7 grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-8">
+          <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
             {SITE_DATA.brands.map((brand) => (
               <Link
                 key={brand.id}
@@ -152,12 +162,12 @@ export default function PharmaHomePage() {
       </section>
 
       {/* Customer Testimonials */}
-      <section className="bg-white py-14">
+      <section className="bg-white py-8 sm:py-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
             What Our Customers Say
           </h2>
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {SITE_DATA.reviews.map((rev) => (
               <div
                 key={rev.id}

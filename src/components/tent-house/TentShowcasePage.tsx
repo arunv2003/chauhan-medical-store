@@ -22,8 +22,8 @@ export default function TentShowcasePage({
   const items = TENT_SUB_SERVICES[category];
 
   return (
-    <div className="bg-[#fffbeb] py-10 text-[#451a03] sm:py-14">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <div className="bg-[#fffbeb] py-6 text-[#451a03] sm:py-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Link
           href="/tent-house"
           className="inline-flex items-center gap-1.5 text-xs font-bold text-[#7f1d1d] hover:underline"
@@ -32,7 +32,7 @@ export default function TentShowcasePage({
           Back to Chauhan Tent House
         </Link>
 
-        <div className="mt-5 grid items-center gap-8 rounded-xl border border-amber-200 bg-white p-6 shadow-sm sm:p-10 lg:grid-cols-12">
+        <div className="mt-4 grid items-center gap-6 rounded-xl border border-amber-200 bg-white p-5 shadow-sm sm:p-7 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <p className="text-xs font-semibold text-[#7f1d1d]">
               {subtitle}
