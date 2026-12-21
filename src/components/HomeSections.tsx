@@ -6,6 +6,7 @@ import { ArrowRight, CheckCircle2, Mail, Copy, Check } from "lucide-react";
 import { CATEGORIES, SITE_DATA } from "@/data";
 import { useStore } from "@/context/StoreContext";
 import ImageWithSkeleton from "@/components/shared/ImageWithSkeleton";
+import { submitEnquiry } from "@/lib/submitEnquiry";
 
 const CATEGORY_GROUPS = [
   "All (22)",
@@ -173,13 +174,39 @@ export function OffersStrip() {
 
 export function NewsletterSection() {
   const [email, setEmail] = useState("");
+  const [honeypot, setHoneypot] = useState("");
+  const [error, setError] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [subscribed, setSubscribed] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!email.trim() || !email.includes("@")) return;
-    setSubscribed(true);
-    setEmail("");
+    if (isSubmitting) return;
+    if (!email.trim() || !email.includes("@")) {
+      setError("Please enter a valid email address.");
+      return;
+    }
+
+    setError("");
+    setIsSubmitting(true);
+
+    try {
+      await submitEnquiry({
+        enquiryType: "Newsletter Subscription",
+        email: email.trim(),
+        serviceOrProduct: "Health Tips & Pharmacy Offers",
+        message: "Visitor subscribed to newsletter updates.",
+        website: honeypot,
+      });
+      setSubscribed(true);
+      setEmail("");
+    } catch (err) {
+      setError(
+        err instanceof Error ? err.message : "Subscription failed. Please try again."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -207,6 +234,16 @@ export function NewsletterSection() {
             className="mx-auto mt-6 flex max-w-md flex-col gap-3 sm:flex-row"
           >
             <input
+              type="text"
+              name="website"
+              value={honeypot}
+              onChange={(e) => setHoneypot(e.target.value)}
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              className="hidden"
+            />
+            <input
               type="email"
               required
               value={email}
@@ -216,11 +253,15 @@ export function NewsletterSection() {
             />
             <button
               type="submit"
-              className="rounded-xl bg-emerald-500 px-6 py-3 text-sm font-bold text-white shadow-md transition hover:bg-emerald-600"
+              disabled={isSubmitting}
+              className="rounded-xl bg-emerald-500 px-6 py-3 text-sm font-bold text-white shadow-md transition hover:bg-emerald-600 disabled:cursor-not-allowed disabled:opacity-60"
             >
-              Subscribe
+              {isSubmitting ? "Subscribing..." : "Subscribe"}
             </button>
           </form>
+        )}
+        {error && !subscribed && (
+          <p className="mt-3 text-xs font-semibold text-rose-200">{error}</p>
         )}
       </div>
     </section>

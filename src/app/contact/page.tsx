@@ -12,8 +12,10 @@ import {
   Navigation,
   Pill,
   Tent,
+  Loader2,
 } from "lucide-react";
 import { GROUP_CONTACT } from "@/data/tentHouseData";
+import { submitEnquiry } from "@/lib/submitEnquiry";
 
 export default function ContactGroupPage() {
   const [division, setDivision] = useState<"Chauhan Pharma" | "Chauhan Tent House">(
@@ -22,17 +24,45 @@ export default function ContactGroupPage() {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [message, setMessage] = useState("");
+  const [honeypot, setHoneypot] = useState("");
   const [error, setError] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [sent, setSent] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (isSubmitting) return;
+
     if (!name.trim() || phone.trim().length < 10 || !message.trim()) {
       setError("Please enter your name, a 10-digit phone number, and your message.");
       return;
     }
+
     setError("");
-    setSent(true);
+    setIsSubmitting(true);
+
+    try {
+      await submitEnquiry({
+        enquiryType: `Contact Us (${division})`,
+        name: name.trim(),
+        phone: phone.trim(),
+        serviceOrProduct: division,
+        message: message.trim(),
+        website: honeypot,
+        additionalFields: {
+          Division: division,
+        },
+      });
+      setSent(true);
+    } catch (err) {
+      setError(
+        err instanceof Error
+          ? err.message
+          : "Unable to send your enquiry right now. Please try again later."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -169,6 +199,16 @@ export default function ContactGroupPage() {
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+              <input
+                type="text"
+                name="website"
+                value={honeypot}
+                onChange={(e) => setHoneypot(e.target.value)}
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                className="hidden"
+              />
               {error && (
                 <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-xs font-semibold text-rose-700">
                   {error}
@@ -225,10 +265,20 @@ export default function ContactGroupPage() {
 
               <button
                 type="submit"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-sky-600 px-6 py-3 text-sm font-bold text-white hover:bg-sky-700"
+                disabled={isSubmitting}
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-sky-600 px-6 py-3 text-sm font-bold text-white hover:bg-sky-700 disabled:cursor-not-allowed disabled:opacity-60"
               >
-                <Send className="h-4 w-4" />
-                Submit Enquiry
+                {isSubmitting ? (
+                  <>
+                    <Loader2 className="h-4 w-4 animate-spin" />
+                    Sending Enquiry...
+                  </>
+                ) : (
+                  <>
+                    <Send className="h-4 w-4" />
+                    Submit Enquiry
+                  </>
+                )}
               </button>
             </form>
           )}

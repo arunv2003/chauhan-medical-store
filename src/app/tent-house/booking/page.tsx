@@ -1,8 +1,9 @@
 "use client";
 
 import React, { useState } from "react";
-import { Calendar, Users, CheckCircle2, MessageCircle, Send } from "lucide-react";
+import { Calendar, Users, CheckCircle2, MessageCircle, Send, Loader2 } from "lucide-react";
 import { GROUP_CONTACT } from "@/data/tentHouseData";
+import { submitEnquiry } from "@/lib/submitEnquiry";
 
 const EVENT_TYPES = [
   "Wedding & Reception",
@@ -28,19 +29,50 @@ export default function TentBookingPage() {
   const [guestCount, setGuestCount] = useState(GUEST_COUNTS[1]);
   const [venue, setVenue] = useState("");
   const [notes, setNotes] = useState("");
+  const [honeypot, setHoneypot] = useState("");
   const [error, setError] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (isSubmitting) return;
+
     if (!name.trim() || phone.trim().length < 10 || !eventDate) {
       setError(
         "Please enter your full name, a valid 10-digit phone number, and select an event date."
       );
       return;
     }
+
     setError("");
-    setSubmitted(true);
+    setIsSubmitting(true);
+
+    try {
+      await submitEnquiry({
+        enquiryType: "Tent House Booking Enquiry",
+        name: name.trim(),
+        phone: phone.trim(),
+        serviceOrProduct: eventType,
+        message: notes.trim() || `Booking enquiry for ${eventType} on ${eventDate}`,
+        website: honeypot,
+        additionalFields: {
+          "Event Date": eventDate,
+          "Event Type": eventType,
+          "Guest Count": guestCount,
+          "Event Venue / Location": venue.trim() || "Not provided",
+        },
+      });
+      setSubmitted(true);
+    } catch (err) {
+      setError(
+        err instanceof Error
+          ? err.message
+          : "Unable to send your booking enquiry right now. Please try again or use WhatsApp Direct."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const whatsappText = encodeURIComponent(
@@ -91,6 +123,16 @@ export default function TentBookingPage() {
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="mt-7 space-y-4">
+              <input
+                type="text"
+                name="website"
+                value={honeypot}
+                onChange={(e) => setHoneypot(e.target.value)}
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                className="hidden"
+              />
               {error && (
                 <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-700">
                   {error}
@@ -201,10 +243,20 @@ export default function TentBookingPage() {
               <div className="flex flex-wrap gap-3 pt-2">
                 <button
                   type="submit"
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#7f1d1d] px-6 py-3 text-sm font-bold text-amber-100 hover:bg-[#5f1313]"
+                  disabled={isSubmitting}
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#7f1d1d] px-6 py-3 text-sm font-bold text-amber-100 hover:bg-[#5f1313] disabled:cursor-not-allowed disabled:opacity-60"
                 >
-                  <Send className="h-4 w-4" />
-                  Submit Booking Enquiry
+                  {isSubmitting ? (
+                    <>
+                      <Loader2 className="h-4 w-4 animate-spin" />
+                      Sending Booking Enquiry...
+                    </>
+                  ) : (
+                    <>
+                      <Send className="h-4 w-4" />
+                      Submit Booking Enquiry
+                    </>
+                  )}
                 </button>
                 <a
                   href={`https://wa.me/${GROUP_CONTACT.tentHouse.whatsappNumber}?text=${whatsappText}`}
