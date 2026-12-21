@@ -23,7 +23,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body
         suppressHydrationWarning
-        className="min-h-screen bg-white font-sans text-slate-900 antialiased"
+        className="min-h-screen overflow-x-hidden bg-white font-sans text-slate-900 antialiased"
       >
         <StoreProvider>
           <div className="flex min-h-screen flex-col">

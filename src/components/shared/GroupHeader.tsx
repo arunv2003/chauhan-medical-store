@@ -82,7 +82,7 @@ export default function GroupHeader() {
             <img
               src="/images/chauhan-navbar-footer-logo.jpg"
               alt="Chauhan Business Group - Pharma & Tent House"
-              className="h-12 w-auto rounded-2xl object-contain"
+              className="h-10 w-auto rounded-xl object-contain sm:h-12 sm:rounded-2xl"
             />
           </Link>
 
@@ -204,9 +204,9 @@ export default function GroupHeader() {
               href={`https://wa.me/${GROUP_CONTACT.whatsappNumber}?text=Hello%20Chauhan%20Business%20Group%2C%20I%20would%20like%20to%20enquire.`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-4 py-2 text-xs font-semibold text-white transition hover:bg-emerald-700"
+              className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg bg-emerald-600 px-3 py-2 text-xs font-semibold text-white transition hover:bg-emerald-700 sm:px-4"
             >
-              <MessageCircle className="h-4 w-4" />
+              <MessageCircle className="h-4 w-4 shrink-0" />
               WhatsApp Us
             </a>
 
@@ -228,8 +228,8 @@ export default function GroupHeader() {
           aria-label="Chauhan Pharma"
           className="border-b border-sky-200 bg-sky-800 text-white"
         >
-          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-2 sm:px-6 lg:px-8">
-            <div className="flex items-center gap-4 overflow-x-auto text-xs font-bold">
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2.5 px-4 py-2 sm:px-6 lg:px-8">
+            <div className="flex w-full min-w-0 items-center gap-4 overflow-x-auto pb-0.5 text-xs font-bold lg:w-auto lg:flex-1">
               <span className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-white/15 px-2.5 py-1">
                 <Pill className="h-3.5 w-3.5" /> CHAUHAN PHARMA
               </span>
@@ -289,8 +289,8 @@ export default function GroupHeader() {
           aria-label="Chauhan Tent House"
           className="border-b border-amber-300/30 bg-[#5c1414] text-amber-50"
         >
-          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-2 sm:px-6 lg:px-8">
-            <div className="flex items-center gap-4 overflow-x-auto text-xs font-bold">
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2.5 px-4 py-2 sm:px-6 lg:px-8">
+            <div className="flex w-full min-w-0 items-center gap-4 overflow-x-auto pb-0.5 text-xs font-bold lg:w-auto lg:flex-1">
               <span className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-amber-500/20 px-2.5 py-1 text-amber-300">
                 <Tent className="h-3.5 w-3.5" /> CHAUHAN TENT HOUSE
               </span>

@@ -220,7 +220,7 @@ export default function ProductsClient() {
           </aside>
 
           {/* Product Grid */}
-          <div className="lg:col-span-9">
+          <div className="min-w-0 lg:col-span-9">
             {paginated.length === 0 ? (
               <div className="rounded-3xl border border-dashed border-slate-300 bg-white p-12 text-center">
                 <PackageX className="mx-auto h-12 w-12 text-slate-400" />
@@ -248,7 +248,7 @@ export default function ProductsClient() {
 
                 {/* Pagination */}
                 {totalPages > 1 && (
-                  <div className="mt-10 flex items-center justify-center gap-2">
+                  <div className="mt-10 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
                     <button
                       type="button"
                       disabled={page === 1}
