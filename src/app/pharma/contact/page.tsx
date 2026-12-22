@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { MapPin, Phone, Mail, Clock, MessageCircle } from "lucide-react";
 import { GROUP_CONTACT } from "@/data/tentHouseData";
-import { buildMetadata } from "@/lib/seo";
+import JsonLd from "@/components/shared/JsonLd";
+import { buildMetadata, canonicalUrl } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
   title: "Contact Chauhan Pharma",
@@ -14,6 +15,26 @@ export const metadata: Metadata = buildMetadata({
 export default function PharmaContactPage() {
   return (
     <div className="bg-slate-50 py-8 sm:py-10">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Pharmacy",
+          name: "Chauhan Pharma",
+          url: canonicalUrl("/pharma/contact"),
+          telephone: GROUP_CONTACT.pharma.phone,
+          email: GROUP_CONTACT.pharma.email,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Paremnagar, Kasia",
+            addressLocality: "Kushinagar",
+            addressRegion: "Uttar Pradesh",
+            postalCode: "274402",
+            addressCountry: "IN",
+          },
+          areaServed: ["Kasia", "Paremnagar", "Sapaha", "Kushinagar"],
+          openingHours: "Mo-Su 08:00-22:00",
+        }}
+      />
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="rounded-xl border border-sky-200 bg-white p-6 shadow-sm sm:p-8">
           <h1 className="text-2xl font-bold text-slate-900 sm:text-3xl">

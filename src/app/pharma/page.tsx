@@ -1,13 +1,23 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { buildMetadata } from "@/lib/seo";
+import JsonLd from "@/components/shared/JsonLd";
+import { GROUP_CONTACT } from "@/data/tentHouseData";
+import { SITE_URL, buildMetadata, canonicalUrl } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Chauhan Pharma - Medical Store & Pharmacy in Paremnagar, Kasia",
+  title: "Chauhan Pharma Kasia | Pharmacy & Medical Store in Kushinagar",
   description:
-    "Explore genuine prescription medicines, OTC remedies, vitamins, Ayurvedic products, baby care, and health devices at Chauhan Pharma in Paremnagar, Kasia, Kushinagar.",
+    "Chauhan Pharma is a trusted pharmacy and medical store in Paremnagar, Kasia, Kushinagar near Sapaha. Genuine prescription medicines, OTC remedies, vitamins, Ayurvedic products, baby care, and diagnostic devices.",
   path: "/pharma",
   image: "/images/hero-banner.webp",
+  keywords: [
+    "Chauhan Pharma Kasia",
+    "Pharmacy in Kasia Kushinagar",
+    "Medical Store in Kasia",
+    "Medical Store near Sapaha",
+    "Pharmacy in Kushinagar",
+    "Chauhan Medical Store",
+  ],
 });
 import {
   ArrowRight,
@@ -61,6 +71,55 @@ function PharmaShelf({
 export default function PharmaHomePage() {
   return (
     <main>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Pharmacy",
+          name: "Chauhan Pharma",
+          alternateName: "Chauhan Medical Store",
+          description:
+            "Retail pharmacy and medical store in Paremnagar, Kasia, Kushinagar offering prescription medicines, OTC healthcare, vitamins, Ayurvedic products, baby care, and diagnostic devices.",
+          url: canonicalUrl("/pharma"),
+          image: `${SITE_URL}/images/hero-banner.webp`,
+          telephone: GROUP_CONTACT.pharma.phone,
+          email: GROUP_CONTACT.pharma.email,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Paremnagar, Kasia",
+            addressLocality: "Kushinagar",
+            addressRegion: "Uttar Pradesh",
+            postalCode: "274402",
+            addressCountry: "IN",
+          },
+          geo: {
+            "@type": "GeoCoordinates",
+            latitude: 26.7515435,
+            longitude: 83.9268235,
+          },
+          areaServed: ["Kasia", "Paremnagar", "Sapaha", "Kushinagar"],
+          openingHours: "Mo-Su 08:00-22:00",
+        }}
+      />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Home",
+              item: canonicalUrl("/"),
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: "Chauhan Pharma",
+              item: canonicalUrl("/pharma"),
+            },
+          ],
+        }}
+      />
       {/* Pharmacy Hero Banner & Medicine Search UI */}
       <section className="border-b border-slate-200 bg-sky-50/40 py-8 sm:py-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -187,6 +246,35 @@ export default function PharmaHomePage() {
                 <p className="text-[11px] text-emerald-700">{rev.location}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Local Pharmacy Service Area & Factual Summary */}
+      <section className="border-t border-slate-200 bg-slate-50 py-8 sm:py-10">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
+              Trusted Pharmacy in Kasia, Kushinagar &amp; Near Sapaha
+            </h2>
+            <p className="mt-2 text-sm leading-relaxed text-slate-600">
+              Located in Paremnagar, Kasia, District Kushinagar (274402),{" "}
+              <strong>Chauhan Pharma</strong> serves families across Kasia,
+              Sapaha, and surrounding Kushinagar areas daily from{" "}
+              <strong>{GROUP_CONTACT.pharma.hours}</strong>. We dispense
+              genuine prescription medicines, OTC essentials, vitamins,
+              Ayurvedic formulations, baby care, and home diagnostic devices.
+            </p>
+            <div className="mt-4 flex flex-wrap gap-4 text-xs font-semibold text-slate-700">
+              <span>Address: {GROUP_CONTACT.address}</span>
+              <span>Phone: {GROUP_CONTACT.pharma.phone}</span>
+              <Link href="/pharma/contact" className="text-sky-700 hover:underline">
+                Store Contact &amp; Hours →
+              </Link>
+              <Link href="/pharma/faq" className="text-sky-700 hover:underline">
+                Pharmacy FAQs →
+              </Link>
+            </div>
           </div>
         </div>
       </section>

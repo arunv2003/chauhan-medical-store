@@ -1,19 +1,60 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { buildMetadata } from "@/lib/seo";
+import JsonLd from "@/components/shared/JsonLd";
+import { GROUP_CONTACT } from "@/data/tentHouseData";
+import { SITE_URL, buildMetadata, canonicalUrl } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "About Chauhan Tent House",
+  title: "About Chauhan Tent House | Tent House in Kasia & Sapaha, Kushinagar",
   description:
-    "Learn about Chauhan Tent House in Paremnagar, Kasia, Kushinagar — supplying wedding tents, German hangers, mandap decor, catering setups, and generator backup.",
+    "Learn about Chauhan Tent House in Paremnagar, Kasia, Kushinagar near Sapaha — supplying wedding tents, German hangers, mandap decor, catering setups, and generator backup.",
   path: "/tent-house/about",
   image: "/images/tent-hero-banner.webp",
+  keywords: [
+    "Chauhan Tent House",
+    "Chauhan Tent House Kasia",
+    "Chauhan Tent House Sapaha",
+    "Tent House in Kushinagar",
+    "Tent House near Sapaha",
+  ],
 });
 
 export default function TentAboutPage() {
   return (
     <div className="bg-[#fdfbf7] py-8 text-[#451a03] sm:py-10">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          name: "Chauhan Tent House",
+          url: canonicalUrl("/tent-house/about"),
+          image: `${SITE_URL}/images/tent-hero-banner.webp`,
+          telephone: GROUP_CONTACT.tentHouse.phone,
+          email: GROUP_CONTACT.tentHouse.email,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Paremnagar, Kasia",
+            addressLocality: "Kushinagar",
+            addressRegion: "Uttar Pradesh",
+            postalCode: "274402",
+            addressCountry: "IN",
+          },
+          areaServed: ["Kasia", "Sapaha", "Paremnagar", "Kushinagar"],
+          openingHours: "Mo-Su 09:00-21:00",
+        }}
+      />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: canonicalUrl("/") },
+            { "@type": "ListItem", position: 2, name: "Chauhan Tent House", item: canonicalUrl("/tent-house") },
+            { "@type": "ListItem", position: 3, name: "About", item: canonicalUrl("/tent-house/about") },
+          ],
+        }}
+      />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-6 rounded-xl border border-amber-200 bg-white p-6 shadow-sm sm:p-8 lg:grid-cols-12">
           <div className="lg:col-span-6">
@@ -43,7 +84,10 @@ export default function TentAboutPage() {
           </div>
           <img
             src="/images/tent-hero-banner.webp"
-            alt="Chauhan Tent House event setup"
+            alt="Chauhan Tent House wedding and event setup in Kasia, Kushinagar"
+            width={800}
+            height={500}
+            decoding="async"
             className="aspect-[16/10] w-full rounded-xl object-cover shadow-sm lg:col-span-6"
           />
         </div>

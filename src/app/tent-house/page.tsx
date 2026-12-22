@@ -1,13 +1,23 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { buildMetadata } from "@/lib/seo";
+import JsonLd from "@/components/shared/JsonLd";
+import { SITE_URL, buildMetadata, canonicalUrl } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Chauhan Tent House - Wedding Tents, Mandap Decor & Events in Kushinagar",
+  title: "Chauhan Tent House | Tent House in Kasia, Sapaha & Kushinagar",
   description:
-    "Book waterproof German hanger tents, wedding stage & mandap decoration, catering counters, DJ sound, LED walls, and silent generators with Chauhan Tent House in Paremnagar, Kasia, Kushinagar.",
+    "Chauhan Tent House in Paremnagar, Kasia, Kushinagar near Sapaha offers wedding tent setup, German hangers, royal stage & mandap decoration, event lighting, buffet catering, DJ sound, and generator backup.",
   path: "/tent-house",
   image: "/images/tent-hero-banner.webp",
+  keywords: [
+    "Chauhan Tent House",
+    "Tent House in Kasia",
+    "Tent House near Sapaha",
+    "Tent House in Kushinagar",
+    "Wedding Tent House Kasia",
+    "Marriage Decoration Kushinagar",
+    "Event Decoration near Kasia",
+  ],
 });
 import {
   ArrowRight,
@@ -39,11 +49,73 @@ export default function TentHouseHomePage() {
 
   return (
     <main className="bg-[#fffbeb] text-[#451a03]">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          name: "Chauhan Tent House",
+          description:
+            "Wedding tent setup, German hanger waterproof tents, stage and mandap decoration, lighting, DJ sound, and catering arrangements in Paremnagar, Kasia, and Sapaha, Kushinagar.",
+          url: canonicalUrl("/tent-house"),
+          image: `${SITE_URL}/images/tent-hero-banner.webp`,
+          telephone: GROUP_CONTACT.tentHouse.phone,
+          email: GROUP_CONTACT.tentHouse.email,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Paremnagar, Kasia",
+            addressLocality: "Kushinagar",
+            addressRegion: "Uttar Pradesh",
+            postalCode: "274402",
+            addressCountry: "IN",
+          },
+          geo: {
+            "@type": "GeoCoordinates",
+            latitude: 26.7515435,
+            longitude: 83.9268235,
+          },
+          areaServed: ["Kasia", "Sapaha", "Paremnagar", "Kushinagar"],
+          openingHours: "Mo-Su 09:00-21:00",
+          hasOfferCatalog: {
+            "@type": "OfferCatalog",
+            name: "Tent House & Event Decoration Services",
+            itemListElement: TENT_SERVICES.map((service) => ({
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: service.name,
+                url: canonicalUrl(`/tent-house/services/${service.slug}`),
+              },
+            })),
+          },
+        }}
+      />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Home",
+              item: canonicalUrl("/"),
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: "Chauhan Tent House",
+              item: canonicalUrl("/tent-house"),
+            },
+          ],
+        }}
+      />
       {/* Full-Width Wedding / Event Hero Banner */}
       <section className="relative overflow-hidden bg-[#451a03] text-amber-50">
         <img
           src="/images/tent-hero-banner.webp"
           alt="Chauhan Tent House Royal Wedding Setup"
+          fetchPriority="high"
+          decoding="sync"
           className="absolute inset-0 h-full w-full object-cover opacity-40"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#451a03]/95 via-[#7f1d1d]/80 to-[#451a03]/70" />
@@ -319,6 +391,34 @@ export default function TentHouseHomePage() {
                 </p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Local Service Area Summary */}
+      <section className="border-t border-amber-200/80 bg-[#fdfbf7] py-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="rounded-xl border border-amber-200 bg-white p-6 shadow-sm">
+            <h2 className="text-xl font-bold text-[#451a03] sm:text-2xl">
+              Tent House &amp; Marriage Decoration Across Kasia, Sapaha &amp; Kushinagar
+            </h2>
+            <p className="mt-2 text-sm leading-relaxed text-slate-700">
+              <strong>Chauhan Tent House</strong> provides complete wedding tent
+              setup, waterproof German hangers, floral mandap and stage
+              decoration, decorative lighting, DJ sound, and buffet dining
+              arrangements across Paremnagar, Kasia, Sapaha, and nearby areas of
+              District Kushinagar, Uttar Pradesh.
+            </p>
+            <div className="mt-4 flex flex-wrap gap-4 text-xs font-semibold text-[#7f1d1d]">
+              <span>Office: {GROUP_CONTACT.address}</span>
+              <span>Booking Hours: {GROUP_CONTACT.tentHouse.hours}</span>
+              <Link href="/tent-house/wedding-decoration" className="hover:underline">
+                Wedding &amp; Stage Decor →
+              </Link>
+              <Link href="/tent-house/tents-equipment" className="hover:underline">
+                Tents &amp; Equipment →
+              </Link>
+            </div>
           </div>
         </div>
       </section>

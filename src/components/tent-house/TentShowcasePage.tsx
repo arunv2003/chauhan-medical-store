@@ -4,6 +4,8 @@ import {
   TENT_SUB_SERVICES,
   GROUP_CONTACT,
 } from "@/data/tentHouseData";
+import JsonLd from "@/components/shared/JsonLd";
+import { SITE_URL, canonicalUrl } from "@/lib/seo";
 import type { TentServiceCategory } from "@/types";
 
 export default function TentShowcasePage({
@@ -12,17 +14,61 @@ export default function TentShowcasePage({
   description,
   image,
   category,
+  path,
 }: {
   title: string;
   subtitle: string;
   description: string;
   image: string;
   category: TentServiceCategory;
+  path: string;
 }) {
   const items = TENT_SUB_SERVICES[category];
 
   return (
     <div className="bg-[#fffbeb] py-6 text-[#451a03] sm:py-8">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: title,
+          description,
+          serviceType: category,
+          image: `${SITE_URL}${image}`,
+          provider: {
+            "@type": "LocalBusiness",
+            name: "Chauhan Tent House",
+            telephone: GROUP_CONTACT.tentHouse.phone,
+            areaServed: ["Kasia", "Sapaha", "Paremnagar", "Kushinagar"],
+          },
+        }}
+      />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Home",
+              item: canonicalUrl("/"),
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: "Chauhan Tent House",
+              item: canonicalUrl("/tent-house"),
+            },
+            {
+              "@type": "ListItem",
+              position: 3,
+              name: title,
+              item: canonicalUrl(path),
+            },
+          ],
+        }}
+      />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Link
           href="/tent-house"

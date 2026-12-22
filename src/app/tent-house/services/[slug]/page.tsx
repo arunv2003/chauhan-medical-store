@@ -73,7 +73,7 @@ export default async function TentServiceDetailPage({
             "@type": "LocalBusiness",
             name: "Chauhan Tent House",
             telephone: GROUP_CONTACT.tentHouse.phone,
-            areaServed: "Kushinagar, Uttar Pradesh",
+            areaServed: ["Kasia", "Sapaha", "Paremnagar", "Kushinagar"],
           },
         }}
       />
@@ -131,7 +131,10 @@ export default async function TentServiceDetailPage({
           <div className="lg:col-span-6">
             <img
               src={service.image}
-              alt={service.name}
+              alt={`${service.name} by Chauhan Tent House in Kasia, Kushinagar`}
+              width={800}
+              height={550}
+              decoding="async"
               className="aspect-[16/11] w-full rounded-lg object-cover"
             />
           </div>

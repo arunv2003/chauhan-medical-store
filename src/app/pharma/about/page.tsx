@@ -1,19 +1,61 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ShieldCheck, ArrowRight, HeartPulse, Award } from "lucide-react";
-import { buildMetadata } from "@/lib/seo";
+import JsonLd from "@/components/shared/JsonLd";
+import { GROUP_CONTACT } from "@/data/tentHouseData";
+import { SITE_URL, buildMetadata, canonicalUrl } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "About Chauhan Pharma",
+  title: "About Chauhan Pharma | Medical Store in Kasia, Kushinagar",
   description:
-    "Learn about Chauhan Pharma in Paremnagar, Kasia, Kushinagar — verified batch medicines, cold-chain storage, and transparent counter billing.",
+    "Learn about Chauhan Pharma (Chauhan Medical Store) in Paremnagar, Kasia, Kushinagar near Sapaha — verified batch medicines, cold-chain storage, and transparent counter billing.",
   path: "/pharma/about",
   image: "/images/hero-banner.webp",
+  keywords: [
+    "About Chauhan Pharma",
+    "Chauhan Medical Store",
+    "Pharmacy in Kasia",
+    "Medical Store in Kasia Kushinagar",
+    "Medical Store near Sapaha",
+  ],
 });
 
 export default function PharmaAboutPage() {
   return (
     <div className="bg-white py-8 sm:py-10">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Pharmacy",
+          name: "Chauhan Pharma",
+          alternateName: "Chauhan Medical Store",
+          url: canonicalUrl("/pharma/about"),
+          image: `${SITE_URL}/images/hero-banner.webp`,
+          telephone: GROUP_CONTACT.pharma.phone,
+          email: GROUP_CONTACT.pharma.email,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Paremnagar, Kasia",
+            addressLocality: "Kushinagar",
+            addressRegion: "Uttar Pradesh",
+            postalCode: "274402",
+            addressCountry: "IN",
+          },
+          areaServed: ["Kasia", "Paremnagar", "Sapaha", "Kushinagar"],
+          openingHours: "Mo-Su 08:00-22:00",
+        }}
+      />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: canonicalUrl("/") },
+            { "@type": "ListItem", position: 2, name: "Chauhan Pharma", item: canonicalUrl("/pharma") },
+            { "@type": "ListItem", position: 3, name: "About", item: canonicalUrl("/pharma/about") },
+          ],
+        }}
+      />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-6 lg:grid-cols-12">
           <div className="lg:col-span-6">
@@ -43,7 +85,10 @@ export default function PharmaAboutPage() {
           </div>
           <img
             src="/images/hero-banner.webp"
-            alt="Chauhan Pharma store counter"
+            alt="Chauhan Pharma medical store counter in Paremnagar, Kasia"
+            width={800}
+            height={500}
+            decoding="async"
             className="aspect-[16/10] w-full rounded-xl border border-slate-200 object-cover shadow-sm lg:col-span-6"
           />
         </div>
