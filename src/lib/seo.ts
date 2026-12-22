@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://chauhan-medical-store.vercel.app"
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.chauhanpharma.shop"
 ).replace(/\/+$/, "");
 
 export function canonicalUrl(path = "/"): string {
