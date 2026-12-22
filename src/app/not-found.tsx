@@ -14,6 +14,8 @@ export default function NotFound() {
         The medicine or page you are looking for may have moved. Browse our
         catalog or return to the Chauhan Medical Store homepage.
       </p>
+
+      
       <div className="mt-6 flex flex-wrap justify-center gap-3">
         <Link
           href="/"
