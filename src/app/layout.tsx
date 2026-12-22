@@ -32,6 +32,9 @@ export const metadata: Metadata = {
     icon: "/images/chauhan-group-logo.webp",
     apple: "/images/chauhan-group-logo.webp",
   },
+  verification: {
+    google: "ufzf_1FGhddaYF4Rvs7itpdJaFq18ppB2gyMrEb1W3Y",
+  },
 };
 
 export default function RootLayout({
