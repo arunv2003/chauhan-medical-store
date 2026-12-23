@@ -45,10 +45,10 @@ export default function GroupFooter() {
                 <Facebook className="h-4 w-4" />
               </a>
               <a
-                href="https://instagram.com"
+                href={GROUP_CONTACT.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Instagram"
+                aria-label="Instagram - Dipendra Chauhan"
                 className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 text-slate-300 transition hover:bg-rose-600 hover:text-white"
               >
                 <Instagram className="h-4 w-4" />

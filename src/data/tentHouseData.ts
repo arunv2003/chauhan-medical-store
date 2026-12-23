@@ -9,6 +9,8 @@ import type {
 export const GROUP_CONTACT = {
   groupName: "Chauhan Business Group",
   owner: "Dipendra Chauhan",
+  ownerImage: "/images/owner-dipendra-chauhan.webp",
+  instagramUrl: "https://www.instagram.com/thakur_dipendra_singh_chauhan/",
   tagline: "Better Health... Bigger Celebrations...",
   address:
     "Sapaha–Kasia Road, Prem Nagar (Narkatia Buzurg), Kasia Bazaar area, Kushinagar district, Uttar Pradesh 274402, India",
@@ -620,5 +622,47 @@ export const UNIFIED_GALLERY: GalleryPhoto[] = [
     division: "Chauhan Tent House",
     category: "Pandal Setup",
     image: "/images/tent-floral-dome-seating.webp",
+  },
+  {
+    id: "g-42",
+    title: "Chauhan Tent House Wedding & Event Setup in Kasia",
+    division: "Chauhan Tent House",
+    category: "Event Setup",
+    image: "/images/tent-event-reel-1.webp",
+  },
+  {
+    id: "g-43",
+    title: "Chauhan Tent House Pandal & Lighting Showcase, Kushinagar",
+    division: "Chauhan Tent House",
+    category: "Lighting & Decor",
+    image: "/images/tent-event-reel-2.webp",
+  },
+  {
+    id: "g-44",
+    title: "Marriage Tent & Stage Decoration near Sapaha, Kasia",
+    division: "Chauhan Tent House",
+    category: "Wedding Stage",
+    image: "/images/tent-event-reel-3.webp",
+  },
+  {
+    id: "g-45",
+    title: "Wedding Entry & Shamiana Arrangement by Chauhan Tent House",
+    division: "Chauhan Tent House",
+    category: "Shamiana",
+    image: "/images/tent-event-reel-4.webp",
+  },
+  {
+    id: "g-46",
+    title: "Chauhan Tent House Event Decoration & Seating, Kasia",
+    division: "Chauhan Tent House",
+    category: "Event Decor",
+    image: "/images/tent-event-photo-5.webp",
+  },
+  {
+    id: "g-47",
+    title: "Grand Marriage Pandal & Lighting Setup, Kushinagar",
+    division: "Chauhan Tent House",
+    category: "Pandal Setup",
+    image: "/images/tent-event-photo-6.webp",
   },
 ];

@@ -40,6 +40,32 @@ export default function AboutGroupPage() {
               medicines at our pharmacy counter and setting up weddings and
               family events on schedule.
             </p>
+            <div className="mt-5 flex items-center gap-3.5 rounded-xl border border-slate-200 bg-slate-50 p-3.5">
+              <img
+                src={GROUP_CONTACT.ownerImage}
+                alt="Dipendra Chauhan - Founder of Chauhan Pharma & Chauhan Tent House, Kasia, Kushinagar"
+                width={64}
+                height={64}
+                decoding="async"
+                className="h-14 w-14 rounded-full border border-slate-200 object-cover"
+              />
+              <div>
+                <p className="text-sm font-bold text-slate-900">
+                  {GROUP_CONTACT.owner} (Dipendar Chauhan)
+                </p>
+                <p className="text-xs text-slate-600">
+                  Founder — Chauhan Pharma &amp; Chauhan Tent House
+                </p>
+                <a
+                  href={GROUP_CONTACT.instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs font-semibold text-sky-700 hover:underline"
+                >
+                  Instagram: @thakur_dipendra_singh_chauhan
+                </a>
+              </div>
+            </div>
           </div>
           <div className="lg:col-span-6">
             <img

@@ -1,7 +1,11 @@
 import type { MetadataRoute } from "next";
 import { PRODUCTS } from "@/data";
-import { TENT_SERVICES } from "@/data/tentHouseData";
-import { canonicalUrl } from "@/lib/seo";
+import {
+  TENT_SERVICES,
+  UNIFIED_GALLERY,
+  GROUP_CONTACT,
+} from "@/data/tentHouseData";
+import { SITE_URL, canonicalUrl } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -58,11 +62,43 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/disclaimer", changeFrequency: "yearly", priority: 0.3 },
   ];
 
+  const toImageUrl = (path: string) =>
+    path.startsWith("http") ? path : `${SITE_URL}${path}`;
+
+  const allGalleryImages = UNIFIED_GALLERY.map((g) => toImageUrl(g.image));
+  const tentGalleryImages = UNIFIED_GALLERY.filter(
+    (g) => g.division === "Chauhan Tent House"
+  ).map((g) => toImageUrl(g.image));
+
+  const routeImages: Record<string, string[]> = {
+    "/": [
+      toImageUrl("/images/chauhan-group-main-banner.webp"),
+      toImageUrl("/images/chauhan-group-mobile-banner.webp"),
+      toImageUrl(GROUP_CONTACT.ownerImage),
+    ],
+    "/about": [
+      toImageUrl("/images/group-hero-banner.webp"),
+      toImageUrl(GROUP_CONTACT.ownerImage),
+    ],
+    "/gallery": allGalleryImages,
+    "/pharma": [
+      toImageUrl("/images/hero-banner.webp"),
+      toImageUrl("/images/pharma-hero-split.webp"),
+    ],
+    "/tent-house": [
+      toImageUrl("/images/tent-hero-banner.webp"),
+      toImageUrl("/images/tent-german-hanger.webp"),
+      toImageUrl("/images/tent-stage-mandap.webp"),
+    ],
+    "/tent-house/gallery": tentGalleryImages,
+  };
+
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: canonicalUrl(route.path),
     lastModified: now,
     changeFrequency: route.changeFrequency,
     priority: route.priority,
+    ...(routeImages[route.path] ? { images: routeImages[route.path] } : {}),
   }));
 
   const productEntries: MetadataRoute.Sitemap = PRODUCTS.map((product) => ({
@@ -70,6 +106,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: now,
     changeFrequency: "weekly",
     priority: 0.8,
+    images: product.images.map(toImageUrl),
   }));
 
   const tentServiceEntries: MetadataRoute.Sitemap = TENT_SERVICES.map(
@@ -78,6 +115,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "monthly",
       priority: 0.8,
+      images: [toImageUrl(service.image)],
     })
   );
 

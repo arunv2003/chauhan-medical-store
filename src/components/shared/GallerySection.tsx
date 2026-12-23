@@ -76,7 +76,7 @@ export default function GallerySection({
               <div className="relative aspect-[4/3] overflow-hidden">
                 <ImageWithSkeleton
                   src={photo.image}
-                  alt={photo.title}
+                  alt={`${photo.title} - ${photo.division}, Kasia, Kushinagar`}
                   width={400}
                   height={300}
                   loading="lazy"

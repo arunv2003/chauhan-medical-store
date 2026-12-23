@@ -74,7 +74,10 @@ export default function RootLayout({
                 "@type": "Person",
                 name: GROUP_CONTACT.owner,
                 alternateName: "Dipendar Chauhan",
+                image: `${SITE_URL}${GROUP_CONTACT.ownerImage}`,
+                sameAs: [GROUP_CONTACT.instagramUrl],
               },
+              sameAs: [GROUP_CONTACT.instagramUrl],
               email: GROUP_CONTACT.email,
               telephone: GROUP_CONTACT.phone,
               contactPoint: {

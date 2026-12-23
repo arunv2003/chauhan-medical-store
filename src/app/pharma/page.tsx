@@ -99,7 +99,10 @@ export default function PharmaHomePage() {
             "@type": "Person",
             name: GROUP_CONTACT.owner,
             alternateName: "Dipendar Chauhan",
+            image: `${SITE_URL}${GROUP_CONTACT.ownerImage}`,
+            sameAs: [GROUP_CONTACT.instagramUrl],
           },
+          sameAs: [GROUP_CONTACT.instagramUrl],
           description:
             "Retail pharmacy and medical store in Paremnagar, Kasia, Kushinagar offering prescription medicines, OTC healthcare, vitamins, Ayurvedic products, baby care, and diagnostic devices.",
           url: canonicalUrl("/pharma"),
