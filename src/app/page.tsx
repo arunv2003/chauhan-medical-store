@@ -40,7 +40,9 @@ export default function ChauhanBusinessGroupHomePage() {
         data={{
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
+          "@id": `${SITE_URL}/#localbusiness`,
           name: "Chauhan Business Group",
+          hasMap: "https://www.google.com/maps/search/?api=1&query=Paremnagar+Kasia+Kushinagar+Uttar+Pradesh",
           description:
             "Chauhan Pharma (medical store & pharmacy) and Chauhan Tent House (wedding tents, mandap decoration & catering) led by Dipendra Chauhan in Paremnagar, Kasia, near Sapaha, Kushinagar.",
           founder: {
@@ -55,8 +57,8 @@ export default function ChauhanBusinessGroupHomePage() {
           email: GROUP_CONTACT.email,
           address: {
             "@type": "PostalAddress",
-            streetAddress: "Paremnagar, Kasia",
-            addressLocality: "Kushinagar",
+            streetAddress: "Sapaha–Kasia Road, Prem Nagar (Narkatia Buzurg), Kasia Bazaar area",
+            addressLocality: "Kasia, Kushinagar",
             addressRegion: "Uttar Pradesh",
             postalCode: "274402",
             addressCountry: "IN",

@@ -10,7 +10,8 @@ export const GROUP_CONTACT = {
   groupName: "Chauhan Business Group",
   owner: "Dipendra Chauhan",
   tagline: "Better Health... Bigger Celebrations...",
-  address: "Paremnagar, Kasia, District Kushinagar, Uttar Pradesh - 274402",
+  address:
+    "Sapaha–Kasia Road, Prem Nagar (Narkatia Buzurg), Kasia Bazaar area, Kushinagar district, Uttar Pradesh 274402, India",
   phone: "+91 96215 82325",
   whatsappNumber: "919621582325",
   email: "cdipendra319@gmail.com",

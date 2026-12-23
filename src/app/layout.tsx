@@ -66,6 +66,7 @@ export default function RootLayout({
             data={{
               "@context": "https://schema.org",
               "@type": "Organization",
+              "@id": `${SITE_URL}/#organization`,
               name: "Chauhan Business Group",
               url: `${SITE_URL}/`,
               logo: `${SITE_URL}/images/chauhan-navbar-footer-logo.webp`,
@@ -85,8 +86,8 @@ export default function RootLayout({
               },
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "Paremnagar, Kasia",
-                addressLocality: "Kushinagar",
+                streetAddress: "Sapaha–Kasia Road, Prem Nagar (Narkatia Buzurg), Kasia Bazaar area",
+                addressLocality: "Kasia, Kushinagar",
                 addressRegion: "Uttar Pradesh",
                 postalCode: "274402",
                 addressCountry: "IN",

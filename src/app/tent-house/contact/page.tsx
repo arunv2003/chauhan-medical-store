@@ -26,8 +26,8 @@ export default function TentContactPage() {
           email: GROUP_CONTACT.tentHouse.email,
           address: {
             "@type": "PostalAddress",
-            streetAddress: "Paremnagar, Kasia",
-            addressLocality: "Kushinagar",
+            streetAddress: "Sapaha–Kasia Road, Prem Nagar (Narkatia Buzurg), Kasia Bazaar area",
+            addressLocality: "Kasia, Kushinagar",
             addressRegion: "Uttar Pradesh",
             postalCode: "274402",
             addressCountry: "IN",

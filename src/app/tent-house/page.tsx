@@ -59,7 +59,9 @@ export default function TentHouseHomePage() {
         data={{
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
+          "@id": `${SITE_URL}/tent-house/#tenthouse`,
           name: "Chauhan Tent House",
+          hasMap: "https://www.google.com/maps/search/?api=1&query=Paremnagar+Kasia+Kushinagar+Uttar+Pradesh",
           founder: {
             "@type": "Person",
             name: GROUP_CONTACT.owner,
@@ -73,8 +75,8 @@ export default function TentHouseHomePage() {
           email: GROUP_CONTACT.tentHouse.email,
           address: {
             "@type": "PostalAddress",
-            streetAddress: "Paremnagar, Kasia",
-            addressLocality: "Kushinagar",
+            streetAddress: "Sapaha–Kasia Road, Prem Nagar (Narkatia Buzurg), Kasia Bazaar area",
+            addressLocality: "Kasia, Kushinagar",
             addressRegion: "Uttar Pradesh",
             postalCode: "274402",
             addressCountry: "IN",

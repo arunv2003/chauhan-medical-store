@@ -17,8 +17,11 @@ export const metadata: Metadata = buildMetadata({
     "Chauhan Pharma Paremnagar",
     "Chauhan Pharma Paremnagar Sapaha",
     "Pharmacy in Kasia Kushinagar",
-    "Pharmacy in Kasia Bazar",
-    "Medical Store in Kasia",
+    "Pharmacy near Sapaha Kasia Road",
+    "Medicine Shop in Prem Nagar Kushinagar",
+    "Medical Store near Narkatia Buzurg",
+    "Pharmacy in Kasia Bazaar",
+    "Medical Store in Kasia Kushinagar",
     "Medical Store near Sapaha",
     "Pharmacy in Kushinagar",
     "Chemist Shop in Kasia",
@@ -88,7 +91,9 @@ export default function PharmaHomePage() {
         data={{
           "@context": "https://schema.org",
           "@type": "Pharmacy",
+          "@id": `${SITE_URL}/pharma/#pharmacy`,
           name: "Chauhan Pharma",
+          hasMap: "https://www.google.com/maps/search/?api=1&query=Paremnagar+Kasia+Kushinagar+Uttar+Pradesh",
           alternateName: "Chauhan Medical Store",
           founder: {
             "@type": "Person",
@@ -103,8 +108,8 @@ export default function PharmaHomePage() {
           email: GROUP_CONTACT.pharma.email,
           address: {
             "@type": "PostalAddress",
-            streetAddress: "Paremnagar, Kasia",
-            addressLocality: "Kushinagar",
+            streetAddress: "Sapaha–Kasia Road, Prem Nagar (Narkatia Buzurg), Kasia Bazaar area",
+            addressLocality: "Kasia, Kushinagar",
             addressRegion: "Uttar Pradesh",
             postalCode: "274402",
             addressCountry: "IN",
@@ -114,7 +119,7 @@ export default function PharmaHomePage() {
             latitude: 26.7515435,
             longitude: 83.9268235,
           },
-          areaServed: ["Kasia", "Kasia Bazar", "Paremnagar", "Sapaha", "Kushinagar"],
+          areaServed: ["Kasia", "Kasia Bazaar", "Prem Nagar", "Narkatia Buzurg", "Sapaha", "Kushinagar"],
           openingHoursSpecification: {
             "@type": "OpeningHoursSpecification",
             dayOfWeek: [
@@ -296,10 +301,11 @@ export default function PharmaHomePage() {
               Trusted Pharmacy in Kasia, Kushinagar &amp; Near Sapaha
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-slate-600">
-              Located in Paremnagar, Kasia (near Kasia Bazar and Sapaha),
-              District Kushinagar (274402), <strong>Chauhan Pharma</strong>{" "}
-              (managed by <strong>{GROUP_CONTACT.owner}</strong>) serves
-              families across Kasia, Kasia Bazar, Paremnagar, Sapaha, and
+              Located on Sapaha–Kasia Road, Prem Nagar (Narkatia Buzurg), Kasia
+              Bazaar area, Kushinagar district (274402),{" "}
+              <strong>Chauhan Pharma</strong> (managed by{" "}
+              <strong>{GROUP_CONTACT.owner}</strong>) serves families across
+              Kasia, Kasia Bazaar, Prem Nagar, Narkatia Buzurg, Sapaha, and
               surrounding Kushinagar areas daily from{" "}
               <strong>{GROUP_CONTACT.pharma.hours}</strong>. We dispense
               genuine prescription medicines, OTC essentials, vitamins,
