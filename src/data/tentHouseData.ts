@@ -8,6 +8,7 @@ import type {
 
 export const GROUP_CONTACT = {
   groupName: "Chauhan Business Group",
+  owner: "Dipendra Chauhan",
   tagline: "Better Health... Bigger Celebrations...",
   address: "Paremnagar, Kasia, District Kushinagar, Uttar Pradesh - 274402",
   phone: "+91 96215 82325",

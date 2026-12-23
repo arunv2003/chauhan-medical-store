@@ -29,8 +29,9 @@ export default function AboutGroupPage() {
               {GROUP_CONTACT.tagline}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              Based in Paremnagar, Kasia, District Kushinagar, Uttar Pradesh,{" "}
-              <strong>Chauhan Business Group</strong> runs two local
+              Based in Paremnagar, Kasia (near Sapaha), District Kushinagar, Uttar Pradesh,{" "}
+              <strong>Chauhan Business Group</strong> (managed by{" "}
+              <strong>{GROUP_CONTACT.owner}</strong>) runs two local
               divisions: <strong>Chauhan Pharma</strong> and{" "}
               <strong>Chauhan Tent House</strong>.
             </p>

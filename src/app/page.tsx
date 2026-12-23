@@ -24,9 +24,9 @@ import ImageWithSkeleton from "@/components/shared/ImageWithSkeleton";
 import { SITE_URL, buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Chauhan Business Group | Chauhan Pharma & Chauhan Tent House in Kushinagar",
+  title: "Chauhan Pharma & Chauhan Tent House | Paremnagar, Sapaha, Kasia, Kushinagar",
   description:
-    "Visit Chauhan Business Group in Paremnagar, Kasia, Kushinagar for genuine medicines and healthcare essentials at Chauhan Pharma, and German hanger tents, wedding mandap decor, and catering at Chauhan Tent House.",
+    "Chauhan Business Group (Dipendra Chauhan) in Paremnagar, Kasia, near Sapaha, Kushinagar — visit Chauhan Pharma for genuine medicines & healthcare essentials, and Chauhan Tent House for wedding tents, mandap decor & events.",
   path: "/",
   image: "/images/chauhan-group-main-banner.webp",
 });
@@ -42,7 +42,13 @@ export default function ChauhanBusinessGroupHomePage() {
           "@type": "LocalBusiness",
           name: "Chauhan Business Group",
           description:
-            "Chauhan Pharma (medical store & pharmacy) and Chauhan Tent House (wedding tents, mandap decoration & catering) in Paremnagar, Kasia, Kushinagar.",
+            "Chauhan Pharma (medical store & pharmacy) and Chauhan Tent House (wedding tents, mandap decoration & catering) led by Dipendra Chauhan in Paremnagar, Kasia, near Sapaha, Kushinagar.",
+          founder: {
+            "@type": "Person",
+            name: GROUP_CONTACT.owner,
+            alternateName: "Dipendar Chauhan",
+          },
+          areaServed: ["Kasia", "Paremnagar", "Sapaha", "Kushinagar"],
           url: `${SITE_URL}/`,
           image: `${SITE_URL}/images/chauhan-group-main-banner.webp`,
           telephone: GROUP_CONTACT.phone,
@@ -60,7 +66,27 @@ export default function ChauhanBusinessGroupHomePage() {
             latitude: 26.7515435,
             longitude: 83.9268235,
           },
-          openingHours: "Mo-Su 08:00-22:00",
+          openingHoursSpecification: {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday",
+            ],
+            opens: "08:00",
+            closes: "22:00",
+          },
+          contactPoint: {
+            "@type": "ContactPoint",
+            telephone: GROUP_CONTACT.phone,
+            contactType: "customer service",
+            areaServed: "IN",
+            availableLanguage: ["en", "hi"],
+          },
         }}
       />
       {/* 1. Responsive Hero Banner (Single viewport-matched download via <picture>) */}
@@ -435,6 +461,9 @@ export default function ChauhanBusinessGroupHomePage() {
               </p>
 
               <div className="mt-6 space-y-3 text-sm text-slate-200">
+                <p className="text-xs font-semibold uppercase tracking-wider text-amber-300">
+                  Managed by: {GROUP_CONTACT.owner} (Dipendar Chauhan)
+                </p>
                 <p className="flex items-center gap-3">
                   <Phone className="h-4 w-4 text-amber-400" />
                   <span>{GROUP_CONTACT.phone}</span>

@@ -11,12 +11,18 @@ export const metadata: Metadata = buildMetadata({
   image: "/images/tent-hero-banner.webp",
   keywords: [
     "Chauhan Tent House",
+    "Chauhan Tent House Kasia",
+    "Chauhan Tent House Sapaha",
+    "Chauhan Tent House Paremnagar",
+    "Chauhan Tent House Paremnagar Sapaha",
     "Tent House in Kasia",
     "Tent House near Sapaha",
     "Tent House in Kushinagar",
     "Wedding Tent House Kasia",
     "Marriage Decoration Kushinagar",
     "Event Decoration near Kasia",
+    "Dipendra Chauhan",
+    "Dipendar Chauhan",
   ],
 });
 import {
@@ -54,6 +60,11 @@ export default function TentHouseHomePage() {
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
           name: "Chauhan Tent House",
+          founder: {
+            "@type": "Person",
+            name: GROUP_CONTACT.owner,
+            alternateName: "Dipendar Chauhan",
+          },
           description:
             "Wedding tent setup, German hanger waterproof tents, stage and mandap decoration, lighting, DJ sound, and catering arrangements in Paremnagar, Kasia, and Sapaha, Kushinagar.",
           url: canonicalUrl("/tent-house"),
@@ -73,8 +84,28 @@ export default function TentHouseHomePage() {
             latitude: 26.7515435,
             longitude: 83.9268235,
           },
-          areaServed: ["Kasia", "Sapaha", "Paremnagar", "Kushinagar"],
-          openingHours: "Mo-Su 09:00-21:00",
+          areaServed: ["Kasia", "Kasia Bazar", "Sapaha", "Paremnagar", "Kushinagar"],
+          openingHoursSpecification: {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday",
+            ],
+            opens: "09:00",
+            closes: "21:00",
+          },
+          contactPoint: {
+            "@type": "ContactPoint",
+            telephone: GROUP_CONTACT.tentHouse.phone,
+            contactType: "customer service",
+            areaServed: "IN",
+            availableLanguage: ["en", "hi"],
+          },
           hasOfferCatalog: {
             "@type": "OfferCatalog",
             name: "Tent House & Event Decoration Services",
@@ -104,6 +135,11 @@ export default function TentHouseHomePage() {
               "@type": "ListItem",
               position: 2,
               name: "Chauhan Tent House",
+          founder: {
+            "@type": "Person",
+            name: GROUP_CONTACT.owner,
+            alternateName: "Dipendar Chauhan",
+          },
               item: canonicalUrl("/tent-house"),
             },
           ],
@@ -403,8 +439,9 @@ export default function TentHouseHomePage() {
               Tent House &amp; Marriage Decoration Across Kasia, Sapaha &amp; Kushinagar
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-slate-700">
-              <strong>Chauhan Tent House</strong> provides complete wedding tent
-              setup, waterproof German hangers, floral mandap and stage
+              <strong>Chauhan Tent House</strong> (managed by{" "}
+              <strong>{GROUP_CONTACT.owner}</strong>) provides complete wedding
+              tent setup, waterproof German hangers, floral mandap and stage
               decoration, decorative lighting, DJ sound, and buffet dining
               arrangements across Paremnagar, Kasia, Sapaha, and nearby areas of
               District Kushinagar, Uttar Pradesh.
