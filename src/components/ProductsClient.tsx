@@ -6,15 +6,14 @@ import {
   Search,
   SlidersHorizontal,
   RotateCcw,
-  ChevronLeft,
-  ChevronRight,
   PackageX,
+  ArrowDown,
 } from "lucide-react";
 import { CATEGORIES, PRODUCTS } from "@/data";
 import type { ProductTag } from "@/types";
 import ProductCard from "@/components/ProductCard";
 
-const ITEMS_PER_PAGE = 8;
+const DEFAULT_VISIBLE_COUNT = 20;
 
 export default function ProductsClient() {
   const searchParams = useSearchParams();
@@ -28,7 +27,7 @@ export default function ProductsClient() {
   const [searchQuery, setSearchQuery] = useState(initialSearch);
   const [selectedTag, setSelectedTag] = useState<ProductTag | null>(initialTag);
   const [sortBy, setSortBy] = useState<"popularity" | "rating">("popularity");
-  const [page, setPage] = useState(1);
+  const [showAll, setShowAll] = useState(false);
   const [showMobileFilters, setShowMobileFilters] = useState(false);
 
   useEffect(() => {
@@ -36,7 +35,7 @@ export default function ProductsClient() {
     setSelectedBrand(searchParams.get("brand") || "all");
     setSearchQuery(searchParams.get("search") || "");
     setSelectedTag((searchParams.get("tag") as ProductTag | null) || null);
-    setPage(1);
+    setShowAll(false);
   }, [searchParams]);
 
   const allBrands = useMemo(
@@ -66,11 +65,9 @@ export default function ProductsClient() {
     return [...list].sort((a, b) => b.reviewCount - a.reviewCount);
   }, [selectedCategory, selectedBrand, selectedTag, searchQuery, sortBy]);
 
-  const totalPages = Math.max(1, Math.ceil(filteredProducts.length / ITEMS_PER_PAGE));
-  const paginated = filteredProducts.slice(
-    (page - 1) * ITEMS_PER_PAGE,
-    page * ITEMS_PER_PAGE
-  );
+  const displayedProducts = showAll
+    ? filteredProducts
+    : filteredProducts.slice(0, DEFAULT_VISIBLE_COUNT);
 
   const resetFilters = () => {
     setSelectedCategory("all");
@@ -78,12 +75,12 @@ export default function ProductsClient() {
     setSelectedTag(null);
     setSearchQuery("");
     setSortBy("popularity");
-    setPage(1);
+    setShowAll(false);
   };
 
   return (
     <div className="bg-slate-50 py-6 sm:py-8">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         {/* Page Header */}
         <div className="flex flex-col justify-between gap-4 border-b border-slate-200 pb-4 md:flex-row md:items-end">
           <div>
@@ -103,7 +100,7 @@ export default function ProductsClient() {
                 value={searchQuery}
                 onChange={(e) => {
                   setSearchQuery(e.target.value);
-                  setPage(1);
+                  setShowAll(false);
                 }}
                 placeholder="Filter by name, salt, brand..."
                 className="w-full rounded-xl border border-slate-200 bg-white py-2 pl-9 pr-3 text-sm outline-none focus:border-sky-500"
@@ -133,10 +130,10 @@ export default function ProductsClient() {
           </div>
         </div>
 
-        <div className="mt-6 grid gap-6 lg:grid-cols-12">
-          {/* Sidebar Filters */}
+        <div className="mt-6 flex flex-col gap-5 lg:flex-row lg:items-start">
+          {/* Compact Left Sidebar Filters */}
           <aside
-            className={`lg:col-span-3 ${
+            className={`lg:w-52 lg:shrink-0 ${
               showMobileFilters ? "block" : "hidden lg:block"
             }`}
           >
@@ -164,7 +161,7 @@ export default function ProductsClient() {
                   value={selectedBrand}
                   onChange={(e) => {
                     setSelectedBrand(e.target.value);
-                    setPage(1);
+                    setShowAll(false);
                   }}
                   className="mt-2 w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-800 outline-none"
                 >
@@ -187,7 +184,7 @@ export default function ProductsClient() {
                     type="button"
                     onClick={() => {
                       setSelectedCategory("all");
-                      setPage(1);
+                      setShowAll(false);
                     }}
                     className={`block w-full rounded-lg px-2.5 py-1.5 text-left text-xs font-semibold transition ${
                       selectedCategory === "all"
@@ -203,7 +200,7 @@ export default function ProductsClient() {
                       type="button"
                       onClick={() => {
                         setSelectedCategory(cat.id);
-                        setPage(1);
+                        setShowAll(false);
                       }}
                       className={`block w-full rounded-lg px-2.5 py-1.5 text-left text-xs font-semibold transition ${
                         selectedCategory === cat.id
@@ -219,9 +216,9 @@ export default function ProductsClient() {
             </div>
           </aside>
 
-          {/* Product Grid */}
-          <div className="min-w-0 lg:col-span-9">
-            {paginated.length === 0 ? (
+          {/* 5-Column Product Grid */}
+          <div className="min-w-0 flex-1">
+            {displayedProducts.length === 0 ? (
               <div className="rounded-lg border border-dashed border-slate-300 bg-white p-10 text-center">
                 <PackageX className="mx-auto h-12 w-12 text-slate-400" />
                 <h3 className="mt-3 text-lg font-bold text-slate-900">
@@ -240,44 +237,22 @@ export default function ProductsClient() {
               </div>
             ) : (
               <>
-                <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-                  {paginated.map((product) => (
+                <div className="grid gap-3.5 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+                  {displayedProducts.map((product) => (
                     <ProductCard key={product.id} product={product} />
                   ))}
                 </div>
 
-                {/* Pagination */}
-                {totalPages > 1 && (
-                  <div className="mt-10 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
+                {/* View All Products Button */}
+                {!showAll && filteredProducts.length > DEFAULT_VISIBLE_COUNT && (
+                  <div className="mt-8 flex justify-center">
                     <button
                       type="button"
-                      disabled={page === 1}
-                      onClick={() => setPage((p) => Math.max(1, p - 1))}
-                      className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-bold text-slate-700 disabled:opacity-40"
+                      onClick={() => setShowAll(true)}
+                      className="inline-flex items-center gap-2 rounded-xl bg-sky-700 px-7 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-sky-800"
                     >
-                      <ChevronLeft className="h-4 w-4" /> Prev
-                    </button>
-                    {Array.from({ length: totalPages }).map((_, i) => (
-                      <button
-                        key={i}
-                        type="button"
-                        onClick={() => setPage(i + 1)}
-                        className={`h-9 w-9 rounded-xl text-xs font-bold transition ${
-                          page === i + 1
-                            ? "bg-sky-600 text-white shadow-sm"
-                            : "border border-slate-200 bg-white text-slate-700 hover:bg-slate-50"
-                        }`}
-                      >
-                        {i + 1}
-                      </button>
-                    ))}
-                    <button
-                      type="button"
-                      disabled={page === totalPages}
-                      onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-                      className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-bold text-slate-700 disabled:opacity-40"
-                    >
-                      Next <ChevronRight className="h-4 w-4" />
+                      View All Products ({filteredProducts.length})
+                      <ArrowDown className="h-4 w-4" />
                     </button>
                   </div>
                 )}

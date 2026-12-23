@@ -50,13 +50,6 @@ export default function ProductDetailClient({ product }: { product: Product }) {
             Chauhan Pharma
           </Link>
           <span>/</span>
-          <Link
-            href={`/pharma/products?category=${product.categoryId}`}
-            className="hover:text-sky-700 hover:underline"
-          >
-            {product.categoryName}
-          </Link>
-          <span>/</span>
           <span className="font-semibold text-slate-800">{product.name}</span>
         </nav>
 
@@ -104,24 +97,14 @@ export default function ProductDetailClient({ product }: { product: Product }) {
           </div>
 
           <div className="lg:col-span-7">
-            <div className="flex flex-wrap items-center gap-2">
-              <Link
-                href={`/pharma/products?category=${product.categoryId}`}
-                className="rounded-full bg-sky-100 px-3 py-1 text-xs font-bold text-sky-800"
-              >
-                {product.categoryName}
-              </Link>
-              {product.isPrescriptionRequired && (
+            {product.isPrescriptionRequired && (
+              <div className="flex flex-wrap items-center gap-2">
                 <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-800">
                   <FileText className="h-3.5 w-3.5" />
                   Prescription Required
                 </span>
-              )}
-              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-emerald-800">
-                <CheckCircle2 className="h-3.5 w-3.5" />
-                In Stock ({product.stock} available)
-              </span>
-            </div>
+              </div>
+            )}
 
             <h1 className="mt-3 text-2xl font-bold text-slate-900 sm:text-3xl">
               {product.name}

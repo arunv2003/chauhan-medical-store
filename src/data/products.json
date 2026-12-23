@@ -11,7 +11,9 @@
     "discountPercent": 17,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-atorvastatin-10mg.webp"],
+    "images": [
+      "/images/prod-atorvastatin-10mg.webp"
+    ],
     "description": "Prescription lipid-lowering Atorvastatin 10 mg tablets supporting healthy cholesterol levels and cardiovascular care.",
     "composition": "Atorvastatin Calcium IP equivalent to Atorvastatin 10 mg per tablet",
     "usage": "Take 1 tablet once daily or as prescribed by your cardiologist or physician.",
@@ -20,7 +22,10 @@
     "stock": 45,
     "packSize": "Strip of 15 Tablets",
     "isPrescriptionRequired": true,
-    "tags": ["heart-care", "prescription"],
+    "tags": [
+      "heart-care",
+      "prescription"
+    ],
     "reviews": []
   },
   {
@@ -35,7 +40,9 @@
     "discountPercent": 17,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-ecosprin-75mg.webp"],
+    "images": [
+      "/images/prod-ecosprin-75mg.webp"
+    ],
     "description": "Low-dose gastro-resistant Aspirin 75 mg antiplatelet tablets prescribed for cardiovascular protection.",
     "composition": "Aspirin IP 75 mg (Enteric-Coated / Gastro-Resistant)",
     "usage": "Swallow whole with water after food as directed by your physician.",
@@ -44,7 +51,10 @@
     "stock": 80,
     "packSize": "Strip of 14 Tablets",
     "isPrescriptionRequired": true,
-    "tags": ["heart-care", "prescription"],
+    "tags": [
+      "heart-care",
+      "prescription"
+    ],
     "reviews": []
   },
   {
@@ -59,7 +69,9 @@
     "discountPercent": 11,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-sugar-free-gold.webp"],
+    "images": [
+      "/images/prod-sugar-free-gold.webp"
+    ],
     "description": "Low-calorie sugar substitute pellets ideal for tea, coffee, and daily beverages for diabetics and calorie-conscious individuals.",
     "composition": "Aspartame / Sucralose low-calorie sweetener pellets",
     "usage": "1 pellet equals 1 teaspoon of sugar in sweetness; add directly to hot or cold beverages.",
@@ -68,7 +80,10 @@
     "stock": 50,
     "packSize": "500 Pellets",
     "isPrescriptionRequired": false,
-    "tags": ["diabetes-care", "popular"],
+    "tags": [
+      "diabetes-care",
+      "popular"
+    ],
     "reviews": []
   },
   {
@@ -83,7 +98,9 @@
     "discountPercent": 17,
     "rating": 4.7,
     "reviewCount": 0,
-    "images": ["/images/prod-diabetic-socks.webp"],
+    "images": [
+      "/images/prod-diabetic-socks.webp"
+    ],
     "description": "Soft, non-binding, seamless ribbed cotton crew socks specially designed for sensitive diabetic feet to promote circulation and prevent friction.",
     "composition": "Combed breathable cotton with soft non-elasticated comfort top and seamless toe",
     "usage": "Wear daily for comfortable foot protection; machine wash gently in cold water.",
@@ -92,7 +109,10 @@
     "stock": 35,
     "packSize": "1 Pair (Free Size)",
     "isPrescriptionRequired": false,
-    "tags": ["diabetes-care", "elderly-care"],
+    "tags": [
+      "diabetes-care",
+      "elderly-care"
+    ],
     "reviews": []
   },
   {
@@ -107,7 +127,9 @@
     "discountPercent": 16,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-ashwagandha-churna.webp"],
+    "images": [
+      "/images/prod-ashwagandha-churna.webp"
+    ],
     "description": "Pure Ayurvedic Ashwagandha (Withania somnifera) root churna supporting natural stamina, stress balance, and restorative sleep.",
     "composition": "100% Pure Ashwagandha Root Powder (Withania somnifera)",
     "usage": "Take 1/2 to 1 teaspoon twice daily with warm milk or water after meals, or as directed by an Ayurvedic physician.",
@@ -116,7 +138,10 @@
     "stock": 40,
     "packSize": "100 g Jar",
     "isPrescriptionRequired": false,
-    "tags": ["ayurvedic", "immunity"],
+    "tags": [
+      "ayurvedic",
+      "immunity"
+    ],
     "reviews": []
   },
   {
@@ -131,7 +156,9 @@
     "discountPercent": 16,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-giloy-tulsi-juice.webp"],
+    "images": [
+      "/images/prod-giloy-tulsi-juice.webp"
+    ],
     "description": "Ayurvedic Giloy and Tulsi herbal juice formulation to support natural immunity, seasonal wellness, and respiratory health.",
     "composition": "Fresh Giloy (Tinospora cordifolia) stem extract and Tulsi (Ocimum sanctum) leaf extract",
     "usage": "Mix 20–30 ml with equal amount of water and consume twice daily on an empty stomach.",
@@ -140,7 +167,10 @@
     "stock": 32,
     "packSize": "500 ml Bottle",
     "isPrescriptionRequired": false,
-    "tags": ["immunity", "ayurvedic"],
+    "tags": [
+      "immunity",
+      "ayurvedic"
+    ],
     "reviews": []
   },
   {
@@ -155,7 +185,9 @@
     "discountPercent": 13,
     "rating": 4.9,
     "reviewCount": 0,
-    "images": ["/images/prod-baby-massage-oil.webp"],
+    "images": [
+      "/images/prod-baby-massage-oil.webp"
+    ],
     "description": "Mild, dermatologist-tested baby massage oil enriched with chamomile and sweet almond oil to nourish delicate newborn skin.",
     "composition": "Mineral oil, Sweet Almond Oil, Chamomile extract, and Vitamin E",
     "usage": "Pour a small amount into palms and gently massage over baby's body before bath or bedtime.",
@@ -164,7 +196,10 @@
     "stock": 45,
     "packSize": "200 ml Bottle",
     "isPrescriptionRequired": false,
-    "tags": ["baby-care", "popular"],
+    "tags": [
+      "baby-care",
+      "popular"
+    ],
     "reviews": []
   },
   {
@@ -179,7 +214,9 @@
     "discountPercent": 15,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-baby-rash-cream.webp"],
+    "images": [
+      "/images/prod-baby-rash-cream.webp"
+    ],
     "description": "Protective Zinc Oxide diaper rash barrier cream that soothes redness and shields baby skin from wetness and chafing.",
     "composition": "Zinc Oxide 15%, Panthenol, and soothing emollients",
     "usage": "Apply a thin layer to clean, dry diaper area at every diaper change.",
@@ -188,7 +225,9 @@
     "stock": 40,
     "packSize": "50 g Tube",
     "isPrescriptionRequired": false,
-    "tags": ["baby-care"],
+    "tags": [
+      "baby-care"
+    ],
     "reviews": []
   },
   {
@@ -203,7 +242,9 @@
     "discountPercent": 20,
     "rating": 4.9,
     "reviewCount": 0,
-    "images": ["/images/prod-baby-wipes-72.webp"],
+    "images": [
+      "/images/prod-baby-wipes-72.webp"
+    ],
     "description": "Ultra-soft, alcohol-free baby wet wipes infused with pure Aloe Vera and water for gentle diaper-area and hand cleansing.",
     "composition": "Purified water, Aloe Barbadensis leaf juice, mild pH-balanced cleansers",
     "usage": "Pull a wipe through the flip-top lid and close tightly after each use to retain moisture.",
@@ -212,7 +253,10 @@
     "stock": 65,
     "packSize": "72 Wipes Pack",
     "isPrescriptionRequired": false,
-    "tags": ["baby-care", "best-seller"],
+    "tags": [
+      "baby-care",
+      "best-seller"
+    ],
     "reviews": []
   },
   {
@@ -227,7 +271,9 @@
     "discountPercent": 15,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-mouthwash-mint-500ml.webp"],
+    "images": [
+      "/images/prod-mouthwash-mint-500ml.webp"
+    ],
     "description": "Refreshing cool-mint antiseptic mouthwash that fights plaque bacteria, freshens breath, and supports healthy gums.",
     "composition": "Eucalyptol, Menthol, Thymol, and Methyl Salicylate antiseptic solution",
     "usage": "Rinse mouth thoroughly with 20 ml undiluted mouthwash for 30 seconds twice daily after brushing. Do not swallow.",
@@ -236,7 +282,10 @@
     "stock": 50,
     "packSize": "500 ml Bottle",
     "isPrescriptionRequired": false,
-    "tags": ["dental-care", "personal-care"],
+    "tags": [
+      "dental-care",
+      "personal-care"
+    ],
     "reviews": []
   },
   {
@@ -251,7 +300,9 @@
     "discountPercent": 16,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-hot-water-bag.webp"],
+    "images": [
+      "/images/prod-hot-water-bag.webp"
+    ],
     "description": "Leak-proof ribbed natural rubber hot water bottle bag with secure screw stopper for soothing heat therapy on backache, muscle cramps, and joint pain.",
     "composition": "Heavy-duty ribbed natural rubber body with threaded leak-proof stopper",
     "usage": "Fill two-thirds with hot (not boiling) water, expel excess air, tighten stopper securely, and apply wrapped in a towel.",
@@ -260,7 +311,10 @@
     "stock": 30,
     "packSize": "1 Unit (2 Litre)",
     "isPrescriptionRequired": false,
-    "tags": ["medical-equipment", "pain-relief"],
+    "tags": [
+      "medical-equipment",
+      "pain-relief"
+    ],
     "reviews": []
   },
   {
@@ -275,7 +329,9 @@
     "discountPercent": 14,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-amoxicillin-500mg-rx.webp"],
+    "images": [
+      "/images/prod-amoxicillin-500mg-rx.webp"
+    ],
     "description": "Prescription broad-spectrum antibiotic Amoxicillin 500 mg capsules dispensed against a valid registered medical practitioner's prescription.",
     "composition": "Amoxicillin Trihydrate IP equivalent to Amoxicillin 500 mg per capsule",
     "usage": "Take strictly as prescribed by your physician; complete the full course of antibiotic therapy.",
@@ -284,7 +340,10 @@
     "stock": 40,
     "packSize": "30 Capsules",
     "isPrescriptionRequired": true,
-    "tags": ["prescription", "antibiotic"],
+    "tags": [
+      "prescription",
+      "antibiotic"
+    ],
     "reviews": []
   },
   {
@@ -299,7 +358,9 @@
     "discountPercent": 15,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-metformin-500mg-er.webp"],
+    "images": [
+      "/images/prod-metformin-500mg-er.webp"
+    ],
     "description": "Prescription Metformin Hydrochloride 500 mg extended-release tablets used for blood glucose control in type 2 diabetes under medical supervision.",
     "composition": "Metformin Hydrochloride IP 500 mg (Extended-Release)",
     "usage": "Swallow whole with a meal as directed by your doctor; do not crush or chew.",
@@ -308,7 +369,10 @@
     "stock": 55,
     "packSize": "60 Tablets",
     "isPrescriptionRequired": true,
-    "tags": ["prescription", "diabetes-care"],
+    "tags": [
+      "prescription",
+      "diabetes-care"
+    ],
     "reviews": []
   },
   {
@@ -323,7 +387,9 @@
     "discountPercent": 13,
     "rating": 4.7,
     "reviewCount": 0,
-    "images": ["/images/prod-oral-suspension-100ml.webp"],
+    "images": [
+      "/images/prod-oral-suspension-100ml.webp"
+    ],
     "description": "Prescription oral suspension liquid medication (125 mg / 5 mL) supplied with a calibrated measuring cup and oral dosing syringe.",
     "composition": "Active Pharmaceutical Suspension 125 mg per 5 mL in flavored oral base",
     "usage": "Shake well before each use. Measure exact dose with the provided syringe or cup as prescribed by your doctor.",
@@ -332,7 +398,10 @@
     "stock": 30,
     "packSize": "100 mL Bottle",
     "isPrescriptionRequired": true,
-    "tags": ["prescription", "liquid"],
+    "tags": [
+      "prescription",
+      "liquid"
+    ],
     "reviews": []
   },
   {
@@ -347,7 +416,9 @@
     "discountPercent": 14,
     "rating": 4.9,
     "reviewCount": 0,
-    "images": ["/images/prod-albuterol-inhaler-90mcg.webp"],
+    "images": [
+      "/images/prod-albuterol-inhaler-90mcg.webp"
+    ],
     "description": "Metered-dose bronchodilator inhalation aerosol delivering 90 mcg per actuation (120 metered inhalations) for prescription respiratory relief.",
     "composition": "Albuterol Sulfate 90 mcg per actuation in pressurized metered-dose inhaler",
     "usage": "Inhale as directed by your physician. Prime before first use if unused for more than 2 weeks.",
@@ -356,7 +427,10 @@
     "stock": 24,
     "packSize": "120 Metered Inhalations",
     "isPrescriptionRequired": true,
-    "tags": ["prescription", "respiratory"],
+    "tags": [
+      "prescription",
+      "respiratory"
+    ],
     "reviews": []
   },
   {
@@ -371,7 +445,9 @@
     "discountPercent": 16,
     "rating": 4.9,
     "reviewCount": 0,
-    "images": ["/images/prod-paracetamol-500mg-otc.webp"],
+    "images": [
+      "/images/prod-paracetamol-500mg-otc.webp"
+    ],
     "description": "Fast-acting over-the-counter Paracetamol 500 mg tablets for quick relief from fever, headache, body ache, and mild-to-moderate pain.",
     "composition": "Paracetamol IP 500 mg per uncoated tablet",
     "usage": "Adults: 1–2 tablets every 4–6 hours as needed; do not exceed 8 tablets in 24 hours.",
@@ -380,7 +456,11 @@
     "stock": 120,
     "packSize": "20 Tablets",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "otc", "fever"],
+    "tags": [
+      "popular",
+      "otc",
+      "fever"
+    ],
     "reviews": []
   },
   {
@@ -395,7 +475,9 @@
     "discountPercent": 15,
     "rating": 4.7,
     "reviewCount": 0,
-    "images": ["/images/prod-antacid-extra-strength-48.webp"],
+    "images": [
+      "/images/prod-antacid-extra-strength-48.webp"
+    ],
     "description": "Extra strength Berry & Mint assorted chewable antacid tablets for fast relief from heartburn, sour stomach, acidity, and acid indigestion.",
     "composition": "Calcium Carbonate 750 mg per chewable tablet in Berry & Mint flavors",
     "usage": "Chew 2–4 tablets as symptoms occur, or as directed by a healthcare professional.",
@@ -404,7 +486,11 @@
     "stock": 60,
     "packSize": "48 Chewable Tablets",
     "isPrescriptionRequired": false,
-    "tags": ["otc", "acidity", "digestion"],
+    "tags": [
+      "otc",
+      "acidity",
+      "digestion"
+    ],
     "reviews": []
   },
   {
@@ -419,7 +505,9 @@
     "discountPercent": 15,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-throat-lozenges-24.webp"],
+    "images": [
+      "/images/prod-throat-lozenges-24.webp"
+    ],
     "description": "Soothing dual-action Honey & Lemon throat lozenges formulated for rapid relief from sore throat irritation, scratchiness, and dry cough.",
     "composition": "Menthol, Honey Extract, and Lemon Oil in soothing lozenge base",
     "usage": "Dissolve 1 lozenge slowly in the mouth every 2–3 hours as needed.",
@@ -428,7 +516,10 @@
     "stock": 75,
     "packSize": "24 Lozenges",
     "isPrescriptionRequired": false,
-    "tags": ["cold-cough", "otc"],
+    "tags": [
+      "cold-cough",
+      "otc"
+    ],
     "reviews": []
   },
   {
@@ -443,7 +534,9 @@
     "discountPercent": 17,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-allergy-relief-cetirizine-10mg.webp"],
+    "images": [
+      "/images/prod-allergy-relief-cetirizine-10mg.webp"
+    ],
     "description": "24-hour non-drowsy Cetirizine HCl 10 mg antihistamine tablets providing effective relief from sneezing, runny nose, watery eyes, and seasonal allergies.",
     "composition": "Cetirizine Hydrochloride IP 10 mg per film-coated tablet",
     "usage": "Adults and children 12+: Take 1 tablet once daily with water.",
@@ -452,7 +545,10 @@
     "stock": 80,
     "packSize": "30 Small Tablets",
     "isPrescriptionRequired": false,
-    "tags": ["otc", "allergy"],
+    "tags": [
+      "otc",
+      "allergy"
+    ],
     "reviews": []
   },
   {
@@ -467,7 +563,9 @@
     "discountPercent": 15,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-ibuprofen-400mg-24.webp"],
+    "images": [
+      "/images/prod-ibuprofen-400mg-24.webp"
+    ],
     "description": "Fast-target Ibuprofen 400 mg coated tablets for effective relief from headaches, muscle aches, dental pain, backache, and fever.",
     "composition": "Ibuprofen IP 400 mg per coated tablet",
     "usage": "Take 1 tablet every 6–8 hours after food with a glass of water.",
@@ -476,7 +574,10 @@
     "stock": 70,
     "packSize": "24 Coated Tablets",
     "isPrescriptionRequired": false,
-    "tags": ["pain-relief", "otc"],
+    "tags": [
+      "pain-relief",
+      "otc"
+    ],
     "reviews": []
   },
   {
@@ -491,7 +592,9 @@
     "discountPercent": 15,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-diclofenac-pain-gel-50g.webp"],
+    "images": [
+      "/images/prod-diclofenac-pain-gel-50g.webp"
+    ],
     "description": "Fast-absorbing anti-inflammatory topical Diclofenac Diethylamine 1.16% gel for targeted relief of muscle sprains, joint stiffness, knee pain, and back pain.",
     "composition": "Diclofenac Diethylamine 1.16% w/w (equivalent to Diclofenac Sodium 1% w/w) in soothing gel base",
     "usage": "Apply gently onto the affected area 3–4 times daily; wash hands after application. For external use only.",
@@ -500,7 +603,10 @@
     "stock": 65,
     "packSize": "50 g Tube",
     "isPrescriptionRequired": false,
-    "tags": ["pain-relief", "popular"],
+    "tags": [
+      "pain-relief",
+      "popular"
+    ],
     "reviews": []
   },
   {
@@ -515,7 +621,9 @@
     "discountPercent": 15,
     "rating": 4.7,
     "reviewCount": 0,
-    "images": ["/images/prod-pain-relief-heat-patch-5.webp"],
+    "images": [
+      "/images/prod-pain-relief-heat-patch-5.webp"
+    ],
     "description": "Air-activated medicated heat therapy patches delivering up to 8 hours of deep penetrating warmth for back, neck, shoulder, and muscle pain relief.",
     "composition": "Air-activated iron powder heat matrix with soothing medicated adhesive layer",
     "usage": "Peel off backing film and apply firmly to clean, dry skin over the painful area for up to 8 hours.",
@@ -524,7 +632,10 @@
     "stock": 40,
     "packSize": "5 Large Patches",
     "isPrescriptionRequired": false,
-    "tags": ["pain-relief", "featured"],
+    "tags": [
+      "pain-relief",
+      "featured"
+    ],
     "reviews": []
   },
   {
@@ -539,7 +650,9 @@
     "discountPercent": 17,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-pain-relief-spray-150ml.webp"],
+    "images": [
+      "/images/prod-pain-relief-spray-150ml.webp"
+    ],
     "description": "Deep-penetrating instant cooling aerosol spray for rapid relief from sports sprains, muscle strains, joint aches, and lower back pain.",
     "composition": "Diclofenac Diethylamine, Methyl Salicylate, Menthol, and Linseed Oil aerosol",
     "usage": "Shake well and spray from 5–8 cm distance onto the affected area 2–3 times a day.",
@@ -548,7 +661,10 @@
     "stock": 50,
     "packSize": "100 g / 150 ml Spray",
     "isPrescriptionRequired": false,
-    "tags": ["pain-relief", "best-seller"],
+    "tags": [
+      "pain-relief",
+      "best-seller"
+    ],
     "reviews": []
   },
   {
@@ -563,7 +679,9 @@
     "discountPercent": 15,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-cough-syrup-100ml.webp"],
+    "images": [
+      "/images/prod-cough-syrup-100ml.webp"
+    ],
     "description": "Non-drowsy multi-symptom bronchial soothing cough syrup for effective relief from cough and chest congestion, complete with a dosing cup.",
     "composition": "Dextromethorphan HBr, Guaifenesin, and soothing herbal excipients",
     "usage": "Shake well before use. Take 5–10 mL using the measuring cup every 6–8 hours as directed.",
@@ -572,7 +690,10 @@
     "stock": 60,
     "packSize": "100 mL Bottle",
     "isPrescriptionRequired": false,
-    "tags": ["cold-cough", "popular"],
+    "tags": [
+      "cold-cough",
+      "popular"
+    ],
     "reviews": []
   },
   {
@@ -587,7 +708,9 @@
     "discountPercent": 16,
     "rating": 4.7,
     "reviewCount": 0,
-    "images": ["/images/prod-cold-flu-liquicaps-24.webp"],
+    "images": [
+      "/images/prod-cold-flu-liquicaps-24.webp"
+    ],
     "description": "Non-drowsy daytime Cold & Flu relief liquid-filled capsules formulated to relieve cough, nasal congestion, sore throat, and fever.",
     "composition": "Paracetamol 325 mg, Dextromethorphan HBr 10 mg, and Phenylephrine HCl 5 mg per liqui-cap",
     "usage": "Adults: Take 1–2 liqui-caps every 4–6 hours with water; do not exceed 8 capsules in 24 hours.",
@@ -596,7 +719,10 @@
     "stock": 48,
     "packSize": "24 Liqui-Caps",
     "isPrescriptionRequired": false,
-    "tags": ["cold-cough", "otc"],
+    "tags": [
+      "cold-cough",
+      "otc"
+    ],
     "reviews": []
   },
   {
@@ -611,7 +737,9 @@
     "discountPercent": 14,
     "rating": 4.9,
     "reviewCount": 0,
-    "images": ["/images/prod-vaporizing-rub-50g.webp"],
+    "images": [
+      "/images/prod-vaporizing-rub-50g.webp"
+    ],
     "description": "Soothing Eucalyptus & Menthol medicated vaporizing rub ointment that helps relieve cough, blocked nose, and chest congestion.",
     "composition": "Menthol, Camphor, and Eucalyptus Oil in soothing ointment base",
     "usage": "Rub gently on chest, throat, and back for soothing vapors, or add a teaspoon to hot water for steam inhalation.",
@@ -620,7 +748,10 @@
     "stock": 85,
     "packSize": "50 g Jar",
     "isPrescriptionRequired": false,
-    "tags": ["cold-cough", "best-seller"],
+    "tags": [
+      "cold-cough",
+      "best-seller"
+    ],
     "reviews": []
   },
   {
@@ -635,7 +766,9 @@
     "discountPercent": 16,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-vitamin-c-1000mg.webp"],
+    "images": [
+      "/images/prod-vitamin-c-1000mg.webp"
+    ],
     "description": "High-potency Vitamin C 1000 mg dietary supplement enriched with Rose Hips and Citrus Bioflavonoids for daily antioxidant protection and immune system support.",
     "composition": "Vitamin C (Ascorbic Acid) 1000 mg, Rose Hips Powder, and Citrus Bioflavonoid Complex",
     "usage": "Take 1 tablet daily with a meal and a full glass of water, or as directed by your healthcare professional.",
@@ -644,7 +777,11 @@
     "stock": 40,
     "packSize": "100 Tablets",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "immunity", "vitamins"],
+    "tags": [
+      "popular",
+      "immunity",
+      "vitamins"
+    ],
     "reviews": []
   },
   {
@@ -659,7 +796,9 @@
     "discountPercent": 17,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-vitamin-d3-2000iu.webp"],
+    "images": [
+      "/images/prod-vitamin-d3-2000iu.webp"
+    ],
     "description": "High-potency sunshine vitamin (Cholecalciferol 2000 IU) liquid softgels formulated to support strong bones, teeth, calcium absorption, and immune health.",
     "composition": "Vitamin D3 (Cholecalciferol) 50 mcg (2000 IU) in fast-absorbing liquid softgel base",
     "usage": "Take 1 softgel daily with food, or as advised by a physician.",
@@ -668,7 +807,11 @@
     "stock": 35,
     "packSize": "120 Liquid Softgels",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "bone-health", "vitamins"],
+    "tags": [
+      "featured",
+      "bone-health",
+      "vitamins"
+    ],
     "reviews": []
   },
   {
@@ -683,7 +826,9 @@
     "discountPercent": 14,
     "rating": 4.7,
     "reviewCount": 0,
-    "images": ["/images/prod-vitamin-b-complex-90.webp"],
+    "images": [
+      "/images/prod-vitamin-b-complex-90.webp"
+    ],
     "description": "Complete high-potency B-Vitamin blend containing B1, B2, B3, B5, B6, B7 (Biotin), B9 (Folic Acid), and B12 to support daily energy, cellular metabolism, and nervous system health.",
     "composition": "Vitamins B1, B2, B3, B5, B6, B7 (Biotin), B9 (Folate), and B12 in vegetarian capsules",
     "usage": "Take 1 veggie capsule daily with a meal, preferably in the morning.",
@@ -692,7 +837,11 @@
     "stock": 32,
     "packSize": "90 Veggie Capsules",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "energy", "vitamins"],
+    "tags": [
+      "featured",
+      "energy",
+      "vitamins"
+    ],
     "reviews": []
   },
   {
@@ -707,7 +856,9 @@
     "discountPercent": 15,
     "rating": 4.7,
     "reviewCount": 0,
-    "images": ["/images/prod-vitamin-e-400iu.webp"],
+    "images": [
+      "/images/prod-vitamin-e-400iu.webp"
+    ],
     "description": "Natural d-Alpha Tocopherol Vitamin E 400 IU liquid softgels providing antioxidant defense for healthy skin, cellular protection, and immune wellness.",
     "composition": "Natural Vitamin E (d-Alpha Tocopherol) 180 mg (400 IU) per softgel",
     "usage": "Take 1 softgel daily with a meal, or as recommended by a healthcare provider.",
@@ -716,7 +867,11 @@
     "stock": 28,
     "packSize": "100 Liquid Softgels",
     "isPrescriptionRequired": false,
-    "tags": ["skin-care", "antioxidant", "vitamins"],
+    "tags": [
+      "skin-care",
+      "antioxidant",
+      "vitamins"
+    ],
     "reviews": []
   },
   {
@@ -731,7 +886,9 @@
     "discountPercent": 14,
     "rating": 4.9,
     "reviewCount": 0,
-    "images": ["/images/prod-daily-multivitamin-gummies.webp"],
+    "images": [
+      "/images/prod-daily-multivitamin-gummies.webp"
+    ],
     "description": "Delicious natural fruit-flavored Daily Multivitamin gummies for men and women with Vitamins A, C, D, E, B6, B12, and Zinc for everyday immunity, energy, and heart support.",
     "composition": "Vitamins A, C, D, E, B6, B12, and Zinc in natural fruit-flavored pectin gummies",
     "usage": "Chew 2 gummies daily, thoroughly before swallowing.",
@@ -740,7 +897,11 @@
     "stock": 42,
     "packSize": "90 Gummies",
     "isPrescriptionRequired": false,
-    "tags": ["best-seller", "trending", "vitamins"],
+    "tags": [
+      "best-seller",
+      "trending",
+      "vitamins"
+    ],
     "reviews": []
   },
   {
@@ -755,7 +916,9 @@
     "discountPercent": 11,
     "rating": 4.7,
     "reviewCount": 0,
-    "images": ["/images/prod-omron-scale-hbf222t.webp"],
+    "images": [
+      "/images/prod-omron-scale-hbf222t.webp"
+    ],
     "description": "Smart Bluetooth-enabled digital body composition monitor by Omron that measures body weight, body fat percentage, visceral fat, skeletal muscle, BMI, and resting metabolism.",
     "composition": "Tempered glass weighing platform with 4-sensor bioelectrical impedance (BIA) electrodes and Bluetooth connectivity",
     "usage": "Place on a flat, hard surface. Step onto the electrodes barefoot to measure weight and full body composition metrics.",
@@ -764,7 +927,11 @@
     "stock": 18,
     "packSize": "1 Unit",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "health-device", "omron"],
+    "tags": [
+      "featured",
+      "health-device",
+      "omron"
+    ],
     "reviews": []
   },
   {
@@ -779,7 +946,9 @@
     "discountPercent": 14,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-omron-thermometer-mc246.webp"],
+    "images": [
+      "/images/prod-omron-thermometer-mc246.webp"
+    ],
     "description": "Water-resistant Omron MC-246 digital fever thermometer offering fast, accurate oral, axillary, or rectal temperature readings with memory recall and buzzer alert.",
     "composition": "Water-resistant medical-grade ABS body with stainless steel sensor tip, LCD display, and replaceable LR41 battery",
     "usage": "Press the power button, place the probe tip under the tongue or arm, and wait for the beep indicating a completed reading.",
@@ -788,7 +957,11 @@
     "stock": 45,
     "packSize": "1 Thermometer",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "best-seller", "omron"],
+    "tags": [
+      "popular",
+      "best-seller",
+      "omron"
+    ],
     "reviews": []
   },
   {
@@ -803,7 +976,9 @@
     "discountPercent": 6,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-ensure-original-400g.webp"],
+    "images": [
+      "/images/prod-ensure-original-400g.webp"
+    ],
     "description": "Complete, balanced adult nutritional supplement powder in Vanilla flavor with 32 essential nutrients, high-quality protein, calcium, vitamin D, and antioxidants for daily strength and energy.",
     "composition": "Milk protein concentrate, soy protein isolate, vegetable oils, FOS prebiotics, 32 vitamins and minerals including Vitamin D, Calcium, and Zinc",
     "usage": "Mix 6 scoops (approx. 53.5 g) into 190 ml of lukewarm or cold water, stir well, and consume immediately.",
@@ -812,7 +987,11 @@
     "stock": 30,
     "packSize": "400 g Tin",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "nutrition", "ensure"],
+    "tags": [
+      "featured",
+      "nutrition",
+      "ensure"
+    ],
     "reviews": []
   },
   {
@@ -827,7 +1006,9 @@
     "discountPercent": 6,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-ensure-diabetes-care-400g.webp"],
+    "images": [
+      "/images/prod-ensure-diabetes-care-400g.webp"
+    ],
     "description": "Scientifically formulated nutrition for diabetes management featuring slow-release carbohydrates, low glycemic index, high fiber, and 35 essential nutrients with Myo-Inositol to help manage blood sugar levels.",
     "composition": "Slow-release carbohydrate blend, dietary fiber, high-quality protein, heart-healthy fats, Myo-Inositol, and 35 essential vitamins and minerals",
     "usage": "Mix 6 level scoops into 200 ml of water as a snack or partial meal replacement, or as advised by a healthcare professional.",
@@ -836,7 +1017,11 @@
     "stock": 26,
     "packSize": "400 g Tin",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "diabetes-care", "ensure"],
+    "tags": [
+      "popular",
+      "diabetes-care",
+      "ensure"
+    ],
     "reviews": []
   },
   {
@@ -851,7 +1036,9 @@
     "discountPercent": 6,
     "rating": 4.7,
     "reviewCount": 0,
-    "images": ["/images/prod-ensure-high-protein-choc.webp"],
+    "images": [
+      "/images/prod-ensure-high-protein-choc.webp"
+    ],
     "description": "High-protein adult nutritional powder in Chocolate flavor delivering 15 g protein per serving, L-Carnitine, and 31 essential nutrients including Vitamins C, D, and Zinc for muscle strength and immunity.",
     "composition": "30% protein blend (milk and soy proteins), L-Carnitine, Vitamin C, Vitamin D, Zinc, and 31 essential micronutrients",
     "usage": "Stir 5–6 scoops into 200 ml of water or milk until dissolved and enjoy once or twice daily.",
@@ -860,7 +1047,11 @@
     "stock": 24,
     "packSize": "400 g Tin",
     "isPrescriptionRequired": false,
-    "tags": ["trending", "nutrition", "ensure"],
+    "tags": [
+      "trending",
+      "nutrition",
+      "ensure"
+    ],
     "reviews": []
   },
   {
@@ -875,7 +1066,9 @@
     "discountPercent": 6,
     "rating": 4.7,
     "reviewCount": 0,
-    "images": ["/images/prod-ensure-plus-400g.webp"],
+    "images": [
+      "/images/prod-ensure-plus-400g.webp"
+    ],
     "description": "Calorie-dense and protein-rich Vanilla nutrition formula providing 350 calories per serving and 28 essential vitamins and minerals to support healthy weight gain and recovery.",
     "composition": "Concentrated energy carbohydrates, high-biological-value protein, essential fatty acids, and 28 vitamins and minerals",
     "usage": "Prepare according to tin scoop instructions with water and consume between meals or as directed by a physician.",
@@ -884,7 +1077,11 @@
     "stock": 20,
     "packSize": "400 g Tin",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "nutrition", "ensure"],
+    "tags": [
+      "featured",
+      "nutrition",
+      "ensure"
+    ],
     "reviews": []
   },
   {
@@ -899,7 +1096,9 @@
     "discountPercent": 12,
     "rating": 4.8,
     "reviewCount": 0,
-    "images": ["/images/prod-omron-tens-device.webp"],
+    "images": [
+      "/images/prod-omron-tens-device.webp"
+    ],
     "description": "Compact Omron TENS electrotherapy pain reliever with washable Long Life Pads and adjustable intensity levels for drug-free relief from muscle, joint, back, and shoulder pain.",
     "composition": "Digital pulse generator unit with 5 therapy modes, intensity controls, electrode cord, and 2 reusable Long Life Pads",
     "usage": "Attach the Long Life Pads to clean, dry skin around the painful area, turn on the unit, and gradually adjust intensity to a comfortable level.",
@@ -908,7 +1107,11 @@
     "stock": 15,
     "packSize": "1 Device + 2 Pads",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "pain-relief", "omron"],
+    "tags": [
+      "featured",
+      "pain-relief",
+      "omron"
+    ],
     "reviews": []
   },
   {
@@ -923,7 +1126,9 @@
     "discountPercent": 14,
     "rating": 4.9,
     "reviewCount": 0,
-    "images": ["/images/prod-omron-nebulizer-nec106.webp"],
+    "images": [
+      "/images/prod-omron-nebulizer-nec106.webp"
+    ],
     "description": "Reliable Omron NE-C106 compressor nebulizer designed for efficient home respiratory therapy for both adults and children, delivering fine mist medication directly to the airways.",
     "composition": "Oil-free piston compressor unit, medication cup, air tubing, adult mask, child mask, and mouthpiece",
     "usage": "Pour prescribed respiratory solution into the nebulizer cup, connect tubing and mask, switch on the compressor, and breathe calmly until mist stops.",
@@ -932,7 +1137,11 @@
     "stock": 22,
     "packSize": "1 Complete Kit",
     "isPrescriptionRequired": false,
-    "tags": ["best-seller", "medical-equipment", "omron"],
+    "tags": [
+      "best-seller",
+      "medical-equipment",
+      "omron"
+    ],
     "reviews": []
   },
   {
@@ -947,7 +1156,9 @@
     "discountPercent": 13,
     "rating": 4.9,
     "reviewCount": 240,
-    "images": ["/images/prod-ensure-vanilla.webp"],
+    "images": [
+      "/images/prod-ensure-vanilla.webp"
+    ],
     "description": "Adult nutrition drink powder with 32 nutrients, high-quality protein, and essential vitamins & minerals for strength and energy.",
     "composition": "32 Essential Nutrients, High-Quality Protein, Vitamins & Minerals",
     "usage": "Mix 6 scoops in 200 ml of water or milk and stir well.",
@@ -956,7 +1167,11 @@
     "stock": 40,
     "packSize": "400 g Tin",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "featured", "healthcare"],
+    "tags": [
+      "popular",
+      "featured",
+      "healthcare"
+    ],
     "reviews": []
   },
   {
@@ -971,7 +1186,9 @@
     "discountPercent": 13,
     "rating": 4.8,
     "reviewCount": 185,
-    "images": ["/images/prod-ensure-high-protein.webp"],
+    "images": [
+      "/images/prod-ensure-high-protein.webp"
+    ],
     "description": "High protein adult nutrition formula providing 30g protein per serving and 28 vital vitamins and minerals for active vitality.",
     "composition": "High-Quality Milk & Soy Protein, 28 Vitamins & Minerals",
     "usage": "Mix recommended scoops in water or milk as advised.",
@@ -980,7 +1197,11 @@
     "stock": 32,
     "packSize": "400 g Tin (Vanilla)",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "healthcare", "trending"],
+    "tags": [
+      "featured",
+      "healthcare",
+      "trending"
+    ],
     "reviews": []
   },
   {
@@ -995,7 +1216,9 @@
     "discountPercent": 13,
     "rating": 4.8,
     "reviewCount": 130,
-    "images": ["/images/prod-ensure-shake.webp"],
+    "images": [
+      "/images/prod-ensure-shake.webp"
+    ],
     "description": "Ready-to-drink vanilla nutrition shake with 9g protein, 220 calories, and 27 vitamins & minerals for everyday health.",
     "composition": "9g Protein, 27 Vitamins & Minerals",
     "usage": "Shake well and serve chilled or at room temperature.",
@@ -1004,7 +1227,10 @@
     "stock": 50,
     "packSize": "237 ml Bottle",
     "isPrescriptionRequired": false,
-    "tags": ["healthcare", "bestseller"],
+    "tags": [
+      "healthcare",
+      "bestseller"
+    ],
     "reviews": []
   },
   {
@@ -1019,7 +1245,9 @@
     "discountPercent": 17,
     "rating": 4.9,
     "reviewCount": 390,
-    "images": ["/images/prod-himalaya-neem-facewash.webp"],
+    "images": [
+      "/images/prod-himalaya-neem-facewash.webp"
+    ],
     "description": "Soap-free herbal gel face wash with Neem and Turmeric that helps prevent pimples and purifies all skin types.",
     "composition": "Neem (Azadirachta indica), Turmeric (Curcuma longa)",
     "usage": "Moisten face, apply a small quantity, gently work up a lather, and wash off.",
@@ -1028,7 +1256,11 @@
     "stock": 110,
     "packSize": "150 ml Tube",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "bestseller", "trending"],
+    "tags": [
+      "popular",
+      "bestseller",
+      "trending"
+    ],
     "reviews": []
   },
   {
@@ -1043,7 +1275,9 @@
     "discountPercent": 15,
     "rating": 4.9,
     "reviewCount": 420,
-    "images": ["/images/prod-himalaya-liv52.webp"],
+    "images": [
+      "/images/prod-himalaya-liv52.webp"
+    ],
     "description": "Ayurvedic proprietary medicine supporting daily liver protection, appetite, and healthy digestion.",
     "composition": "Himsra (Capparis spinosa), Kasani (Cichorium intybus), Kakamachi, Arjuna",
     "usage": "2 tablets twice daily with water or as directed by a physician.",
@@ -1052,7 +1286,11 @@
     "stock": 95,
     "packSize": "Bottle of 100 Tablets",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "bestseller", "featured"],
+    "tags": [
+      "popular",
+      "bestseller",
+      "featured"
+    ],
     "reviews": []
   },
   {
@@ -1067,7 +1305,9 @@
     "discountPercent": 11,
     "rating": 4.8,
     "reviewCount": 215,
-    "images": ["/images/prod-himalaya-lipbalm.webp"],
+    "images": [
+      "/images/prod-himalaya-lipbalm.webp"
+    ],
     "description": "Nourishing lip balm enriched with Carrot Seed Oil and Wheatgerm Oil to prevent chapped and dry lips.",
     "composition": "Carrot Seed Oil, Wheatgerm Oil, Castor Oil",
     "usage": "Apply evenly to lips as needed, especially in dry weather.",
@@ -1076,7 +1316,10 @@
     "stock": 130,
     "packSize": "10 g Tube",
     "isPrescriptionRequired": false,
-    "tags": ["seasonal", "trending"],
+    "tags": [
+      "seasonal",
+      "trending"
+    ],
     "reviews": []
   },
   {
@@ -1091,7 +1334,9 @@
     "discountPercent": 14,
     "rating": 4.8,
     "reviewCount": 265,
-    "images": ["/images/prod-dettol-handwash.webp"],
+    "images": [
+      "/images/prod-dettol-handwash.webp"
+    ],
     "description": "Antibacterial liquid handwash pump bottle formulated to protect hands from 99.9% of germs.",
     "composition": "Chloroxylenol, Gentle Cleansing Surfactants, Moisturizer",
     "usage": "Pump onto wet hands, lather for 20 seconds, and rinse thoroughly.",
@@ -1100,7 +1345,10 @@
     "stock": 80,
     "packSize": "250 ml Pump Bottle",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "healthcare"],
+    "tags": [
+      "popular",
+      "healthcare"
+    ],
     "reviews": []
   },
   {
@@ -1115,7 +1363,9 @@
     "discountPercent": 16,
     "rating": 4.9,
     "reviewCount": 340,
-    "images": ["/images/prod-dettol-soap.webp"],
+    "images": [
+      "/images/prod-dettol-soap.webp"
+    ],
     "description": "Everyday antibacterial bathing bar with moisturizer for reliable germ protection.",
     "composition": "Soap Base, Pine Fragrance, Glycerin Moisturizer",
     "usage": "Lather with water and apply gently during bath.",
@@ -1124,7 +1374,10 @@
     "stock": 150,
     "packSize": "125 g Bar",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "bestseller"],
+    "tags": [
+      "popular",
+      "bestseller"
+    ],
     "reviews": []
   },
   {
@@ -1139,7 +1392,9 @@
     "discountPercent": 14,
     "rating": 4.8,
     "reviewCount": 175,
-    "images": ["/images/prod-dettol-spray.webp"],
+    "images": [
+      "/images/prod-dettol-spray.webp"
+    ],
     "description": "Multi-surface disinfectant spray that sanitizes and deodorizes hard and soft surfaces.",
     "composition": "Ethanol Denatured, Benzalkonium Chloride, Fragrance",
     "usage": "Shake well and spray from 15–20 cm onto surfaces. Allow to air dry.",
@@ -1148,7 +1403,10 @@
     "stock": 55,
     "packSize": "225 ml / 170 g Spray",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "healthcare"],
+    "tags": [
+      "featured",
+      "healthcare"
+    ],
     "reviews": []
   },
   {
@@ -1163,7 +1421,9 @@
     "discountPercent": 17,
     "rating": 4.9,
     "reviewCount": 245,
-    "images": ["/images/prod-pudin-hara.webp"],
+    "images": [
+      "/images/prod-pudin-hara.webp"
+    ],
     "description": "Ayurvedic proprietary medicine with Pudina Satva for fast relief from stomach ache, gas, and indigestion.",
     "composition": "Pudina Satva (Mentha oil)",
     "usage": "Swallow 1 pearl with water after meals or as needed.",
@@ -1172,7 +1432,10 @@
     "stock": 140,
     "packSize": "Strip of 10 Pearls",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "bestseller"],
+    "tags": [
+      "popular",
+      "bestseller"
+    ],
     "reviews": []
   },
   {
@@ -1187,7 +1450,9 @@
     "discountPercent": 17,
     "rating": 4.8,
     "reviewCount": 210,
-    "images": ["/images/prod-dabur-red-paste.webp"],
+    "images": [
+      "/images/prod-dabur-red-paste.webp"
+    ],
     "description": "Ayurvedic toothpaste with 13 herbs including clove, mint, ginger, and tomar to protect against cavities, toothache, and bad breath.",
     "composition": "Lavang (Clove), Pudina (Mint), Shunthi (Ginger), Tomar",
     "usage": "Brush twice daily for complete oral hygiene.",
@@ -1196,7 +1461,10 @@
     "stock": 90,
     "packSize": "200 g Tube",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "featured"],
+    "tags": [
+      "popular",
+      "featured"
+    ],
     "reviews": []
   },
   {
@@ -1211,7 +1479,9 @@
     "discountPercent": 17,
     "rating": 4.9,
     "reviewCount": 310,
-    "images": ["/images/prod-dabur-honey.webp"],
+    "images": [
+      "/images/prod-dabur-honey.webp"
+    ],
     "description": "NMR-tested 100% pure honey supporting daily immunity, energy, digestion, and weight management.",
     "composition": "100% Pure Natural Honey",
     "usage": "Take 1 tablespoon daily with lukewarm water or milk.",
@@ -1220,7 +1490,12 @@
     "stock": 85,
     "packSize": "500 g Bottle",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "bestseller", "healthcare", "seasonal"],
+    "tags": [
+      "popular",
+      "bestseller",
+      "healthcare",
+      "seasonal"
+    ],
     "reviews": []
   },
   {
@@ -1235,7 +1510,9 @@
     "discountPercent": 21,
     "rating": 4.8,
     "reviewCount": 140,
-    "images": ["/images/prod-cetirizine-10.webp"],
+    "images": [
+      "/images/prod-cetirizine-10.webp"
+    ],
     "description": "Oral antihistamine tablets for relief from sneezing, runny nose, itchy eyes, and seasonal allergies.",
     "composition": "Cetirizine Hydrochloride IP 10 mg",
     "usage": "Take 1 tablet daily at bedtime or as advised by a physician.",
@@ -1244,7 +1521,11 @@
     "stock": 140,
     "packSize": "Box of 10 Tablets",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "seasonal", "bestseller"],
+    "tags": [
+      "popular",
+      "seasonal",
+      "bestseller"
+    ],
     "reviews": []
   },
   {
@@ -1259,7 +1540,9 @@
     "discountPercent": 18,
     "rating": 4.8,
     "reviewCount": 115,
-    "images": ["/images/prod-amoxicillin-500.webp"],
+    "images": [
+      "/images/prod-amoxicillin-500.webp"
+    ],
     "description": "Prescription broad-spectrum antibiotic capsules containing Amoxicillin Trihydrate IP 500 mg.",
     "composition": "Amoxicillin Trihydrate IP equivalent to Amoxicillin 500 mg",
     "usage": "Take strictly as prescribed by a registered medical practitioner. Complete the full course.",
@@ -1268,7 +1551,10 @@
     "stock": 90,
     "packSize": "Box of 20 Capsules (2x10)",
     "isPrescriptionRequired": true,
-    "tags": ["popular", "featured"],
+    "tags": [
+      "popular",
+      "featured"
+    ],
     "reviews": []
   },
   {
@@ -1283,7 +1569,9 @@
     "discountPercent": 20,
     "rating": 4.9,
     "reviewCount": 145,
-    "images": ["/images/prod-paracetamol-500.webp"],
+    "images": [
+      "/images/prod-paracetamol-500.webp"
+    ],
     "description": "Oral tablets for effective relief of mild-to-moderate pain, headache, body ache, and fever.",
     "composition": "Paracetamol IP 500 mg",
     "usage": "Take 1 tablet orally with water after food as advised by a physician.",
@@ -1292,7 +1580,11 @@
     "stock": 150,
     "packSize": "Box of 20 Tablets",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "bestseller", "featured"],
+    "tags": [
+      "popular",
+      "bestseller",
+      "featured"
+    ],
     "reviews": []
   },
   {
@@ -1307,7 +1599,9 @@
     "discountPercent": 17,
     "rating": 4.8,
     "reviewCount": 112,
-    "images": ["/images/prod-diclofenac-50.webp"],
+    "images": [
+      "/images/prod-diclofenac-50.webp"
+    ],
     "description": "Oral anti-inflammatory tablets for relief of joint pain, muscle aches, and inflammation.",
     "composition": "Diclofenac Sodium IP 50 mg",
     "usage": "Take 1 tablet after meals as directed by a physician.",
@@ -1316,7 +1610,10 @@
     "stock": 95,
     "packSize": "Box of 20 Tablets",
     "isPrescriptionRequired": true,
-    "tags": ["popular", "bestseller"],
+    "tags": [
+      "popular",
+      "bestseller"
+    ],
     "reviews": []
   },
   {
@@ -1331,7 +1628,10 @@
     "discountPercent": 17,
     "rating": 4.8,
     "reviewCount": 134,
-    "images": ["/images/prod-pantoprazole-40.webp", "/images/prod-pantoprazole-40-box.webp"],
+    "images": [
+      "/images/prod-pantoprazole-40.webp",
+      "/images/prod-pantoprazole-40-box.webp"
+    ],
     "description": "Gastro-resistant proton pump inhibitor tablets prescribed for acidity, acid reflux, and gastric ulcers.",
     "composition": "Pantoprazole Sodium IP equivalent to Pantoprazole 40 mg",
     "usage": "Swallow whole 30–60 minutes before breakfast as prescribed by a doctor.",
@@ -1340,7 +1640,10 @@
     "stock": 110,
     "packSize": "Strip of 10 Tablets",
     "isPrescriptionRequired": true,
-    "tags": ["popular", "featured"],
+    "tags": [
+      "popular",
+      "featured"
+    ],
     "reviews": []
   },
   {
@@ -1355,7 +1658,9 @@
     "discountPercent": 16,
     "rating": 4.7,
     "reviewCount": 98,
-    "images": ["/images/prod-cough-syrup-100ml.webp"],
+    "images": [
+      "/images/prod-cough-syrup-100ml.webp"
+    ],
     "description": "Bronchodilator and mucolytic cough syrup formulated to loosen mucus and ease productive cough and congestion.",
     "composition": "Bronchodilator & Mucolytic Oral Solution",
     "usage": "Shake well before use. Take measured dose as prescribed by a physician.",
@@ -1364,7 +1669,10 @@
     "stock": 75,
     "packSize": "100 ml Bottle",
     "isPrescriptionRequired": true,
-    "tags": ["seasonal", "popular"],
+    "tags": [
+      "seasonal",
+      "popular"
+    ],
     "reviews": []
   },
   {
@@ -1379,7 +1687,9 @@
     "discountPercent": 17,
     "rating": 4.8,
     "reviewCount": 160,
-    "images": ["/images/prod-norflox-tz.webp"],
+    "images": [
+      "/images/prod-norflox-tz.webp"
+    ],
     "description": "Prescription antibacterial and antiprotozoal combination tablet for bacterial gastrointestinal infections.",
     "composition": "Norfloxacin IP 400 mg + Tinidazole IP 600 mg",
     "usage": "Take strictly as prescribed by a registered medical practitioner.",
@@ -1388,7 +1698,10 @@
     "stock": 85,
     "packSize": "Strip of 10 Tablets",
     "isPrescriptionRequired": true,
-    "tags": ["bestseller", "featured"],
+    "tags": [
+      "bestseller",
+      "featured"
+    ],
     "reviews": []
   },
   {
@@ -1403,7 +1716,9 @@
     "discountPercent": 18,
     "rating": 4.9,
     "reviewCount": 178,
-    "images": ["/images/prod-multivitamins-30.webp"],
+    "images": [
+      "/images/prod-multivitamins-30.webp"
+    ],
     "description": "Daily vitality and immunity softgel capsules enriched with essential vitamins and trace minerals.",
     "composition": "Multivitamins, Minerals & Antioxidant Softgels",
     "usage": "1 softgel capsule daily after a meal with water.",
@@ -1412,7 +1727,11 @@
     "stock": 60,
     "packSize": "30 Softgels",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "healthcare", "trending"],
+    "tags": [
+      "featured",
+      "healthcare",
+      "trending"
+    ],
     "reviews": []
   },
   {
@@ -1427,7 +1746,9 @@
     "discountPercent": 16,
     "rating": 4.8,
     "reviewCount": 120,
-    "images": ["/images/prod-pediatric-paracetamol.webp"],
+    "images": [
+      "/images/prod-pediatric-paracetamol.webp"
+    ],
     "description": "Strawberry-flavored pediatric paracetamol 125 mg/5 ml oral suspension for children's fever and mild pain.",
     "composition": "Paracetamol IP 125 mg per 5 ml",
     "usage": "Shake well before use. Administer weight-based dose as directed by a pediatrician.",
@@ -1436,7 +1757,10 @@
     "stock": 70,
     "packSize": "60 ml Bottle with Measuring Spoon",
     "isPrescriptionRequired": true,
-    "tags": ["healthcare", "bestseller"],
+    "tags": [
+      "healthcare",
+      "bestseller"
+    ],
     "reviews": []
   },
   {
@@ -1451,7 +1775,9 @@
     "discountPercent": 18,
     "rating": 4.9,
     "reviewCount": 210,
-    "images": ["/images/prod-vitamin-c-500.webp"],
+    "images": [
+      "/images/prod-vitamin-c-500.webp"
+    ],
     "description": "Orange-flavored 500 mg Vitamin C chewable tablets supporting daily immunity and antioxidant health.",
     "composition": "Ascorbic Acid (Vitamin C) 500 mg",
     "usage": "Chew 1 tablet daily or as recommended.",
@@ -1460,7 +1786,12 @@
     "stock": 100,
     "packSize": "30 Chewable Tablets",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "featured", "healthcare", "seasonal"],
+    "tags": [
+      "popular",
+      "featured",
+      "healthcare",
+      "seasonal"
+    ],
     "reviews": []
   },
   {
@@ -1475,7 +1806,10 @@
     "discountPercent": 18,
     "rating": 4.9,
     "reviewCount": 342,
-    "images": ["/images/cat-prescription.webp", "/images/store-banner.webp"],
+    "images": [
+      "/images/cat-prescription.webp",
+      "/images/store-banner.webp"
+    ],
     "description": "Trusted fast-acting antipyretic and analgesic tablet used for fever, headache, body ache, and mild-to-moderate pain.",
     "composition": "Paracetamol IP 650 mg",
     "usage": "Take 1 tablet after food with water as directed by a physician. Do not exceed 4 tablets in 24 hours.",
@@ -1484,10 +1818,26 @@
     "stock": 120,
     "packSize": "Strip of 15 Tablets",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "bestseller", "seasonal"],
+    "tags": [
+      "popular",
+      "bestseller",
+      "seasonal"
+    ],
     "reviews": [
-      { "id": "r1", "author": "Amit Verma", "rating": 5, "date": "2026-11-12", "comment": "Always genuine batch and fresh stock at Chauhan Medical Store." },
-      { "id": "r2", "author": "Sunita Devi", "rating": 5, "date": "2026-10-28", "comment": "Quick relief and reliable quality." }
+      {
+        "id": "r1",
+        "author": "Amit Verma",
+        "rating": 5,
+        "date": "2026-11-12",
+        "comment": "Always genuine batch and fresh stock at Chauhan Medical Store."
+      },
+      {
+        "id": "r2",
+        "author": "Sunita Devi",
+        "rating": 5,
+        "date": "2026-10-28",
+        "comment": "Quick relief and reliable quality."
+      }
     ]
   },
   {
@@ -1502,7 +1852,9 @@
     "discountPercent": 17,
     "rating": 4.8,
     "reviewCount": 218,
-    "images": ["/images/prod-augmentin-625.webp"],
+    "images": [
+      "/images/prod-augmentin-625.webp"
+    ],
     "description": "Broad-spectrum prescription antibiotic indicated for bacterial infections of the respiratory tract, ear, sinuses, and skin.",
     "composition": "Amoxycillin 500 mg + Clavulanic Acid 125 mg",
     "usage": "Strictly as prescribed by a registered medical practitioner. Complete the full course.",
@@ -1511,9 +1863,18 @@
     "stock": 65,
     "packSize": "Strip of 10 Tablets",
     "isPrescriptionRequired": true,
-    "tags": ["popular", "doctor-recommended"],
+    "tags": [
+      "popular",
+      "doctor-recommended"
+    ],
     "reviews": [
-      { "id": "r3", "author": "Dr. R. K. Tiwari", "rating": 5, "date": "2026-11-05", "comment": "Properly stored, authentic GSK batch." }
+      {
+        "id": "r3",
+        "author": "Dr. R. K. Tiwari",
+        "rating": 5,
+        "date": "2026-11-05",
+        "comment": "Properly stored, authentic GSK batch."
+      }
     ]
   },
   {
@@ -1528,7 +1889,9 @@
     "discountPercent": 19,
     "rating": 4.7,
     "reviewCount": 189,
-    "images": ["/images/prod-volini-spray.webp"],
+    "images": [
+      "/images/prod-volini-spray.webp"
+    ],
     "description": "Fast-absorbing pain relief spray for backache, knee pain, sprains, neck stiffness, and sports injuries.",
     "composition": "Diclofenac Diethylamine 1.16% w/w, Linseed Oil, Methyl Salicylate, Menthol",
     "usage": "Shake well and spray from 5 cm distance on the affected area 3–4 times daily.",
@@ -1537,9 +1900,18 @@
     "stock": 48,
     "packSize": "60 g Aerosol Can",
     "isPrescriptionRequired": false,
-    "tags": ["bestseller", "trending"],
+    "tags": [
+      "bestseller",
+      "trending"
+    ],
     "reviews": [
-      { "id": "r4", "author": "Mahesh Chauhan", "rating": 5, "date": "2026-11-18", "comment": "Very effective for knee and back stiffness." }
+      {
+        "id": "r4",
+        "author": "Mahesh Chauhan",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "Very effective for knee and back stiffness."
+      }
     ]
   },
   {
@@ -1554,7 +1926,10 @@
     "discountPercent": 15,
     "rating": 4.8,
     "reviewCount": 274,
-    "images": ["/images/cat-ayurvedic.webp", "/images/cat-prescription.webp"],
+    "images": [
+      "/images/cat-ayurvedic.webp",
+      "/images/cat-prescription.webp"
+    ],
     "description": "Non-drowsy Ayurvedic honey-based cough syrup that relieves dry & wet cough and throat irritation.",
     "composition": "Tulsi, Mulethi, Banaphsa, Kantkari, Sunthi, Honey",
     "usage": "Adults: 2 teaspoons 3–4 times a day. Children: 1 teaspoon 3–4 times a day.",
@@ -1563,9 +1938,19 @@
     "stock": 90,
     "packSize": "100 ml Bottle",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "seasonal", "bestseller"],
+    "tags": [
+      "popular",
+      "seasonal",
+      "bestseller"
+    ],
     "reviews": [
-      { "id": "r5", "author": "Priya Singh", "rating": 5, "date": "2026-11-22", "comment": "Great non-drowsy relief during winter." }
+      {
+        "id": "r5",
+        "author": "Priya Singh",
+        "rating": 5,
+        "date": "2026-11-22",
+        "comment": "Great non-drowsy relief during winter."
+      }
     ]
   },
   {
@@ -1580,7 +1965,10 @@
     "discountPercent": 20,
     "rating": 4.9,
     "reviewCount": 410,
-    "images": ["/images/prod-accu-chek-kit.webp", "/images/cat-devices.webp"],
+    "images": [
+      "/images/prod-accu-chek-kit.webp",
+      "/images/cat-devices.webp"
+    ],
     "description": "Accurate and easy-to-use blood glucose meter with 10 free test strips and softclix lancing device for home diabetes monitoring.",
     "composition": "Digital Glucometer + 10 Test Strips + Lancing Device + 10 Lancets",
     "usage": "Insert test strip, prick fingertip gently with lancet, apply blood drop, and read result in 5 seconds.",
@@ -1589,9 +1977,19 @@
     "stock": 24,
     "packSize": "Complete Starter Kit",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "doctor-recommended", "healthcare"],
+    "tags": [
+      "featured",
+      "doctor-recommended",
+      "healthcare"
+    ],
     "reviews": [
-      { "id": "r6", "author": "Ramesh Gupta", "rating": 5, "date": "2026-10-30", "comment": "Very accurate readings, easy for my parents to use." }
+      {
+        "id": "r6",
+        "author": "Ramesh Gupta",
+        "rating": 5,
+        "date": "2026-10-30",
+        "comment": "Very accurate readings, easy for my parents to use."
+      }
     ]
   },
   {
@@ -1606,7 +2004,10 @@
     "discountPercent": 20,
     "rating": 4.9,
     "reviewCount": 315,
-    "images": ["/images/prod-omron-devices.webp", "/images/cat-devices.webp"],
+    "images": [
+      "/images/prod-omron-devices.webp",
+      "/images/cat-devices.webp"
+    ],
     "description": "Clinically validated upper-arm automatic blood pressure monitor with Intellisense technology and irregular heartbeat detection.",
     "composition": "Digital BP Monitor + Medium Arm Cuff (22–32 cm) + 4 AA Batteries",
     "usage": "Sit calmly for 5 minutes, wrap cuff snugly on upper left arm, and press Start.",
@@ -1615,9 +2016,20 @@
     "stock": 18,
     "packSize": "1 Unit with Cuff",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "bestseller", "doctor-recommended", "healthcare"],
+    "tags": [
+      "featured",
+      "bestseller",
+      "doctor-recommended",
+      "healthcare"
+    ],
     "reviews": [
-      { "id": "r7", "author": "Sandeep Mishra", "rating": 5, "date": "2026-11-15", "comment": "Best BP machine for home use. Worth every rupee." }
+      {
+        "id": "r7",
+        "author": "Sandeep Mishra",
+        "rating": 5,
+        "date": "2026-11-15",
+        "comment": "Best BP machine for home use. Worth every rupee."
+      }
     ]
   },
   {
@@ -1632,7 +2044,10 @@
     "discountPercent": 16,
     "rating": 4.8,
     "reviewCount": 290,
-    "images": ["/images/prod-dabur-chyawanprash.webp", "/images/cat-ayurvedic.webp"],
+    "images": [
+      "/images/prod-dabur-chyawanprash.webp",
+      "/images/cat-ayurvedic.webp"
+    ],
     "description": "Ayurvedic formulation enriched with Amla, Giloy, and 40+ herbs to strengthen daily immunity and respiratory health.",
     "composition": "Amla, Ashwagandha, Giloy, Shatavari, Pippali, Honey",
     "usage": "1 teaspoon twice daily with warm milk or water.",
@@ -1641,7 +2056,11 @@
     "stock": 55,
     "packSize": "950 g Jar",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "seasonal", "trending"],
+    "tags": [
+      "popular",
+      "seasonal",
+      "trending"
+    ],
     "reviews": []
   },
   {
@@ -1656,7 +2075,10 @@
     "discountPercent": 15,
     "rating": 4.8,
     "reviewCount": 256,
-    "images": ["/images/cat-wellness.webp", "/images/cat-prescription.webp"],
+    "images": [
+      "/images/cat-wellness.webp",
+      "/images/cat-prescription.webp"
+    ],
     "description": "Essential bone and joint supplement combining elemental calcium with Vitamin D3 for better calcium absorption.",
     "composition": "Elemental Calcium 500 mg + Vitamin D3 250 IU",
     "usage": "1 tablet daily after lunch or dinner, or as advised by your doctor.",
@@ -1665,7 +2087,11 @@
     "stock": 80,
     "packSize": "Strip of 15 Tablets",
     "isPrescriptionRequired": false,
-    "tags": ["bestseller", "doctor-recommended", "healthcare"],
+    "tags": [
+      "bestseller",
+      "doctor-recommended",
+      "healthcare"
+    ],
     "reviews": []
   },
   {
@@ -1680,7 +2106,10 @@
     "discountPercent": 14,
     "rating": 4.9,
     "reviewCount": 520,
-    "images": ["/images/prod-dettol-antiseptic.webp", "/images/cat-firstaid.webp"],
+    "images": [
+      "/images/prod-dettol-antiseptic.webp",
+      "/images/cat-firstaid.webp"
+    ],
     "description": "Trusted first-aid antiseptic liquid for cleaning minor cuts, wounds, insect bites, and personal hygiene.",
     "composition": "Chloroxylenol IP 4.8% w/v, Pine Oil, Isopropyl Alcohol",
     "usage": "Dilute 1 tablespoon in 250 ml water for wound cleansing and bathing hygiene.",
@@ -1689,7 +2118,11 @@
     "stock": 110,
     "packSize": "550 ml Bottle",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "bestseller", "healthcare"],
+    "tags": [
+      "popular",
+      "bestseller",
+      "healthcare"
+    ],
     "reviews": []
   },
   {
@@ -1704,7 +2137,10 @@
     "discountPercent": 17,
     "rating": 4.8,
     "reviewCount": 195,
-    "images": ["/images/cat-baby-care.webp", "/images/cat-wellness.webp"],
+    "images": [
+      "/images/cat-baby-care.webp",
+      "/images/cat-wellness.webp"
+    ],
     "description": "24-hour nourishing baby lotion enriched with milk proteins and rice extracts for soft, healthy baby skin.",
     "composition": "Milk Protein, Rice Extract, Glycerin, Paraben-Free Base",
     "usage": "Apply gently over baby's face and body after bath.",
@@ -1713,7 +2149,10 @@
     "stock": 40,
     "packSize": "500 ml Pump Bottle",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "trending"],
+    "tags": [
+      "featured",
+      "trending"
+    ],
     "reviews": []
   },
   {
@@ -1728,7 +2167,10 @@
     "discountPercent": 13,
     "rating": 4.7,
     "reviewCount": 178,
-    "images": ["/images/cat-wellness.webp", "/images/store-banner.webp"],
+    "images": [
+      "/images/cat-wellness.webp",
+      "/images/store-banner.webp"
+    ],
     "description": "Balanced daily protein and multivitamin nutrition drink supporting muscle strength, stamina, and recovery.",
     "composition": "Hydrolyzed Soy & Milk Protein, 22 Essential Vitamins & Minerals",
     "usage": "Mix 2–3 tablespoons in a glass of lukewarm or cold milk.",
@@ -1737,7 +2179,10 @@
     "stock": 32,
     "packSize": "400 g Tin",
     "isPrescriptionRequired": false,
-    "tags": ["featured", "healthcare"],
+    "tags": [
+      "featured",
+      "healthcare"
+    ],
     "reviews": []
   },
   {
@@ -1752,7 +2197,10 @@
     "discountPercent": 33,
     "rating": 4.7,
     "reviewCount": 164,
-    "images": ["/images/cat-devices.webp", "/images/cat-firstaid.webp"],
+    "images": [
+      "/images/cat-devices.webp",
+      "/images/cat-firstaid.webp"
+    ],
     "description": "Compact OLED fingertip pulse oximeter for instant SpO2 blood oxygen saturation and pulse rate measurement.",
     "composition": "OLED Oximeter + Lanyard + 2 AAA Batteries",
     "usage": "Clip gently onto index finger and wait 8 seconds for stable SpO2 & PR reading.",
@@ -1761,7 +2209,10 @@
     "stock": 28,
     "packSize": "1 Unit",
     "isPrescriptionRequired": false,
-    "tags": ["trending", "healthcare"],
+    "tags": [
+      "trending",
+      "healthcare"
+    ],
     "reviews": []
   },
   {
@@ -1776,7 +2227,10 @@
     "discountPercent": 14,
     "rating": 4.9,
     "reviewCount": 205,
-    "images": ["/images/prod-ensure-diabetes.webp", "/images/cat-wellness.webp"],
+    "images": [
+      "/images/prod-ensure-diabetes.webp",
+      "/images/cat-wellness.webp"
+    ],
     "description": "Scientifically formulated slow-release energy nutrition for seniors and diabetic adults to help manage blood sugar levels.",
     "composition": "Slow-release Carbohydrates, Dietary Fiber, 28 Vitamins & Minerals",
     "usage": "Mix 6 scoops in 200 ml water for a complete meal replacement or snack.",
@@ -1785,7 +2239,10 @@
     "stock": 22,
     "packSize": "400 g Jar",
     "isPrescriptionRequired": false,
-    "tags": ["doctor-recommended", "healthcare"],
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
     "reviews": []
   },
   {
@@ -1800,7 +2257,10 @@
     "discountPercent": 17,
     "rating": 4.8,
     "reviewCount": 310,
-    "images": ["/images/cat-firstaid.webp", "/images/cat-wellness.webp"],
+    "images": [
+      "/images/cat-firstaid.webp",
+      "/images/cat-wellness.webp"
+    ],
     "description": "Clinically proven rapid sensitivity relief toothpaste that builds a protective barrier over sensitive teeth in 60 seconds.",
     "composition": "Strontium Acetate 8% w/w, Sodium Fluoride",
     "usage": "Brush twice daily for 2 minutes.",
@@ -1809,7 +2269,10 @@
     "stock": 65,
     "packSize": "80 g Tube",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "trending"],
+    "tags": [
+      "popular",
+      "trending"
+    ],
     "reviews": []
   },
   {
@@ -1824,7 +2287,10 @@
     "discountPercent": 16,
     "rating": 4.9,
     "reviewCount": 402,
-    "images": ["/images/cat-wellness.webp", "/images/cat-baby-care.webp"],
+    "images": [
+      "/images/cat-wellness.webp",
+      "/images/cat-baby-care.webp"
+    ],
     "description": "Dermatologist-recommended soap-free, fragrance-free hydrating cleanser for dry and sensitive skin.",
     "composition": "Niacinamide (Vitamin B3), Panthenol (Pro-Vitamin B5), Glycerin",
     "usage": "Apply generously to skin, massage gently, and rinse or wipe off with a soft cloth.",
@@ -1833,7 +2299,10 @@
     "stock": 35,
     "packSize": "125 ml Bottle",
     "isPrescriptionRequired": false,
-    "tags": ["trending", "doctor-recommended"],
+    "tags": [
+      "trending",
+      "doctor-recommended"
+    ],
     "reviews": []
   },
   {
@@ -1848,7 +2317,10 @@
     "discountPercent": 15,
     "rating": 4.7,
     "reviewCount": 230,
-    "images": ["/images/prod-himalaya-ashwagandha.webp", "/images/cat-ayurvedic.webp"],
+    "images": [
+      "/images/prod-himalaya-ashwagandha.webp",
+      "/images/cat-ayurvedic.webp"
+    ],
     "description": "Pure Ashwagandha root extract tablets that help reduce stress, boost energy, and strengthen natural immunity.",
     "composition": "Ashwagandha (Withania somnifera) Root Extract 250 mg",
     "usage": "1 tablet twice daily after meals.",
@@ -1857,7 +2329,11 @@
     "stock": 70,
     "packSize": "60 Tablets",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "seasonal", "featured"],
+    "tags": [
+      "popular",
+      "seasonal",
+      "featured"
+    ],
     "reviews": []
   },
   {
@@ -1872,7 +2348,10 @@
     "discountPercent": 20,
     "rating": 4.8,
     "reviewCount": 145,
-    "images": ["/images/prod-omron-devices.webp", "/images/store-banner.webp"],
+    "images": [
+      "/images/prod-omron-devices.webp",
+      "/images/store-banner.webp"
+    ],
     "description": "Heavy-duty compressor nebulizer for effective respiratory therapy in asthma, bronchitis, and seasonal congestion.",
     "composition": "Compressor Unit + Adult Mask + Child Mask + Air Tube + Medication Cup",
     "usage": "Pour prescribed nebule into medication cup, attach mask, and inhale calmly.",
@@ -1881,7 +2360,11 @@
     "stock": 14,
     "packSize": "Complete Kit",
     "isPrescriptionRequired": false,
-    "tags": ["seasonal", "doctor-recommended", "healthcare"],
+    "tags": [
+      "seasonal",
+      "doctor-recommended",
+      "healthcare"
+    ],
     "reviews": []
   },
   {
@@ -1896,7 +2379,10 @@
     "discountPercent": 15,
     "rating": 4.8,
     "reviewCount": 380,
-    "images": ["/images/cat-firstaid.webp", "/images/cat-baby-care.webp"],
+    "images": [
+      "/images/cat-firstaid.webp",
+      "/images/cat-baby-care.webp"
+    ],
     "description": "Long-lasting leak-lock protection with odour-lock gel technology for comfortable all-day hygiene.",
     "composition": "Soft-dry weave top sheet, absorbent gel core",
     "usage": "Change pad every 4–6 hours for optimal hygiene.",
@@ -1905,7 +2391,10 @@
     "stock": 95,
     "packSize": "Pack of 30 Pads",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "bestseller"],
+    "tags": [
+      "popular",
+      "bestseller"
+    ],
     "reviews": []
   },
   {
@@ -1920,7 +2409,10 @@
     "discountPercent": 18,
     "rating": 4.6,
     "reviewCount": 152,
-    "images": ["/images/prod-dabur-chyawanprash.webp", "/images/cat-ayurvedic.webp"],
+    "images": [
+      "/images/prod-dabur-chyawanprash.webp",
+      "/images/cat-ayurvedic.webp"
+    ],
     "description": "21-herb Ayurvedic scalp oil formulated with Bhringraj and Amla to reduce hair fall and nourish roots.",
     "composition": "Bhringraj, Amla, Brahmi, Methi, Neem, Sesame Oil",
     "usage": "Apply gently to scalp using deep-root comb at night and wash next morning.",
@@ -1929,7 +2421,9 @@
     "stock": 42,
     "packSize": "100 ml Bottle",
     "isPrescriptionRequired": false,
-    "tags": ["trending"],
+    "tags": [
+      "trending"
+    ],
     "reviews": []
   },
   {
@@ -1944,7 +2438,10 @@
     "discountPercent": 25,
     "rating": 4.7,
     "reviewCount": 128,
-    "images": ["/images/cat-firstaid.webp", "/images/cat-devices.webp"],
+    "images": [
+      "/images/cat-firstaid.webp",
+      "/images/cat-devices.webp"
+    ],
     "description": "Medical-grade 3-ply melt-blown surgical masks paired with powder-free latex examination gloves for clinics and home care.",
     "composition": "50 pcs 3-Ply Surgical Masks + 25 Pairs Latex Gloves",
     "usage": "Single-use disposable protective wear. Dispose safely after use.",
@@ -1953,7 +2450,10 @@
     "stock": 60,
     "packSize": "Combo Pack",
     "isPrescriptionRequired": false,
-    "tags": ["healthcare", "featured"],
+    "tags": [
+      "healthcare",
+      "featured"
+    ],
     "reviews": []
   },
   {
@@ -1968,7 +2468,10 @@
     "discountPercent": 18,
     "rating": 4.9,
     "reviewCount": 430,
-    "images": ["/images/cat-baby-care.webp", "/images/store-banner.webp"],
+    "images": [
+      "/images/cat-baby-care.webp",
+      "/images/store-banner.webp"
+    ],
     "description": "Up to 12 hours of dryness with aloe vera lotion to protect delicate baby skin from rashes.",
     "composition": "Breathable soft cotton-like layer, Aloe Vera lotion",
     "usage": "Suitable for babies 7–12 kg. Pull up like pants and tear sides to remove.",
@@ -1977,7 +2480,11 @@
     "stock": 50,
     "packSize": "Pack of 56 Pants",
     "isPrescriptionRequired": false,
-    "tags": ["popular", "bestseller", "featured"],
+    "tags": [
+      "popular",
+      "bestseller",
+      "featured"
+    ],
     "reviews": []
   },
   {
@@ -1992,7 +2499,10 @@
     "discountPercent": 18,
     "rating": 4.8,
     "reviewCount": 285,
-    "images": ["/images/cat-wellness.webp", "/images/cat-baby-care.webp"],
+    "images": [
+      "/images/cat-wellness.webp",
+      "/images/cat-baby-care.webp"
+    ],
     "description": "Quick-absorbing daily moisturizing cream with Vitamin E and Jojoba Oil for face, hands, and body.",
     "composition": "Vitamin E, Jojoba Oil, Glycerin",
     "usage": "Apply daily on clean skin for soft, refreshed hydration.",
@@ -2001,7 +2511,1061 @@
     "stock": 75,
     "packSize": "200 ml Jar",
     "isPrescriptionRequired": false,
-    "tags": ["seasonal", "trending"],
+    "tags": [
+      "seasonal",
+      "trending"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-84",
+    "slug": "antacid-oral-suspension-mint-flavor-355ml",
+    "name": "Antacid Oral Suspension Mint Flavor (355 mL)",
+    "brand": "Standard Pharma",
+    "categoryId": "otc-medicines",
+    "categoryName": "OTC Medicines",
+    "price": 135,
+    "mrp": 155,
+    "discountPercent": 13,
+    "rating": 4.7,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-antacid-oral-suspension-355ml.webp"
+    ],
+    "description": "Smooth mint-flavored liquid antacid oral suspension for fast relief from heartburn, acid indigestion, and sour stomach.",
+    "composition": "Balanced Antacid Oral Suspension (Mint Flavor)",
+    "usage": "Shake well before use. Take 10–20 mL after meals or as directed by a physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store in a cool, dry place below 25°C. Keep out of reach of children.",
+    "stock": 40,
+    "packSize": "355 mL Bottle",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "popular",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-85",
+    "slug": "diclofenac-sodium-topical-gel-1-percent-100g",
+    "name": "Diclofenac Sodium Topical Gel 1% Pain Relief (100 g)",
+    "brand": "Standard Pharma",
+    "categoryId": "pain-relief",
+    "categoryName": "Pain Relief",
+    "price": 145,
+    "mrp": 170,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-diclofenac-topical-gel-100g.webp"
+    ],
+    "description": "Targeted NSAID topical pain relief gel formulated with Diclofenac Sodium 1% for joint, arthritis, and muscle pain.",
+    "composition": "Diclofenac Sodium 1% w/w Topical Gel",
+    "usage": "Apply a thin layer gently onto the affected joint or muscle area 3 to 4 times daily.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C. Do not freeze.",
+    "stock": 55,
+    "packSize": "100 g Tube",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "popular",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-86",
+    "slug": "nutrivita-multivitamin-minerals-120-tablets",
+    "name": "Nutrivita Multivitamin & Minerals Complete Daily Formula (120 Tablets)",
+    "brand": "Nutrivita",
+    "categoryId": "vitamins-supplements",
+    "categoryName": "Vitamins & Supplements",
+    "price": 495,
+    "mrp": 580,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-nutrivita-multivitamin-120.webp"
+    ],
+    "description": "Complete daily multivitamin and mineral supplement with 30+ essential nutrients supporting immunity, energy, and everyday well-being.",
+    "composition": "30+ Essential Vitamins, Minerals & Daily Micronutrients",
+    "usage": "Take 1 tablet daily with a meal or as advised by your healthcare provider.",
+    "manufacturer": "Nutrivita Health Sciences",
+    "storage": "Store in a cool, dry place with cap tightly closed.",
+    "stock": 35,
+    "packSize": "Bottle of 120 Tablets",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "popular",
+      "featured",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-87",
+    "slug": "ors-oral-rehydration-salts-orange-10-sachets",
+    "name": "ORS Oral Rehydration Salts Orange Flavor (10 Sachets)",
+    "brand": "Standard Pharma",
+    "categoryId": "otc-medicines",
+    "categoryName": "OTC Medicines",
+    "price": 180,
+    "mrp": 210,
+    "discountPercent": 14,
+    "rating": 4.9,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-ors-oral-rehydration-salts-10.webp"
+    ],
+    "description": "WHO-recommended formula oral rehydration salts in refreshing orange flavor to restore fluids and electrolytes rapidly.",
+    "composition": "Sodium Chloride, Potassium Chloride, Sodium Citrate & Dextrose (WHO Formula)",
+    "usage": "Dissolve 1 sachet (21.8 g) in 1 liter of clean drinking water and consume within 24 hours.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store in a cool, dry place away from moisture.",
+    "stock": 90,
+    "packSize": "Box of 10 Sachets (21.8 g each)",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "bestseller",
+      "seasonal",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-88",
+    "slug": "ibuprofen-tablets-usp-400mg-30-tablets",
+    "name": "Ibuprofen Tablets USP 400 mg (30 Film-Coated Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "pain-relief",
+    "categoryName": "Pain Relief",
+    "price": 85,
+    "mrp": 100,
+    "discountPercent": 15,
+    "rating": 4.7,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-ibuprofen-400mg-30-tablets.webp"
+    ],
+    "description": "Film-coated Ibuprofen 400 mg analgesic, antipyretic, and anti-inflammatory tablets for relief of pain, fever, and inflammation.",
+    "composition": "Ibuprofen USP 400 mg per film-coated tablet",
+    "usage": "Take after food as directed by a qualified physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C in a dry place.",
+    "stock": 60,
+    "packSize": "Box of 30 Film-Coated Tablets",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "popular",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-89",
+    "slug": "omeprazole-20mg-delayed-release-28-capsules",
+    "name": "Omeprazole 20 mg Delayed-Release Capsules (28 Capsules)",
+    "brand": "Standard Pharma",
+    "categoryId": "prescription-medicines",
+    "categoryName": "Prescription Medicines",
+    "price": 110,
+    "mrp": 130,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-omeprazole-20mg-28-capsules.webp"
+    ],
+    "description": "Prescription proton pump inhibitor Omeprazole 20 mg delayed-release capsules for gastric acid reduction and reflux management.",
+    "composition": "Omeprazole IP/USP 20 mg (Delayed-Release Capsules)",
+    "usage": "Swallow whole before breakfast or as prescribed by your physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store in a cool, dry place below 25°C.",
+    "stock": 50,
+    "packSize": "28 Capsules (2 x 14)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-90",
+    "slug": "montelukast-10mg-levocetirizine-5mg-30-tablets",
+    "name": "Montelukast 10 mg & Levocetirizine 5 mg Tablets (30 Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "prescription-medicines",
+    "categoryName": "Prescription Medicines",
+    "price": 195,
+    "mrp": 230,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-montelukast-levocetirizine-30.webp"
+    ],
+    "description": "Prescription combination film-coated tablets containing Montelukast Sodium 10 mg and Levocetirizine Dihydrochloride 5 mg.",
+    "composition": "Montelukast Sodium IP eq. to Montelukast 10 mg + Levocetirizine Dihydrochloride IP 5 mg",
+    "usage": "Take 1 tablet daily in the evening or as prescribed by your doctor.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store in a cool, dry place protected from light.",
+    "stock": 45,
+    "packSize": "30 Tablets (3 x 10)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "seasonal"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-91",
+    "slug": "amlodipine-tablets-usp-5mg-30-tablets",
+    "name": "Amlodipine Tablets USP 5 mg (30 Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "heart-care",
+    "categoryName": "Heart Care",
+    "price": 90,
+    "mrp": 110,
+    "discountPercent": 18,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-amlodipine-5mg-30-tablets.webp"
+    ],
+    "description": "Prescription antihypertensive Amlodipine 5 mg tablets used under medical supervision for blood pressure management.",
+    "composition": "Amlodipine Besylate USP eq. to Amlodipine 5 mg",
+    "usage": "Take once daily at the same time each day as prescribed by your physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C away from moisture.",
+    "stock": 65,
+    "packSize": "30 Tablets (3 x 10)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-92",
+    "slug": "telmisartan-tablets-ip-40mg-30-tablets",
+    "name": "Telmisartan Tablets IP 40 mg (30 Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "heart-care",
+    "categoryName": "Heart Care",
+    "price": 165,
+    "mrp": 195,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-telmisartan-40mg-30-tablets.webp"
+    ],
+    "description": "Prescription antihypertensive Telmisartan IP 40 mg tablets for physician-guided blood pressure and cardiovascular care.",
+    "composition": "Telmisartan IP 40 mg per tablet",
+    "usage": "Take 1 tablet daily or as directed by your cardiologist or physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store in a dry place below 25°C.",
+    "stock": 55,
+    "packSize": "30 Tablets (3 x 10)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-93",
+    "slug": "vitamin-d3-60000-iu-cholecalciferol-30-softgels",
+    "name": "Vitamin D3 60,000 IU Cholecalciferol Softgel Capsules (30 Softgels)",
+    "brand": "Chauhan Care",
+    "categoryId": "vitamins-supplements",
+    "categoryName": "Vitamins & Supplements",
+    "price": 380,
+    "mrp": 450,
+    "discountPercent": 16,
+    "rating": 4.9,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-vitamin-d3-60000iu-30-softgels.webp"
+    ],
+    "description": "High-potency weekly-dosage Cholecalciferol 60,000 IU softgel capsules supporting bone strength, immunity, and muscle health.",
+    "composition": "Cholecalciferol (Vitamin D3) 60,000 IU per softgel capsule",
+    "usage": "Take 1 softgel capsule weekly with milk or after a meal, or as directed by your doctor.",
+    "manufacturer": "Chauhan Care Formulations",
+    "storage": "Store below 25°C in a dry place away from direct sunlight.",
+    "stock": 40,
+    "packSize": "Bottle of 30 Softgel Capsules",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "popular",
+      "featured",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-94",
+    "slug": "calcium-vitamin-d3-tablets-500mg-400iu-60-tablets",
+    "name": "Calcium & Vitamin D3 Tablets 500 mg / 400 IU (60 Tablets)",
+    "brand": "Chauhan Care",
+    "categoryId": "vitamins-supplements",
+    "categoryName": "Vitamins & Supplements",
+    "price": 240,
+    "mrp": 285,
+    "discountPercent": 16,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-calcium-vitamin-d3-60-tablets.webp"
+    ],
+    "description": "Essential bone and joint support supplement combining 500 mg Calcium with 400 IU Vitamin D3 for better calcium absorption.",
+    "composition": "Elemental Calcium 500 mg + Vitamin D3 400 IU per tablet",
+    "usage": "Take 1 tablet daily after meals or as recommended by your physician.",
+    "manufacturer": "Chauhan Care Formulations",
+    "storage": "Store in a cool, dry place.",
+    "stock": 50,
+    "packSize": "Bottle of 60 Tablets",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "popular",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-95",
+    "slug": "lubricating-eye-drops-dry-eye-relief-10ml",
+    "name": "Lubricating Eye Drops Dry Eye Relief (10 mL)",
+    "brand": "Standard Pharma",
+    "categoryId": "otc-medicines",
+    "categoryName": "OTC Medicines",
+    "price": 115,
+    "mrp": 135,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-lubricating-eye-drops-10ml.webp"
+    ],
+    "description": "Sterile artificial tears lubricating eye drops formulated for fast-acting, soothing comfort from dry eyes and irritation.",
+    "composition": "Sterile Ophthalmic Lubricating Solution (Artificial Tears)",
+    "usage": "Instill 1 or 2 drops in the affected eye(s) as needed or as directed by an eye specialist.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C. Use within 1 month after opening.",
+    "stock": 45,
+    "packSize": "10 mL Dropper Bottle",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "popular",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-96",
+    "slug": "saline-nasal-spray-0-9-percent-isotonic-50ml",
+    "name": "Saline Nasal Spray 0.9% Isotonic Solution (50 mL)",
+    "brand": "Standard Pharma",
+    "categoryId": "cold-cough",
+    "categoryName": "Cold & Cough",
+    "price": 95,
+    "mrp": 115,
+    "discountPercent": 17,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-saline-nasal-spray-50ml.webp"
+    ],
+    "description": "Preservative-free 0.9% isotonic saline nasal spray that gently moisturizes and clears congested nasal passages.",
+    "composition": "Sodium Chloride 0.9% w/v Isotonic Solution",
+    "usage": "Spray 1–2 times into each nostril as required for nasal dryness or congestion.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store at room temperature below 25°C.",
+    "stock": 60,
+    "packSize": "50 mL Spray Bottle",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "seasonal",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-97",
+    "slug": "clotrimazole-antifungal-cream-usp-1-percent-20g",
+    "name": "Clotrimazole Antifungal Cream USP 1% (20 g)",
+    "brand": "Standard Pharma",
+    "categoryId": "skin-care",
+    "categoryName": "Skin Care",
+    "price": 65,
+    "mrp": 80,
+    "discountPercent": 19,
+    "rating": 4.7,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-clotrimazole-cream-20g.webp"
+    ],
+    "description": "Topical Clotrimazole 1% antifungal cream for targeted relief from fungal skin infections, itching, and scaling.",
+    "composition": "Clotrimazole USP 1% w/w Topical Cream",
+    "usage": "Clean and dry the affected area, then apply a thin layer twice daily as advised by a doctor.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C. Do not freeze.",
+    "stock": 70,
+    "packSize": "20 g Tube",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-98",
+    "slug": "povidone-iodine-antiseptic-solution-10-percent-100ml",
+    "name": "Povidone-Iodine Antiseptic Solution USP 10% w/v (100 mL)",
+    "brand": "Standard Pharma",
+    "categoryId": "first-aid",
+    "categoryName": "First Aid",
+    "price": 88,
+    "mrp": 105,
+    "discountPercent": 16,
+    "rating": 4.9,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-povidone-iodine-solution-100ml.webp"
+    ],
+    "description": "First-aid germicidal Povidone-Iodine 10% w/v topical antiseptic solution for cleaning minor cuts, scrapes, and burns.",
+    "composition": "Povidone-Iodine USP 10% w/v (1% available iodine)",
+    "usage": "For external use only. Apply gently on minor wounds or as directed for first aid.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store in a cool, dark place below 25°C.",
+    "stock": 75,
+    "packSize": "100 mL Bottle",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "bestseller",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-99",
+    "slug": "aceclofenac-100mg-paracetamol-325mg-30-tablets",
+    "name": "Aceclofenac 100 mg & Paracetamol 325 mg Tablets (30 Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "pain-relief",
+    "categoryName": "Pain Relief",
+    "price": 140,
+    "mrp": 165,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-aceclofenac-paracetamol-30.webp"
+    ],
+    "description": "Prescription combination film-coated tablets containing Aceclofenac 100 mg and Paracetamol 325 mg for pain relief and anti-inflammatory support.",
+    "composition": "Aceclofenac IP 100 mg + Paracetamol IP 325 mg",
+    "usage": "Take 1 tablet twice daily after food or as prescribed by your physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C in a dry place away from light.",
+    "stock": 50,
+    "packSize": "30 Tablets (3 x 10)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-100",
+    "slug": "piroxicam-pain-relief-gel-0-5-percent-30g",
+    "name": "Piroxicam Pain Relief Gel 0.5% (30 g)",
+    "brand": "Standard Pharma",
+    "categoryId": "pain-relief",
+    "categoryName": "Pain Relief",
+    "price": 95,
+    "mrp": 115,
+    "discountPercent": 17,
+    "rating": 4.7,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-piroxicam-gel-30g.webp"
+    ],
+    "description": "Prescription topical anti-inflammatory Piroxicam 0.5% gel for targeted relief of joint and muscle pain.",
+    "composition": "Piroxicam 0.5% w/w Topical Gel",
+    "usage": "Apply gently to the affected area 2 to 3 times daily as advised by a doctor.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C. Do not freeze.",
+    "stock": 45,
+    "packSize": "30 g Tube",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-101",
+    "slug": "naproxen-500mg-tablets-usp-30-tablets",
+    "name": "Naproxen 500 mg Tablets USP (30 Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "pain-relief",
+    "categoryName": "Pain Relief",
+    "price": 175,
+    "mrp": 205,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-naproxen-500mg-30-tablets.webp"
+    ],
+    "description": "Prescription NSAID Naproxen 500 mg tablets USP for pain relief and fever reduction under medical guidance.",
+    "composition": "Naproxen USP 500 mg per tablet",
+    "usage": "Take after meals as prescribed by your physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store in a cool, dry place below 25°C.",
+    "stock": 40,
+    "packSize": "30 Tablets (3 x 10)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-102",
+    "slug": "deep-heat-pain-relief-cream-50g",
+    "name": "Deep Heat Pain Relief Cream Menthol & Methyl Salicylate (50 g)",
+    "brand": "Deep Heat",
+    "categoryId": "pain-relief",
+    "categoryName": "Pain Relief",
+    "price": 160,
+    "mrp": 185,
+    "discountPercent": 14,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-deep-heat-cream-50g.webp"
+    ],
+    "description": "Fast-acting warming topical pain relief cream with Menthol and Methyl Salicylate for muscle & joint pain, backache, sprains, and strains.",
+    "composition": "Menthol + Methyl Salicylate Topical Analgesic Cream",
+    "usage": "Massage gently into the affected area 2 to 3 times daily. For external use only.",
+    "manufacturer": "Standard Health Care",
+    "storage": "Store below 25°C.",
+    "stock": 60,
+    "packSize": "50 g Tube",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "popular",
+      "bestseller",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-103",
+    "slug": "etoricoxib-90mg-tablets-30-tablets",
+    "name": "Etoricoxib 90 mg Film-Coated Tablets (30 Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "pain-relief",
+    "categoryName": "Pain Relief",
+    "price": 225,
+    "mrp": 265,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-etoricoxib-90mg-30-tablets.webp"
+    ],
+    "description": "Prescription selective COX-2 inhibitor Etoricoxib 90 mg anti-inflammatory and analgesic tablets.",
+    "composition": "Etoricoxib IP 90 mg per film-coated tablet",
+    "usage": "Take 1 tablet daily or as prescribed by your physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store in a dry place below 25°C.",
+    "stock": 38,
+    "packSize": "30 Tablets (3 x 10)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-104",
+    "slug": "capsaicin-0-025-arthritis-pain-relief-cream-56-7g",
+    "name": "Capsaicin 0.025% Arthritis Pain Relief Cream (56.7 g)",
+    "brand": "Standard Pharma",
+    "categoryId": "pain-relief",
+    "categoryName": "Pain Relief",
+    "price": 190,
+    "mrp": 225,
+    "discountPercent": 16,
+    "rating": 4.7,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-capsaicin-cream-56g.webp"
+    ],
+    "description": "Odourless topical analgesic Capsaicin 0.025% cream providing warming relief from arthritis, joint, and muscle pain.",
+    "composition": "Capsaicin 0.025% w/w Topical Analgesic Cream",
+    "usage": "Apply a thin film to the affected joint area up to 3–4 times daily and wash hands after use.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store at room temperature below 25°C.",
+    "stock": 30,
+    "packSize": "56.7 g (2.0 oz) Tube",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "healthcare",
+      "featured"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-105",
+    "slug": "mefenamic-acid-500mg-tablets-20-tablets",
+    "name": "Mefenamic Acid Tablets 500 mg (20 Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "pain-relief",
+    "categoryName": "Pain Relief",
+    "price": 85,
+    "mrp": 100,
+    "discountPercent": 15,
+    "rating": 4.7,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-mefenamic-acid-500mg-20.webp"
+    ],
+    "description": "Prescription Mefenamic Acid 500 mg film-coated NSAID tablets for analgesic and antipyretic relief.",
+    "composition": "Mefenamic Acid IP 500 mg per tablet",
+    "usage": "Take after food as directed by your physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C in a dry place.",
+    "stock": 50,
+    "packSize": "20 Tablets (2 x 10)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-106",
+    "slug": "ketoprofen-topical-pain-relief-gel-2-5-percent-50g",
+    "name": "Ketoprofen Topical Pain Relief Gel 2.5% (50 g)",
+    "brand": "Standard Pharma",
+    "categoryId": "pain-relief",
+    "categoryName": "Pain Relief",
+    "price": 155,
+    "mrp": 185,
+    "discountPercent": 16,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-ketoprofen-gel-50g.webp"
+    ],
+    "description": "Prescription anti-inflammatory Ketoprofen 2.5% topical gel for fast-acting relief of joint, muscle, and arthritis pain.",
+    "composition": "Ketoprofen 2.5% w/w Topical Gel",
+    "usage": "Apply gently to the affected area 2 times daily as prescribed by a doctor.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C away from direct sunlight.",
+    "stock": 40,
+    "packSize": "50 g Tube",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-107",
+    "slug": "ketorolac-tablets-usp-10mg-20-tablets",
+    "name": "Ketorolac Tablets USP 10 mg (20 Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "pain-relief",
+    "categoryName": "Pain Relief",
+    "price": 110,
+    "mrp": 130,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-ketorolac-10mg-20-tablets.webp"
+    ],
+    "description": "Prescription Ketorolac Tromethamine 10 mg NSAID tablets for short-term pain relief under medical supervision.",
+    "composition": "Ketorolac Tromethamine USP 10 mg per tablet",
+    "usage": "Use strictly for short-term relief as prescribed by your physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C in a dry place.",
+    "stock": 45,
+    "packSize": "20 Tablets (2 x 10)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-108",
+    "slug": "lidocaine-4-percent-numbing-cream-50g",
+    "name": "Lidocaine 4% Topical Numbing Cream (50 g)",
+    "brand": "Standard Pharma",
+    "categoryId": "pain-relief",
+    "categoryName": "Pain Relief",
+    "price": 210,
+    "mrp": 250,
+    "discountPercent": 16,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-lidocaine-4-cream-50g.webp"
+    ],
+    "description": "Maximum-strength topical anesthetic Lidocaine 4% cream for fast-acting external relief from localized pain, itching, and discomfort.",
+    "composition": "Lidocaine 4% w/w Topical Anesthetic Cream",
+    "usage": "For external use only. Apply a thin layer to intact skin as directed by a healthcare professional.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store at room temperature below 25°C.",
+    "stock": 35,
+    "packSize": "50 g Tube",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "healthcare",
+      "featured"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-109",
+    "slug": "dr-ortho-ayurvedic-joint-pain-relieving-ointment-30g",
+    "name": "Dr. Ortho Ayurvedic Joint Pain Relieving Ointment (30 g)",
+    "brand": "Dr. Ortho",
+    "categoryId": "ayurvedic-medicines",
+    "categoryName": "Ayurvedic Medicines",
+    "price": 115,
+    "mrp": 130,
+    "discountPercent": 12,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-dr-ortho-ointment-30g.webp"
+    ],
+    "description": "Ayurvedic proprietary joint pain relieving ointment blended with 9 Ayurvedic herbs including Gandhapura, Nilgiri, Pudina, and Lavanga oils.",
+    "composition": "Blend of 9 Ayurvedic Herbs (Gandhapura, Nilgiri, Pudina & Lavanga Oils)",
+    "usage": "Apply a small amount gently on the affected joint, knee, or back area 2–3 times daily.",
+    "manufacturer": "Divisa Herbals (Dr. Ortho)",
+    "storage": "Store in a cool, dry place away from direct sunlight.",
+    "stock": 60,
+    "packSize": "30 g Tube",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "popular",
+      "bestseller",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-110",
+    "slug": "moxifloxacin-eye-drops-ip-0-5-percent-5ml",
+    "name": "Moxifloxacin Eye Drops IP 0.5% w/v (5 mL)",
+    "brand": "Standard Pharma",
+    "categoryId": "prescription-medicines",
+    "categoryName": "Prescription Medicines",
+    "price": 110,
+    "mrp": 130,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-moxifloxacin-eye-drops-5ml.webp"
+    ],
+    "description": "Prescription sterile ophthalmic antibiotic Moxifloxacin 0.5% w/v eye drops for bacterial eye infections.",
+    "composition": "Moxifloxacin Hydrochloride IP eq. to Moxifloxacin 0.5% w/v",
+    "usage": "For ophthalmic use only. Instill drops as prescribed by your ophthalmologist.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C. Use within 1 month of opening.",
+    "stock": 40,
+    "packSize": "5 mL Sterile Dropper Bottle",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-111",
+    "slug": "ranitidine-tablets-ip-150mg-30-tablets",
+    "name": "Ranitidine Tablets IP 150 mg (30 Film-Coated Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "prescription-medicines",
+    "categoryName": "Prescription Medicines",
+    "price": 60,
+    "mrp": 72,
+    "discountPercent": 17,
+    "rating": 4.7,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-ranitidine-150mg-30-tablets.webp"
+    ],
+    "description": "Prescription H2-blocker Ranitidine IP 150 mg film-coated tablets for acid reduction and heartburn relief.",
+    "composition": "Ranitidine Hydrochloride IP eq. to Ranitidine 150 mg",
+    "usage": "Take orally as prescribed by your physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store in a cool, dry place below 25°C.",
+    "stock": 55,
+    "packSize": "30 Tablets (3 x 10)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-112",
+    "slug": "ambroxol-levocetirizine-cough-syrup-100ml",
+    "name": "Ambroxol & Levocetirizine Cough Syrup (100 mL)",
+    "brand": "Standard Pharma",
+    "categoryId": "cold-cough",
+    "categoryName": "Cold & Cough",
+    "price": 105,
+    "mrp": 125,
+    "discountPercent": 16,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-ambroxol-levocetirizine-syrup-100ml.webp"
+    ],
+    "description": "Bronchodilator, mucolytic, and antihistamine cough syrup with Ambroxol and Levocetirizine for productive cough and allergy relief.",
+    "composition": "Ambroxol Hydrochloride + Levocetirizine Dihydrochloride Oral Syrup",
+    "usage": "Measure with the provided dosing cup and take as directed by a physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C away from direct light.",
+    "stock": 65,
+    "packSize": "100 mL Bottle with Measuring Cup",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "seasonal",
+      "popular",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-113",
+    "slug": "ofloxacin-200mg-ornidazole-500mg-10-tablets",
+    "name": "Ofloxacin 200 mg & Ornidazole 500 mg Tablets (10 Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "prescription-medicines",
+    "categoryName": "Prescription Medicines",
+    "price": 115,
+    "mrp": 135,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-ofloxacin-ornidazole-10-tablets.webp"
+    ],
+    "description": "Prescription antibacterial and antiprotozoal combination tablets containing Ofloxacin 200 mg and Ornidazole 500 mg.",
+    "composition": "Ofloxacin IP 200 mg + Ornidazole IP 500 mg",
+    "usage": "Complete the full prescribed course as directed by your doctor.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store in a dry place below 25°C.",
+    "stock": 50,
+    "packSize": "10 Film-Coated Tablets",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-114",
+    "slug": "domperidone-tablets-ip-10mg-30-tablets",
+    "name": "Domperidone Tablets IP 10 mg (30 Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "prescription-medicines",
+    "categoryName": "Prescription Medicines",
+    "price": 75,
+    "mrp": 90,
+    "discountPercent": 17,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-domperidone-10mg-30-tablets.webp"
+    ],
+    "description": "Prescription anti-emetic Domperidone IP 10 mg tablets for relief of nausea and vomiting under medical guidance.",
+    "composition": "Domperidone IP 10 mg per tablet",
+    "usage": "Take 15–30 minutes before meals as prescribed by your physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C in a dry place.",
+    "stock": 60,
+    "packSize": "30 Tablets (3 x 10)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-115",
+    "slug": "vitamin-c-500mg-zinc-5mg-chewable-30-tablets",
+    "name": "Vitamin C 500 mg & Zinc 5 mg Chewable Tablets Orange (30 Tablets)",
+    "brand": "Chauhan Care",
+    "categoryId": "immunity-boosters",
+    "categoryName": "Immunity Boosters",
+    "price": 165,
+    "mrp": 195,
+    "discountPercent": 15,
+    "rating": 4.9,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-vitamin-c-zinc-chewable-30.webp"
+    ],
+    "description": "Orange-flavored Vitamin C 500 mg and Zinc 5 mg chewable tablets for daily immunity booster and antioxidant support.",
+    "composition": "Vitamin C (Ascorbic Acid) 500 mg + Zinc 5 mg",
+    "usage": "Chew 1 tablet daily or as directed by your healthcare professional.",
+    "manufacturer": "Chauhan Care Formulations",
+    "storage": "Store in a cool, dry place below 25°C.",
+    "stock": 70,
+    "packSize": "30 Chewable Tablets (3 x 10)",
+    "isPrescriptionRequired": false,
+    "tags": [
+      "popular",
+      "bestseller",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-116",
+    "slug": "loperamide-capsules-usp-2mg-20-capsules",
+    "name": "Loperamide Capsules USP 2 mg (20 Capsules)",
+    "brand": "Standard Pharma",
+    "categoryId": "prescription-medicines",
+    "categoryName": "Prescription Medicines",
+    "price": 55,
+    "mrp": 65,
+    "discountPercent": 15,
+    "rating": 4.7,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-loperamide-2mg-20-capsules.webp"
+    ],
+    "description": "Prescription anti-diarrheal Loperamide 2 mg capsules USP used under medical advice to control symptoms of diarrhea.",
+    "composition": "Loperamide Hydrochloride USP 2 mg per capsule",
+    "usage": "Take orally as prescribed by your physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C away from moisture.",
+    "stock": 50,
+    "packSize": "20 Capsules (2 x 10)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-117",
+    "slug": "dicyclomine-20mg-paracetamol-500mg-20-tablets",
+    "name": "Dicyclomine 20 mg & Paracetamol 500 mg Tablets (20 Tablets)",
+    "brand": "Standard Pharma",
+    "categoryId": "prescription-medicines",
+    "categoryName": "Prescription Medicines",
+    "price": 95,
+    "mrp": 115,
+    "discountPercent": 17,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-dicyclomine-paracetamol-20-tablets.webp"
+    ],
+    "description": "Prescription antispasmodic and analgesic combination tablets with Dicyclomine HCl 20 mg and Paracetamol 500 mg for abdominal pain and spasms.",
+    "composition": "Dicyclomine Hydrochloride IP 20 mg + Paracetamol IP 500 mg",
+    "usage": "Take orally as prescribed by your doctor.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store in a cool, dry place below 25°C.",
+    "stock": 45,
+    "packSize": "20 Tablets (2 x 10)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-118",
+    "slug": "itraconazole-capsules-100mg-28-capsules",
+    "name": "Itraconazole Capsules 100 mg (28 Capsules)",
+    "brand": "Standard Pharma",
+    "categoryId": "prescription-medicines",
+    "categoryName": "Prescription Medicines",
+    "price": 290,
+    "mrp": 340,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-itraconazole-100mg-28-capsules.webp"
+    ],
+    "description": "Prescription broad-spectrum antifungal Itraconazole 100 mg capsules for physician-directed treatment of fungal infections.",
+    "composition": "Itraconazole IP 100 mg per capsule",
+    "usage": "Swallow whole immediately after a full meal as prescribed by your dermatologist or physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C in a dry place.",
+    "stock": 35,
+    "packSize": "28 Capsules (4 x 7)",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "prod-119",
+    "slug": "silver-sulfadiazine-cream-usp-1-percent-20g",
+    "name": "Silver Sulfadiazine Cream USP 1% Burn & Wound Care (20 g)",
+    "brand": "Standard Pharma",
+    "categoryId": "first-aid",
+    "categoryName": "First Aid",
+    "price": 85,
+    "mrp": 100,
+    "discountPercent": 15,
+    "rating": 4.9,
+    "reviewCount": 0,
+    "images": [
+      "/images/prod-silver-sulfadiazine-cream-20g.webp"
+    ],
+    "description": "Prescription topical antiseptic and burn relief cream containing Silver Sulfadiazine 1% for prevention and treatment of wound infections in burns.",
+    "composition": "Silver Sulfadiazine USP 1% w/w Topical Cream",
+    "usage": "Apply aseptically to the affected burn or wound area as directed by a physician.",
+    "manufacturer": "Standard Pharmaceuticals",
+    "storage": "Store below 25°C. Do not freeze.",
+    "stock": 50,
+    "packSize": "20 g Tube",
+    "isPrescriptionRequired": true,
+    "tags": [
+      "doctor-recommended",
+      "healthcare"
+    ],
     "reviews": []
   }
 ]
