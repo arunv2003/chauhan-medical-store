@@ -37,8 +37,13 @@ export const metadata: Metadata = {
     template: "%s | Chauhan Business Group",
   },
   icons: {
-    icon: "/images/chauhan-group-logo.webp",
-    apple: "/images/chauhan-group-logo.webp",
+    icon: [
+      { url: `${SITE_URL}/favicon.ico`, sizes: "48x48", type: "image/x-icon" },
+      { url: `${SITE_URL}/favicon.png`, sizes: "96x96", type: "image/png" },
+      { url: `${SITE_URL}/favicon-192.png`, sizes: "192x192", type: "image/png" },
+    ],
+    shortcut: `${SITE_URL}/favicon.ico`,
+    apple: [{ url: `${SITE_URL}/apple-touch-icon.png`, sizes: "180x180", type: "image/png" }],
   },
   verification: {
     google: "ufzf_1FGhddaYF4Rvs7itpdJaFq18ppB2gyMrEb1W3Y",
